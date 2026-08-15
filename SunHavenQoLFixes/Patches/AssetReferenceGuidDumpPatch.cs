@@ -53,3 +53,45 @@ internal static class MeshGenSpriteLoader_Awake_GuidDumpPatch
 		return ScenePortalManager.ActiveSceneName;
 	}
 }
+
+// Mesma ideia, mas pro AnimatorController -- carregar ele via Addressables puxa
+// automaticamente as bundles dos AnimationClips que ele referencia (idle/active/
+// finished/start), sem precisar de mais nenhum loader explícito por clipe.
+[HarmonyPatch(typeof(AnimatorLoader), "Awake")]
+internal static class AnimatorLoader_Awake_GuidDumpPatch
+{
+	private static void Postfix(AnimatorLoader __instance)
+	{
+		try
+		{
+			var assetReferenceField = AccessTools.Field(typeof(AssetLoader<RuntimeAnimatorController, AssetReferenceAnimator>), "assetReference");
+			var assetReference = assetReferenceField.GetValue(__instance) as AssetReferenceAnimator;
+			if (assetReference == null)
+			{
+				return;
+			}
+
+			string hierarchyPath = GetHierarchyPathFor(__instance.transform);
+			string line = $"[ANIMATOR] {hierarchyPath}\tGUID={assetReference.AssetGUID}\tSubObject={assetReference.SubObjectName}\tScene={ScenePortalManager.ActiveSceneName}";
+
+			string path = Path.Combine(Plugin.CommandsDir, "..", "guid_dump.tsv");
+			File.AppendAllText(path, line + "\n");
+		}
+		catch
+		{
+			// diagnóstico best-effort -- não deve nunca quebrar o carregamento real
+		}
+	}
+
+	private static string GetHierarchyPathFor(Transform t)
+	{
+		string path = t.name;
+		Transform current = t.parent;
+		while (current != null)
+		{
+			path = current.name + "/" + path;
+			current = current.parent;
+		}
+		return path;
+	}
+}
