@@ -8,4 +8,11 @@ Source/
 # Unused scaffold project
 MyFirstMod/
 
+# Asset extraction tooling and output -- large, downloaded/generated, reproducible
+tools/
+UnityProject/
+StageOtherAssets/
+StageCraftingMachines/
+ExtractedTextures/
+
 .DS_Store
