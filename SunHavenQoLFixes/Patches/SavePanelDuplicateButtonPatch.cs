@@ -42,8 +42,12 @@ internal static class SavePanel_SetupAsRegularPanel_DuplicateButtonPatch
 			image.color = new Color(0.55f, 0.75f, 1f, 1f);
 		}
 
-		UnityEngine.UI.Button button = clone.GetComponent<UnityEngine.UI.Button>();
-		button.onClick.RemoveAllListeners();
+		// RemoveAllListeners() não limpa listeners persistentes (configurados no editor, tipo
+		// "abrir confirmação de deletar") -- eles vêm junto no clone. Destrói o Button e cria
+		// um novo do zero pra garantir que só o nosso listener dispara.
+		UnityEngine.Object.DestroyImmediate(clone.GetComponent<UnityEngine.UI.Button>());
+		UnityEngine.UI.Button button = clone.AddComponent<UnityEngine.UI.Button>();
+		button.targetGraphic = image;
 		button.onClick.AddListener(delegate
 		{
 			SaveSlotCommands.DuplicateSaveEntry(saveData);
