@@ -1,0 +1,11 @@
+# Build output
+bin/
+obj/
+
+# Decompiled game source (reference only, not our code -- not for version control)
+Source/
+
+# Unused scaffold project
+MyFirstMod/
+
+.DS_Store
