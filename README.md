@@ -1,0 +1,76 @@
+# Sun Haven QoL Fixes
+
+A [BepInEx](https://github.com/BepInEx/BepInEx) mod for [Sun Haven](https://store.steampowered.com/app/1432860/Sun_Haven/) that patches a handful of bugs and missing features found by reading the game's own decompiled code. Everything here is a Harmony patch applied at runtime — no game files are modified on disk.
+
+## Requirements
+
+- Sun Haven with BepInEx 5.4.23.5 already installed (the game already ships with several community BepInEx mods, so this is likely already set up if you're reading this).
+- .NET SDK (net48 target) to build.
+
+## Building
+
+```bash
+cd SunHavenQoLFixes
+dotnet build
+```
+
+The `.csproj` references the game's own assemblies directly from its `Managed` folder (hardcoded path — edit `SunHavenDir` in `SunHavenQoLFixes.csproj` if your install is elsewhere) and copies the built DLL into `BepInEx/plugins/SunHavenQoLFixes/` automatically after each build.
+
+## What's fixed, and why
+
+Every item below was found by decompiling `SunHaven.Core.dll` / `Assembly-CSharp.dll` with `ilspycmd` and reading the actual game logic — not guessed. File/method references point at the decompiled source, not this mod.
+
+### Snaccoons re-block paths every season
+**Problem:** Snaccoon path blockers (farm, beach, quarry, etc.) reappear every time the season changes, even after you've paid to clear them.
+**Root cause:** `WorldController.cs` explicitly resets the `BlockFarmSnaccoon` progress flag to `false` on every non-Winter season change, and the same pattern applies to the other ~13 location flags (all following the naming convention `<Location>Snaccoon`). This looks intentional in the code, not a bug in the traditional sense — but it means "solving" a Snaccoon blocker is never permanent.
+**Fix** (`Patches/SnaccoonPersistencePatch.cs`): patches `GameSave.SetProgressBoolWorld`/`SetProgressBoolCharacter` to block any write that would set a `*Snaccoon`-suffixed flag back to `false` once it's ever been `true`. Flags belonging to the separate Snaccoon Festival event (`SnaccoonFestival*`, `SnaccoonMail*`, `SnaccoonDLC`) don't match the suffix and are untouched, since that event is meant to repeat yearly.
+
+### Nel'Vari mine keys are consumed every single visit
+**Problem:** Wilt (the Nel'Vari mine gatekeeper) always demands an Adamant/Mithril/Sunite key to enter, no matter how many times you've already paid.
+**Root cause:** `WiltMinesCutscene.cs` treats every mine visit as a fresh transaction — `DetermineMineSize()` removes the key item from inventory unconditionally on every entry.
+**Fix** (`Patches/WiltKeyOncePerTierPatch.cs`): the first time a key tier is spent, it's marked permanently unlocked (own progress flag, doesn't touch the game's save schema). On later visits, the key requirement is skipped for that tier — the mine floor is topped up with a key right before it gets consumed, so the floor-size roll still happens normally but nets zero cost. The dialogue was also rewritten: instead of re-asking "which key will you give me," Wilt now asks "which vein do you want to enter," since re-litigating a payment that's already been made didn't make sense once the tier is free.
+
+### Item icons pop in gradually the first time you visit a crafting building
+**Problem:** Crafting queue/notification icons stay blank for a few seconds before rendering, most noticeable on the first load of a save.
+**Root cause:** Item icons are fetched asynchronously via `PSS.Database.GetData<ItemData>()` (Unity Addressables under the hood, with an LRU cache). The game already has an anti-pop-in mechanism — the loading screen waits on `VisualAssetLoadTracker` before releasing control to the player (`ScenePortalManager.WaitForDecorationVisuals`) — but `PSS.Database` never reports its loads to that tracker, only decoration prefab loads do.
+**Fix** (`Patches/ItemIconLoadTrackingFix.cs`): subscribes to `Database.OnDataStartedLoading`/`OnDataFinishedLoading` and forwards them into `VisualAssetLoadTracker.BeginLoad()`/`EndLoad()`.
+**Status: still under investigation.** Diagnostic logging confirms the hook fires correctly and the tracker count does reach zero, but the pop-in was still reported after this fix. Current suspicion is that the recipe-list icons in the crafting UI panel load on first UI *interaction* (not on scene load), which happens after the loading screen has already closed and isn't gated by it at all — meaning this fix may only help the queue/notification icons, not the full recipe list. Not resolved yet.
+
+### Demolishing a house duplicates the default starter furniture
+**Problem:** Remove the starter furniture from a house, demolish it, rebuild elsewhere — the default window/table/bed/candles reappear, for free, every time.
+**Root cause:** `WorldController.SetPrePlacedDecorations(int scene)` — the method that seeds a house interior with default furniture — sets a `"Preplaced" + scene` progress flag when it's done, but never *checks* that same flag before running. `HouseDemoKit.DestroyHouse()` calls it again after every demolition, so it always reseeds the furniture regardless of whether that scene already got its set. (The sibling logic for "extra" pre-placed decorations a few lines below does check first — this one method was just missed.)
+**Fix** (`Patches/HouseDemolitionDupeFix.cs`): adds the missing check. This method has exactly one caller in the whole game (`HouseDemoKit`), so the patch is narrowly scoped and can't affect anything else.
+
+### Demolishing a house destroys everything inside and resets upgrades
+**Problem:** The game explicitly warns "all contents will be lost and your house will lose all upgrades" before letting you demolish — described as unavoidable, but functionally it means demolition can't be used to relocate a house without losing everything built inside it.
+**Fix** (`Patches/HouseRelocationPatch.cs`): demolition no longer deletes the interior's decorations at all (`HouseDemoKit.DeleteHouseObjects` is now a no-op). The house's tier and customization data (`PlayerHouse`'s `HouseData` — tier, wall/door/window/roof colors, married NPC) is captured at demolition time and silently injected into the next house placed, using the exact same serialization (`ZeroFormatterSerializer`) the game already uses for its own save data, so nothing is hand-rolled. The demolition warning text was also rewritten to describe the new (safe) behavior instead of the old, no-longer-true one. Limitation: the "pending relocation" snapshot is keyed to the default house slot (`playerNumber 0`), which covers single-player; it wasn't built with multiplayer's multiple simultaneous house slots in mind.
+
+### Loading a save always drops you at home with full stats, regardless of where you saved
+**Problem:** Save & exit inside a dungeon, cave, or anywhere away from home — the next load always puts you back at your farmhouse (or region apartment), which is also usable as a free escape from any dangerous situation.
+**Root cause:** Two separate bugs stacked on top of each other:
+1. `CharacterData.position`/`.sceneID` exist in the save schema but are never written anywhere — nothing captures the player's live position/scene when the game saves.
+2. `MainMenuController.PlayGame()` never reads position/scene at all; it always routes to one of a handful of hardcoded "home" spawn points based on which broad region (`CharacterData.map`) you were last in.
+
+Health and mana, by contrast, were already saved and restored correctly (`GameSave.SavePlayerStats`/`LoadPlayerStats`) — the "full mana" impression very likely came from always waking up at home rather than from a missing restore.
+**Fix** (`Patches/ExactResumePatch.cs`): `GameSave.SavePlayerStats` now also captures the player's exact position and current scene index into the save data. `ScenePortalManager.StartGame` — the single choke point all of `PlayGame()`'s branches funnel through — is patched to redirect to that saved position/scene instead of the hardcoded default, for any character that's already past the intro. Health/mana are re-applied once more right after the scene loads, as a safety net. Not covered: NPC/monster state around the player isn't restored, because the game doesn't persist that anywhere for any other system either (wild enemies are respawned fresh by a scene-local spawner every time a scene loads) — reproducing it would mean building an entirely new persistence layer, out of scope here.
+
+### No way to have multiple save slots for the same character, and no Continue button
+**Problem:** Two related gaps: no supported way to keep an isolated duplicate of a save for testing, and no "Continue" option on the main menu — you have to go through Load Game and pick your save from the list every time.
+**Root cause (multiple saves):** the save system already supports multiple files per character name via `characterIndex` (`Name.save`, `Name1.save`, `Name2.save`, ...), but nothing exposes a way to *duplicate* the currently active save into a new slot — that machinery only runs for genuinely new characters.
+**Root cause (Continue):** the game has a fully-built backend for a Continue button (`Wish.LastCharacterPlayed` — `ShouldShowContinueButton()`, `GetLastCharacterPlayedIndex()`) that's never wired to any UI, and never even called: `SetLastCharacterPlayedIndex()`, the method that should record "you just played this character," has an empty body. On top of that, `LastCharacterPlayed.LastTimePlayedDetails` (a static property) is never initialized anywhere, so the very first call to `ShouldShowContinueButton()` in any session throws a `NullReferenceException` before it can even check for a save file — the feature couldn't have worked even if something had called the setter.
+**Fix:**
+- `Patches/SaveSlotCommands.cs` + `Patches/FileTriggerCommandsPatch.cs`: duplicates the current save into the next free `characterIndex` slot, using the game's own `SaveLoadingSystem.WriteCharacterToFile(data, newCharacter: true)`. Exposed as a Quantum Console command (`/duplicatesave`) and as a file-based trigger (drop a file in `BepInEx/plugins/SunHavenQoLFixes/commands/`) for reliability — see note below on why file triggers exist.
+- `Patches/SavePanelDuplicateButtonPatch.cs`: a real "Duplicate" button next to the delete icon on every row of the Load Game screen, so any listed save can be cloned, not just the currently active one.
+- `Patches/ContinuePatch.cs`: makes `SetLastCharacterPlayedIndex()` actually record the last-played character on every `PlayGame()` call; patches `ShouldShowContinueButton()`/`GetLastCharacterPlayedIndex()` to lazily initialize `LastTimePlayedDetails` so they stop crashing; and adds a real "Continue" button to the main menu, cloned from the existing "Play" button (same visual style), that jumps straight into the last-played character.
+
+### Why file-trigger commands exist at all
+BepInEx plugin GameObjects in this game get destroyed partway through the "start game" scene transition (confirmed by instrumenting `OnDisable`/`OnDestroy`) — so a plugin's own `Update()` loop can't be relied on to still be running once you're actually in-game, which broke an earlier keybind-based approach entirely (no key press was ever seen, at any binding). Harmony patches on the *game's own* long-lived objects (`Player.Update()`, `MainMenuController.HomeMenu()`) don't have this problem, since they're IL-level modifications to methods that keep running regardless of our own plugin's object lifetime. `Patches/FileTriggerCommandsPatch.cs` checks for trigger files from inside `Player.Update()` for exactly this reason.
+
+### Menu hierarchy dump (`Patches/MenuHierarchyDump.cs`)
+Not a fix — a diagnostic tool. Dumps the live UI hierarchy (names, RectTransform values, sprites, button/text components) of the main menu screens to a text file. Built because adding real UI elements (the Continue and Duplicate buttons above) requires knowing the actual scene layout, which isn't visible in decompiled C# — only Unity Editor or a running instance shows it. Runs automatically whenever the home menu is shown; writes to `BepInEx/plugins/SunHavenQoLFixes/commands/menu_dump.txt`.
+
+## Known limitations
+
+- Item icon pop-in fix is unconfirmed (see above).
+- House relocation snapshot only covers the single-player default house slot.
+- Everything here was tested manually on macOS against one save file; no automated tests.
