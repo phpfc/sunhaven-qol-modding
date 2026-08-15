@@ -21,19 +21,10 @@ internal static class ConsolidatedAssetBundleLoader
 	// LoadAllAssets e indexamos pelo nome de verdade de cada uma.
 	private static Dictionary<string, Sprite> _spritesByName;
 
-	private static readonly Dictionary<(string guid, string subObject), string> SpriteAssetNames = new()
-	{
-		// Anvil (prova de conceito) -- GUIDs capturados ao vivo do jogo via
-		// AssetReferenceGuidDumpPatch (guid_dump.tsv).
-		[("0b7a1f9d774d956439770e5ea89ceb52", "Anvil_0")] = "Anvil_0",
-		[("b3cc1594a31b17147a54745bf3545304", "Anvil_light_10")] = "Anvil_light_10",
-		[("16b04cfb4c9f24b4ba1a72f9b549a337", "Anvil_Floor")] = "Anvil_Floor",
-	};
-
 	internal static Sprite TryGetSprite(string guid, string subObject)
 	{
 		var key = (guid, subObject ?? string.Empty);
-		if (!SpriteAssetNames.TryGetValue(key, out string assetName))
+		if (!ConsolidatedSpriteMap.Entries.TryGetValue(key, out string assetName))
 		{
 			return null;
 		}
