@@ -48,6 +48,12 @@ Every item below was found by decompiling `SunHaven.Core.dll` / `Assembly-CSharp
 2. Run `python3 tools/extract_sprite_manifest.py` — reads ground-truth rect/pivot/pixels-per-unit/mesh-type straight from the game's own bundles via UnityPy, writes the source PNGs plus `UnityProject/manifest.json`, and regenerates `Patches/ConsolidatedSpriteMap.Generated.cs`.
 3. Build the consolidated bundle with the Unity batchmode command in `docs/superpowers/plans/2026-08-15-asset-consolidation-scaling.md` (runs `UnityProject/Assets/Editor/BuildConsolidatedBundle.cs`, which imports/slices every sprite from the manifest and packs them into one `AssetBundle`).
 4. Run `python3 tools/verify_bundle.py` — confirms the built bundle's sprites match the original game's rect/pivot/PPU/meshType field-for-field before testing in-game.
+5. Deploy the built bundle and rebuild the mod:
+   ```bash
+   cp UnityProject/AssetBundleOutput/decorations_consolidated SunHavenQoLFixes/AssetBundles/decorations_consolidated
+   cd SunHavenQoLFixes && dotnet build
+   ```
+   The `dotnet build` command invokes the `CopyToPlugins` MSBuild target, which copies the bundle into the game's deployed plugin folder automatically, making the new decoration consolidation live in-game.
 
 **Known limitation:** only static sprite layers are consolidated (via `MeshGenSpriteLoader`). `AnimatorController`/`AnimationClip` consolidation is out of scope for this mechanism — those still load through the original small bundles.
 
