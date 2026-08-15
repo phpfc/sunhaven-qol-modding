@@ -8,11 +8,10 @@ Source/
 # Unused scaffold project
 MyFirstMod/
 
-# Asset extraction tooling and output -- large, downloaded/generated, reproducible
-tools/
-UnityProject/
-StageOtherAssets/
-StageCraftingMachines/
+# Asset extraction output -- large, generated, reproducible via UnityPy from the game's
+# own bundles (see README). AtlasConsolidation/ is the proof-of-concept output, also
+# reproducible, also not versioned.
 ExtractedTextures/
+AtlasConsolidation/
 
 .DS_Store
