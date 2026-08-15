@@ -1,0 +1,28 @@
+[
+  {
+    "decoration": "anvil",
+    "sprites": [
+      { "bundle": "otherassets_assets_anvil.bundle", "name": "Anvil_0", "guid": "0b7a1f9d774d956439770e5ea89ceb52" },
+      { "bundle": "otherassets_assets_anvil_light.bundle", "name": "Anvil_light_10", "guid": "b3cc1594a31b17147a54745bf3545304" },
+      { "bundle": "otherassets_assets_anvil_floor.bundle", "name": "Anvil_Floor", "guid": "16b04cfb4c9f24b4ba1a72f9b549a337" }
+    ]
+  },
+  {
+    "decoration": "elven_furnace",
+    "sprites": [
+      { "bundle": "otherassets_assets_elven_furnace.bundle", "name": "Elven_Furnace_0", "guid": "43b792280f14c1b4f829185d51964f82" }
+    ]
+  },
+  {
+    "decoration": "composter_table",
+    "sprites": [
+      { "bundle": "otherassets_assets_compost_crafting_table.bundle", "name": "Compost_Crafting_Table_17", "guid": "c270d8489c7c86c4c97cf72737eb7590" }
+    ]
+  },
+  {
+    "decoration": "elven_crafting_table",
+    "sprites": [
+      { "bundle": "otherassets_assets_elven_crafting_table.bundle", "name": "Elven_Crafting_Table_0", "guid": "339c649d93e074d4bb62059d649188b8" }
+    ]
+  }
+]
