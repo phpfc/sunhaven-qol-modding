@@ -32,6 +32,41 @@ internal static class MainMenuController_PlayGame_TrackLastPlayed_Patch
 	}
 }
 
+// Bug próprio do jogo: LastCharacterPlayed.LastTimePlayedDetails (propriedade estática) nunca
+// é inicializada com uma instância -- ShouldShowContinueButton()/GetLastCharacterPlayedIndex()
+// escrevem "LastTimePlayedDetails.characterIndex = -1" como primeira linha, o que estoura
+// NullReferenceException toda vez que roda antes de qualquer outra coisa ter inicializado essa
+// propriedade (ou seja: sempre, já que nada no jogo faz isso). Garante uma instância antes de
+// deixar os métodos originais rodarem.
+[HarmonyPatch(typeof(LastCharacterPlayed))]
+internal static class LastCharacterPlayed_EnsureInitialized_Patch
+{
+	private static readonly PropertyInfo LastTimePlayedDetailsProperty =
+		AccessTools.Property(typeof(LastCharacterPlayed), "LastTimePlayedDetails");
+
+	private static void EnsureInitialized()
+	{
+		if (LastTimePlayedDetailsProperty.GetValue(null) == null)
+		{
+			LastTimePlayedDetailsProperty.SetValue(null, new LastPlayDetails());
+		}
+	}
+
+	[HarmonyPrefix]
+	[HarmonyPatch(nameof(LastCharacterPlayed.ShouldShowContinueButton))]
+	private static void BeforeShouldShowContinueButton()
+	{
+		EnsureInitialized();
+	}
+
+	[HarmonyPrefix]
+	[HarmonyPatch(nameof(LastCharacterPlayed.GetLastCharacterPlayedIndex))]
+	private static void BeforeGetLastCharacterPlayedIndex()
+	{
+		EnsureInitialized();
+	}
+}
+
 [HarmonyPatch(typeof(MainMenuController), nameof(MainMenuController.HomeMenu))]
 internal static class MainMenuController_HomeMenu_ContinueButtonPatch
 {
@@ -45,7 +80,7 @@ internal static class MainMenuController_HomeMenu_ContinueButtonPatch
 				return;
 			}
 
-			Transform playButtons = __instance.homeMenu.transform.Find("PCHomeMenu/PlayButtons");
+			Transform playButtons = __instance.homeMenu.transform.Find("[PCHomeMenu]/PlayButtons");
 			if (playButtons == null)
 			{
 				Plugin.Log.LogWarning("[Continue] Não achei PCHomeMenu/PlayButtons.");
@@ -72,9 +107,23 @@ internal static class MainMenuController_HomeMenu_ContinueButtonPatch
 					tmp.text = "Continue";
 				}
 
-				UnityEngine.UI.Button button = clone.GetComponent<UnityEngine.UI.Button>();
-				button.onClick.RemoveAllListeners();
+				// RemoveAllListeners() só limpa listeners de script -- os persistentes
+				// (configurados no editor, tipo "abrir seleção de modo") vêm junto no clone e
+				// continuam disparando. Só dá pra garantir um clique limpo destruindo o
+				// componente Button e criando um novo do zero.
+				UnityEngine.UI.Image targetImage = clone.GetComponent<UnityEngine.UI.Image>();
+				UnityEngine.Object.DestroyImmediate(clone.GetComponent<UnityEngine.UI.Button>());
+				UnityEngine.UI.Button button = clone.AddComponent<UnityEngine.UI.Button>();
+				button.targetGraphic = targetImage;
 				button.onClick.AddListener(ContinueCommand.ContinueLastCharacter);
+
+				// A lista de botões cresce pra baixo a partir do topo do container; um botão
+				// a mais empurra o conteúdo pra dentro do espaço dos ícones sociais/Exit, que
+				// ficam ancorados embaixo com posição fixa. Aumenta a altura do container pra
+				// abrir espaço (o pivot embaixo faz isso crescer pra cima, sem mexer no rodapé).
+				RectTransform playButtonsRect = playButtons.GetComponent<RectTransform>();
+				RectTransform playButtonRect = playButton.GetComponent<RectTransform>();
+				playButtonsRect.sizeDelta += new Vector2(0f, playButtonRect.sizeDelta.y + 8f);
 
 				continueButton = clone.transform;
 				Plugin.Log.LogInfo("[Continue] Botão clonado e criado.");
