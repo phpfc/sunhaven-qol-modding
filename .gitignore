@@ -19,3 +19,6 @@ AtlasConsolidation/
 SunHavenQoLFixes/AssetBundles/
 
 .DS_Store
+
+# Isolated git worktrees used for subagent-driven plan execution
+.worktrees/
