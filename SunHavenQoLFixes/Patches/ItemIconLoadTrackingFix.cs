@@ -14,22 +14,9 @@ namespace SunHavenQoLFixes.Patches;
 // tracker que a tela de loading já respeita.
 internal static class ItemIconLoadTrackingFix
 {
-	private static int pendingCount;
-
 	internal static void Apply()
 	{
-		Database.OnDataStartedLoading += id =>
-		{
-			pendingCount++;
-			VisualAssetLoadTracker.BeginLoad();
-			Plugin.Log.LogInfo($"[IconTrack] Início id={id} pendentes={pendingCount} trackerPendentes={VisualAssetLoadTracker.PendingLoads}");
-		};
-		Database.OnDataFinishedLoading += id =>
-		{
-			pendingCount--;
-			VisualAssetLoadTracker.EndLoad();
-			Plugin.Log.LogInfo($"[IconTrack] Fim id={id} pendentes={pendingCount} trackerPendentes={VisualAssetLoadTracker.PendingLoads}");
-		};
-		Plugin.Log.LogInfo("[IconTrack] Hooks do Database registrados.");
+		Database.OnDataStartedLoading += _ => VisualAssetLoadTracker.BeginLoad();
+		Database.OnDataFinishedLoading += _ => VisualAssetLoadTracker.EndLoad();
 	}
 }
