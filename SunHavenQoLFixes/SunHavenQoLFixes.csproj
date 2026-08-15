@@ -77,6 +77,10 @@
       <HintPath>$(ManagedDir)/Unity.TextMeshPro.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="Unity.Addressables">
+      <HintPath>$(ManagedDir)/Unity.Addressables.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 
   <!-- Copia o mod compilado direto para a pasta de plugins do jogo, pra testar rapidamente -->
