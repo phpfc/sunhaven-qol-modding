@@ -81,15 +81,27 @@
       <HintPath>$(ManagedDir)/Unity.Addressables.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>$(ManagedDir)/UnityEngine.AnimationModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>$(ManagedDir)/UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 
-  <!-- Copia o mod compilado direto para a pasta de plugins do jogo, pra testar rapidamente -->
+  <!-- Copia o mod compilado direto para a pasta de plugins do jogo, pra testar rapidamente;
+       inclui o(s) AssetBundle(s) consolidados (ver ConsolidatedAssetBundleLoader.cs) junto. -->
   <Target Name="CopyToPlugins" AfterTargets="Build">
     <ItemGroup>
       <ModOutput Include="$(OutDir)$(AssemblyName).dll" />
+      <ConsolidatedBundles Include="AssetBundles\**\*" />
     </ItemGroup>
     <MakeDir Directories="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)" />
+    <MakeDir Directories="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)/AssetBundles" />
     <Copy SourceFiles="@(ModOutput)" DestinationFolder="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)" />
+    <Copy SourceFiles="@(ConsolidatedBundles)" DestinationFolder="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)/AssetBundles" />
   </Target>
 
 </Project>
