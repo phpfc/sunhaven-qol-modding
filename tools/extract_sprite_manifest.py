@@ -67,6 +67,40 @@ def synthetic_sprite_name(guid, sub_object):
     return f"{guid}_{safe}"
 
 
+def sanitize(value):
+    return "".join(c if c.isalnum() else "_" for c in value)
+
+
+def output_texture_names(group_keys):
+    """(bundle, textureName) -> nome de arquivo unico pra textura de saida.
+
+    Texture2D.m_Name NAO e unico entre bundles: furniture_directional_couch_side, por
+    exemplo, e o nome da textura em tres bundles diferentes, com as mesmas dimensoes e
+    tres cores de sofa diferentes. Agrupar so por nome fundia os tres grupos e recortava
+    todas as sprites da PRIMEIRA textura vista -- duas das tres variantes iam pro jogo
+    com a cor errada (8 sprites, achadas pelo check de pixel de verify_bundle.py).
+
+    Entao o grupo e (bundle, nome) e o nome de saida so ganha sufixo quando ha colisao,
+    pra que as ~490 texturas nao afetadas mantenham o PNG que ja esta commitado."""
+    keys_by_name = {}
+    for key in group_keys:
+        keys_by_name.setdefault(key[1], []).append(key)
+
+    names = {}
+    for tex_name, keys in keys_by_name.items():
+        for bundle, _ in keys:
+            if len(keys) == 1:
+                names[(bundle, tex_name)] = tex_name
+            else:
+                # nome do bundle e unico por construcao (e um arquivo num diretorio)
+                stem = bundle[:-len(".bundle")] if bundle.endswith(".bundle") else bundle
+                names[(bundle, tex_name)] = f"{tex_name}__{sanitize(stem)}"
+
+    if len(set(names.values())) != len(names):
+        raise RuntimeError("nome de textura de saida duplicado -- dois grupos fundiriam de novo")
+    return names
+
+
 def previous_sprite_count():
     """Quantas sprites o manifest.json ja commitado cobre (0 se ainda nao existe)."""
     try:
@@ -74,6 +108,23 @@ def previous_sprite_count():
             return sum(len(t["sprites"]) for t in json.load(f)["textures"])
     except Exception:
         return 0
+
+
+def prune_stale_textures(keep_names):
+    """Apaga PNG (e .meta) de execucoes antigas que nao estao mais no manifest.
+
+    Sem isso, uma textura renomeada/removida continua com assetBundleName gravado no
+    .meta e o Unity a inclui no bundle mesmo assim -- reintroduzindo sprites obsoletas
+    com os mesmos nomes sinteticos das corretas."""
+    removed = 0
+    for entry in sorted(os.listdir(SOURCE_TEXTURES_DIR)):
+        if not entry.endswith(".png") and not entry.endswith(".png.meta"):
+            continue
+        base = entry[:-len(".png.meta")] if entry.endswith(".png.meta") else entry[:-len(".png")]
+        if base not in keep_names:
+            os.remove(os.path.join(SOURCE_TEXTURES_DIR, entry))
+            removed += 1
+    return removed
 
 
 def main():
@@ -117,10 +168,20 @@ def main():
         if info["meshTypeTight"]:
             skipped.append({**sprite_ref, "reason": "usa Tight mesh"})
             continue
+        rect = info["rect"]
+        if any(float(rect[k]) != int(rect[k]) for k in ("x", "y", "width", "height")):
+            # O importer do Unity nao fatia rect fracionario ("rect lies (partially)
+            # outside of texture. Will not generate Sprite for this slice") e a sprite
+            # sumiria do bundle sem aviso nenhum -- arredondar tambem nao serve, mudaria
+            # a geometria em relacao ao jogo. Fica com o carregamento normal do jogo.
+            skipped.append({**sprite_ref, "reason": f"rect nao inteiro ({rect})"})
+            continue
 
         asset_name = synthetic_sprite_name(sprite_ref["guid"], sprite_ref["name"])
         info["asset_name"] = asset_name
-        infos_by_texture.setdefault(info["textureName"], []).append(info)
+        # Chave (bundle, nome): o nome da Texture2D vem do jogo e NAO e unico entre
+        # bundles -- ver output_texture_names().
+        infos_by_texture.setdefault((sprite_ref["bundle"], info["textureName"]), []).append(info)
         guid_map_entries.append((sprite_ref["guid"], sprite_ref["name"], asset_name))
         used.append(sprite_ref)
 
@@ -133,9 +194,11 @@ def main():
         )
 
     os.makedirs(SOURCE_TEXTURES_DIR, exist_ok=True)
+    texture_names = output_texture_names(infos_by_texture.keys())
 
     textures_by_name = {}
-    for tex_name, infos in infos_by_texture.items():
+    for group_key, infos in infos_by_texture.items():
+        tex_name = texture_names[group_key]
         min_x = min(i["rect"]["x"] for i in infos)
         min_y = min(i["rect"]["y"] for i in infos)
         max_x = max(i["rect"]["x"] + i["rect"]["width"] for i in infos)
@@ -166,6 +229,10 @@ def main():
             "single": False,  # sempre Multiple -- ver Global Constraints do plano anterior
             "sprites": sprites,
         }
+
+    removed = prune_stale_textures(set(textures_by_name))
+    if removed:
+        print(f"{removed} arquivo(s) obsoleto(s) removido(s) de {SOURCE_TEXTURES_DIR}")
 
     manifest = {"textures": list(textures_by_name.values())}
     with open(MANIFEST_PATH, "w") as f:

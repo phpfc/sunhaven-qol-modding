@@ -100,7 +100,7 @@ TextureImporter:
       name: b5f22994ab3513f45a21c528483eb66f_jam_maker_close_5
       rect:
         serializedVersion: 2
-        x: 0
+        x: 240
         y: 0
         width: 48
         height: 55
@@ -117,6 +117,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: b5f22994ab3513f45a21c528483eb66f_jam_maker_close_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 55
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -128,6 +149,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      b5f22994ab3513f45a21c528483eb66f_jam_maker_close_0: 0
       b5f22994ab3513f45a21c528483eb66f_jam_maker_close_5: -7931311281737518921
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

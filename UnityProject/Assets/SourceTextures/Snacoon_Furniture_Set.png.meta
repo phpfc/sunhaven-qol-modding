@@ -139,6 +139,48 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_5
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 4
+        width: 55
+        height: 53
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 116
+        width: 87
+        height: 79
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_2
       rect:
         serializedVersion: 2
@@ -212,9 +254,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_0: 0
       ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_1: 1832157282260352431
       ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_2: -4789146225073488851
       ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_3: 7573259828917771149
+      ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_5: 0
       ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_6: 4539164140894578737
       ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_7: -6626930286863728478
   mipmapLimitGroupName: 

@@ -139,6 +139,27 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: ab67d87d86308fb4286982e644552095_orange_furnitureset_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 131
+        width: 20
+        height: 42
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: ab67d87d86308fb4286982e644552095_orange_furnitureset_4
       rect:
         serializedVersion: 2
@@ -243,6 +264,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: ab67d87d86308fb4286982e644552095_orange_furnitureset_11
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 74
+        height: 52
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -257,6 +299,8 @@ TextureImporter:
       ab67d87d86308fb4286982e644552095_orange_furnitureset_0: 5493669097918677342
       ab67d87d86308fb4286982e644552095_orange_furnitureset_1: -8304368510038846885
       ab67d87d86308fb4286982e644552095_orange_furnitureset_10: -2682445175299456376
+      ab67d87d86308fb4286982e644552095_orange_furnitureset_11: 0
+      ab67d87d86308fb4286982e644552095_orange_furnitureset_2: 0
       ab67d87d86308fb4286982e644552095_orange_furnitureset_4: 2565045468489262242
       ab67d87d86308fb4286982e644552095_orange_furnitureset_6: -7893965998023156540
       ab67d87d86308fb4286982e644552095_orange_furnitureset_8: 4725716957525427030

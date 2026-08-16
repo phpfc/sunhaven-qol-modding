@@ -100,8 +100,8 @@ TextureImporter:
       name: 90e1b9b7b8c2334458845c9e48b7a922_interior_rugs_9
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
+        x: 138
+        y: 122
         width: 64
         height: 64
       alignment: 9
@@ -117,6 +117,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: 90e1b9b7b8c2334458845c9e48b7a922_interior_rugs_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 152
+        height: 48
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -128,6 +149,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      90e1b9b7b8c2334458845c9e48b7a922_interior_rugs_15: 0
       90e1b9b7b8c2334458845c9e48b7a922_interior_rugs_9: 3372866737668880047
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

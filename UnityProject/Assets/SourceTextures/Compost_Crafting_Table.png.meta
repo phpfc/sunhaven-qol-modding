@@ -100,8 +100,29 @@ TextureImporter:
       name: c270d8489c7c86c4c97cf72737eb7590_Compost_Crafting_Table_17
       rect:
         serializedVersion: 2
-        x: 0
+        x: 522
         y: 0
+        width: 58
+        height: 85
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: c270d8489c7c86c4c97cf72737eb7590_Compost_Crafting_Table_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 85
         width: 58
         height: 85
       alignment: 9
@@ -129,6 +150,7 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       Compost_Crafting_Table_17: 8911596377397815695
+      c270d8489c7c86c4c97cf72737eb7590_Compost_Crafting_Table_0: 0
       c270d8489c7c86c4c97cf72737eb7590_Compost_Crafting_Table_17: 0
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

@@ -97,10 +97,31 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ff221880fa059974c9061818e245bead_Wornhardt_interior_assests_10
+      name: ff221880fa059974c9061818e245bead_Wornhardt_interior_assests_7
       rect:
         serializedVersion: 2
         x: 0
+        y: 101
+        width: 31
+        height: 61
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ff221880fa059974c9061818e245bead_Wornhardt_interior_assests_10
+      rect:
+        serializedVersion: 2
+        x: 87
         y: 0
         width: 93
         height: 39
@@ -129,6 +150,7 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       ff221880fa059974c9061818e245bead_Wornhardt_interior_assests_10: 722545201353824008
+      ff221880fa059974c9061818e245bead_Wornhardt_interior_assests_7: 0
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -97,27 +97,6 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: f9820618a81ecfb43966adf5c133e66e_Dynus_Altar_Gold_8
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 191
-        height: 136
-      alignment: 9
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 04dd7a94658a0c0c0800000000000000
-      internalID: -4557457734342550208
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: f9820618a81ecfb43966adf5c133e66e_Dynus_Altar_Gold_0
       rect:
         serializedVersion: 2
@@ -134,6 +113,27 @@ TextureImporter:
       bones: []
       spriteID: 9376862de3eb88c60800000000000000
       internalID: 7820709929956173625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f9820618a81ecfb43966adf5c133e66e_Dynus_Altar_Gold_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 191
+        height: 136
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04dd7a94658a0c0c0800000000000000
+      internalID: -4557457734342550208
       vertices: []
       indices: 
       edges: []

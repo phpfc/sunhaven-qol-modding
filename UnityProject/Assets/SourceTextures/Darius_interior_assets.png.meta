@@ -181,6 +181,27 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: dd9c6c88b75850e469efbd240c092774_Darius_interior_assets_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 132
+        width: 81
+        height: 54
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: dd9c6c88b75850e469efbd240c092774_Darius_interior_assets_20
       rect:
         serializedVersion: 2
@@ -234,6 +255,7 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       dd9c6c88b75850e469efbd240c092774_Darius_interior_assets_11: -7374510779125486590
+      dd9c6c88b75850e469efbd240c092774_Darius_interior_assets_16: 0
       dd9c6c88b75850e469efbd240c092774_Darius_interior_assets_17: 1370008655867966620
       dd9c6c88b75850e469efbd240c092774_Darius_interior_assets_18: 7990919038197196007
       dd9c6c88b75850e469efbd240c092774_Darius_interior_assets_19: -4509633708295601764

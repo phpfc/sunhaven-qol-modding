@@ -101,7 +101,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 54
+        y: 108
         width: 33
         height: 54
       alignment: 9
@@ -122,7 +122,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
+        y: 54
         width: 33
         height: 54
       alignment: 9
@@ -134,6 +134,27 @@ TextureImporter:
       bones: []
       spriteID: cbc931ef1a9faa290800000000000000
       internalID: -7878210123983512388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 30c732e69ae372343a187d7683671353_Tea_Kettle_22
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 0
+        width: 33
+        height: 54
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -150,6 +171,7 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       30c732e69ae372343a187d7683671353_Tea_Kettle_0: -3700021611868648963
+      30c732e69ae372343a187d7683671353_Tea_Kettle_22: 0
       30c732e69ae372343a187d7683671353_Tea_Kettle_8: -7878210123983512388
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

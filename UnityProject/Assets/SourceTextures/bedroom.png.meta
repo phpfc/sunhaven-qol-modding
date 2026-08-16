@@ -139,27 +139,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 323ee3efd59e0df438ac9777f992de32_bedroom_14
-      rect:
-        serializedVersion: 2
-        x: 177
-        y: 161
-        width: 36
-        height: 45
-      alignment: 9
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 93daa676efaef8750800000000000000
-      internalID: 6309519981346991417
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: 323ee3efd59e0df438ac9777f992de32_bedroom_3
       rect:
         serializedVersion: 2
@@ -176,6 +155,27 @@ TextureImporter:
       bones: []
       spriteID: 507fbf5ec3eff3210800000000000000
       internalID: 1315049153725462277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 323ee3efd59e0df438ac9777f992de32_bedroom_14
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 161
+        width: 36
+        height: 45
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93daa676efaef8750800000000000000
+      internalID: 6309519981346991417
       vertices: []
       indices: 
       edges: []

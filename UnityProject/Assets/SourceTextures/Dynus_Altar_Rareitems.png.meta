@@ -138,6 +138,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: 1a247a7cab505024f870a323d9c977b7_Dynus_Altar_Rareitems_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 191
+        height: 136
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -149,6 +170,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      1a247a7cab505024f870a323d9c977b7_Dynus_Altar_Rareitems_0: 0
       1a247a7cab505024f870a323d9c977b7_Dynus_Altar_Rareitems_2: 5488460826598768672
       1a247a7cab505024f870a323d9c977b7_Dynus_Altar_Rareitems_8: -5309201157175061879
   mipmapLimitGroupName: 

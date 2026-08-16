@@ -118,6 +118,27 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: 75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_1
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 80
+        width: 72
+        height: 45
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: 75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_2
       rect:
         serializedVersion: 2
@@ -202,6 +223,27 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: 75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_6
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 0
+        width: 27
+        height: 52
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: 75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_7
       rect:
         serializedVersion: 2
@@ -255,10 +297,12 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_0: 6942414575278900033
+      75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_1: 0
       75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_2: -3622457555320662819
       75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_3: -665907083593026710
       75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_4: -2158809316176018188
       75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_5: 6117264822233577896
+      75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_6: 0
       75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_7: -2103087642780886304
       75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_9: 6411578316452641001
   mipmapLimitGroupName: 

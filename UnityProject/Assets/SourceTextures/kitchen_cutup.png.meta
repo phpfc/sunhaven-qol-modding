@@ -100,7 +100,7 @@ TextureImporter:
       name: 65d2a3e92a9d4d346b0672093fc1836a_kitchen_cutup_15
       rect:
         serializedVersion: 2
-        x: 0
+        x: 482
         y: 0
         width: 52
         height: 45
@@ -117,6 +117,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: 65d2a3e92a9d4d346b0672093fc1836a_kitchen_cutup_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 37
+        height: 44
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -128,6 +149,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      65d2a3e92a9d4d346b0672093fc1836a_kitchen_cutup_0: 0
       65d2a3e92a9d4d346b0672093fc1836a_kitchen_cutup_15: 6310856950811856227
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

@@ -127,6 +127,20 @@
       ]
     },
     {
+      "textureName": "shipping_portal_assembled",
+      "path": "Assets/SourceTextures/shipping_portal_assembled.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "7ead2b6f19834df4782c7ceadfc31936_shipping_portal_assembled",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 56.0,
+          "height": 61.0
+        }
+      ]
+    },
+    {
       "textureName": "shipping_portal_pedastle",
       "path": "Assets/SourceTextures/shipping_portal_pedastle.png",
       "single": false,
@@ -186,6 +200,76 @@
           "y": 0.0,
           "width": 9.0,
           "height": 32.0
+        }
+      ]
+    },
+    {
+      "textureName": "window_2",
+      "path": "Assets/SourceTextures/window_2.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "7140503af4b2b4a4bafff168674bb253_window_2",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 48.0,
+          "height": 48.0
+        }
+      ]
+    },
+    {
+      "textureName": "lamps_lanterns",
+      "path": "Assets/SourceTextures/lamps_lanterns.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_12",
+          "x": 38.0,
+          "y": 0.0,
+          "width": 15.0,
+          "height": 29.0
+        },
+        {
+          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_2",
+          "x": 40.0,
+          "y": 80.0,
+          "width": 15.0,
+          "height": 23.0
+        },
+        {
+          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_3",
+          "x": 61.0,
+          "y": 80.0,
+          "width": 15.0,
+          "height": 23.0
+        },
+        {
+          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_4",
+          "x": 82.0,
+          "y": 80.0,
+          "width": 15.0,
+          "height": 23.0
+        },
+        {
+          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_5",
+          "x": 103.0,
+          "y": 80.0,
+          "width": 15.0,
+          "height": 23.0
+        },
+        {
+          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_6",
+          "x": 0.0,
+          "y": 51.0,
+          "width": 15.0,
+          "height": 23.0
+        },
+        {
+          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_9",
+          "x": 90.0,
+          "y": 35.0,
+          "width": 19.0,
+          "height": 39.0
         }
       ]
     },
@@ -279,18 +363,18 @@
           "height": 77.0
         },
         {
-          "name": "323ee3efd59e0df438ac9777f992de32_bedroom_14",
-          "x": 177.0,
-          "y": 161.0,
-          "width": 36.0,
-          "height": 45.0
-        },
-        {
           "name": "323ee3efd59e0df438ac9777f992de32_bedroom_3",
           "x": 0.0,
           "y": 163.0,
           "width": 36.0,
           "height": 69.0
+        },
+        {
+          "name": "323ee3efd59e0df438ac9777f992de32_bedroom_14",
+          "x": 177.0,
+          "y": 161.0,
+          "width": 36.0,
+          "height": 45.0
         },
         {
           "name": "323ee3efd59e0df438ac9777f992de32_bedroom_5",
@@ -827,55 +911,6 @@
       ]
     },
     {
-      "textureName": "lamps_lanterns",
-      "path": "Assets/SourceTextures/lamps_lanterns.png",
-      "single": false,
-      "sprites": [
-        {
-          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_2",
-          "x": 40.0,
-          "y": 45.0,
-          "width": 15.0,
-          "height": 23.0
-        },
-        {
-          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_3",
-          "x": 61.0,
-          "y": 45.0,
-          "width": 15.0,
-          "height": 23.0
-        },
-        {
-          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_4",
-          "x": 82.0,
-          "y": 45.0,
-          "width": 15.0,
-          "height": 23.0
-        },
-        {
-          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_5",
-          "x": 103.0,
-          "y": 45.0,
-          "width": 15.0,
-          "height": 23.0
-        },
-        {
-          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_6",
-          "x": 0.0,
-          "y": 16.0,
-          "width": 15.0,
-          "height": 23.0
-        },
-        {
-          "name": "5ea84c2de3d083244a281a594802fad6_lamps_lanterns_9",
-          "x": 90.0,
-          "y": 0.0,
-          "width": 19.0,
-          "height": 39.0
-        }
-      ]
-    },
-    {
       "textureName": "paintings",
       "path": "Assets/SourceTextures/paintings.png",
       "single": false,
@@ -1102,6 +1137,20 @@
           "x": 0.0,
           "y": 48.0,
           "width": 73.0,
+          "height": 48.0
+        }
+      ]
+    },
+    {
+      "textureName": "gold_nice_couch",
+      "path": "Assets/SourceTextures/gold_nice_couch.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "8cf4d25849e2f66488a4033678152375_gold_nice_couch",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 72.0,
           "height": 48.0
         }
       ]
@@ -1392,6 +1441,13 @@
           "height": 48.0
         },
         {
+          "name": "709d90226e9bd8d4596cded25cd8e175_WG_player_apartment_3",
+          "x": 181.0,
+          "y": 127.0,
+          "width": 16.0,
+          "height": 31.0
+        },
+        {
           "name": "709d90226e9bd8d4596cded25cd8e175_WG_player_apartment_1",
           "x": 128.0,
           "y": 190.0,
@@ -1618,6 +1674,20 @@
       ]
     },
     {
+      "textureName": "Rocking Chair",
+      "path": "Assets/SourceTextures/Rocking Chair.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "53d6e7916a387034da77615c7db69206_Rocking_Chair",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 25.0,
+          "height": 36.0
+        }
+      ]
+    },
+    {
       "textureName": "Big Red Comfy Side Couch",
       "path": "Assets/SourceTextures/Big Red Comfy Side Couch.png",
       "single": false,
@@ -1649,6 +1719,55 @@
           "y": 0.0,
           "width": 94.0,
           "height": 69.0
+        }
+      ]
+    },
+    {
+      "textureName": "Cafe_interior_assets",
+      "path": "Assets/SourceTextures/Cafe_interior_assets.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_26",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 55.0,
+          "height": 94.0
+        },
+        {
+          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_22",
+          "x": 101.0,
+          "y": 190.0,
+          "width": 19.0,
+          "height": 25.0
+        },
+        {
+          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_20",
+          "x": 0.0,
+          "y": 168.0,
+          "width": 30.0,
+          "height": 45.0
+        },
+        {
+          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_5",
+          "x": 15.0,
+          "y": 359.0,
+          "width": 19.0,
+          "height": 18.0
+        },
+        {
+          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_6",
+          "x": 38.0,
+          "y": 358.0,
+          "width": 17.0,
+          "height": 15.0
+        },
+        {
+          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_25",
+          "x": 101.0,
+          "y": 141.0,
+          "width": 32.0,
+          "height": 35.0
         }
       ]
     },
@@ -1691,48 +1810,6 @@
           "y": 0.0,
           "width": 27.0,
           "height": 27.0
-        }
-      ]
-    },
-    {
-      "textureName": "Cafe_interior_assets",
-      "path": "Assets/SourceTextures/Cafe_interior_assets.png",
-      "single": false,
-      "sprites": [
-        {
-          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_22",
-          "x": 101.0,
-          "y": 49.0,
-          "width": 19.0,
-          "height": 25.0
-        },
-        {
-          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_20",
-          "x": 0.0,
-          "y": 27.0,
-          "width": 30.0,
-          "height": 45.0
-        },
-        {
-          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_5",
-          "x": 15.0,
-          "y": 218.0,
-          "width": 19.0,
-          "height": 18.0
-        },
-        {
-          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_6",
-          "x": 38.0,
-          "y": 217.0,
-          "width": 17.0,
-          "height": 15.0
-        },
-        {
-          "name": "c3ee3af68e1a9064abbfe5dd35a786e7_Cafe_interior_assets_25",
-          "x": 101.0,
-          "y": 0.0,
-          "width": 32.0,
-          "height": 35.0
         }
       ]
     },
@@ -1922,6 +1999,13 @@
           "y": 227.0,
           "width": 40.0,
           "height": 45.0
+        },
+        {
+          "name": "dd9c6c88b75850e469efbd240c092774_Darius_interior_assets_16",
+          "x": 8.0,
+          "y": 132.0,
+          "width": 81.0,
+          "height": 54.0
         },
         {
           "name": "dd9c6c88b75850e469efbd240c092774_Darius_interior_assets_20",
@@ -2178,6 +2262,20 @@
       ]
     },
     {
+      "textureName": "couch_side_green",
+      "path": "Assets/SourceTextures/couch_side_green.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "c0b883aac85181a499beb849520e0ac3_couch_side_green",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 40.0,
+          "height": 95.0
+        }
+      ]
+    },
+    {
       "textureName": "hospital_interior_assets",
       "path": "Assets/SourceTextures/hospital_interior_assets.png",
       "single": false,
@@ -2276,8 +2374,8 @@
       ]
     },
     {
-      "textureName": "furniture_directional_couch_side",
-      "path": "Assets/SourceTextures/furniture_directional_couch_side.png",
+      "textureName": "furniture_directional_couch_side__otherassets_assets_furniture_directional_couch_side",
+      "path": "Assets/SourceTextures/furniture_directional_couch_side__otherassets_assets_furniture_directional_couch_side.png",
       "single": false,
       "sprites": [
         {
@@ -2307,59 +2405,17 @@
           "y": 0.0,
           "width": 40.0,
           "height": 95.0
-        },
+        }
+      ]
+    },
+    {
+      "textureName": "couch_side_blue",
+      "path": "Assets/SourceTextures/couch_side_blue.png",
+      "single": false,
+      "sprites": [
         {
-          "name": "c7dc4d41000c44c4194b9ae7d27ae8c4_furniture_directional_couch_side_0",
+          "name": "2e16f8677308a9c4aa320589d3faa492_couch_side_blue",
           "x": 0.0,
-          "y": 0.0,
-          "width": 99.0,
-          "height": 53.0
-        },
-        {
-          "name": "c7dc4d41000c44c4194b9ae7d27ae8c4_furniture_directional_couch_side_2",
-          "x": 144.0,
-          "y": 0.0,
-          "width": 99.0,
-          "height": 42.0
-        },
-        {
-          "name": "c7dc4d41000c44c4194b9ae7d27ae8c4_furniture_directional_couch_side_1",
-          "x": 100.0,
-          "y": 0.0,
-          "width": 40.0,
-          "height": 95.0
-        },
-        {
-          "name": "c7dc4d41000c44c4194b9ae7d27ae8c4_furniture_directional_couch_side_3",
-          "x": 247.0,
-          "y": 0.0,
-          "width": 40.0,
-          "height": 95.0
-        },
-        {
-          "name": "80b89ba8e0f977e48be5117e99064176_furniture_directional_couch_side_3",
-          "x": 247.0,
-          "y": 0.0,
-          "width": 40.0,
-          "height": 95.0
-        },
-        {
-          "name": "80b89ba8e0f977e48be5117e99064176_furniture_directional_couch_side_0",
-          "x": 0.0,
-          "y": 0.0,
-          "width": 99.0,
-          "height": 53.0
-        },
-        {
-          "name": "80b89ba8e0f977e48be5117e99064176_furniture_directional_couch_side_2",
-          "x": 144.0,
-          "y": 0.0,
-          "width": 99.0,
-          "height": 42.0
-        },
-        {
-          "name": "80b89ba8e0f977e48be5117e99064176_furniture_directional_couch_side_1",
-          "x": 100.0,
           "y": 0.0,
           "width": 40.0,
           "height": 95.0
@@ -2387,10 +2443,17 @@
       "sprites": [
         {
           "name": "65d2a3e92a9d4d346b0672093fc1836a_kitchen_cutup_15",
-          "x": 0.0,
+          "x": 482.0,
           "y": 0.0,
           "width": 52.0,
           "height": 45.0
+        },
+        {
+          "name": "65d2a3e92a9d4d346b0672093fc1836a_kitchen_cutup_0",
+          "x": 0.0,
+          "y": 1.0,
+          "width": 37.0,
+          "height": 44.0
         }
       ]
     },
@@ -2555,6 +2618,20 @@
         },
         {
           "name": "e6c64ac10e5ac814aad5c0e81514a959_Red_Quilted_Couch_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 83.0,
+          "height": 45.0
+        }
+      ]
+    },
+    {
+      "textureName": "couch_quilted-red",
+      "path": "Assets/SourceTextures/couch_quilted-red.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "dbcb3762d27023848aa5c95c33fdeb04_couch_quilted_red",
           "x": 0.0,
           "y": 0.0,
           "width": 83.0,
@@ -2841,8 +2918,15 @@
       "single": false,
       "sprites": [
         {
-          "name": "ff221880fa059974c9061818e245bead_Wornhardt_interior_assests_10",
+          "name": "ff221880fa059974c9061818e245bead_Wornhardt_interior_assests_7",
           "x": 0.0,
+          "y": 101.0,
+          "width": 31.0,
+          "height": 61.0
+        },
+        {
+          "name": "ff221880fa059974c9061818e245bead_Wornhardt_interior_assests_10",
+          "x": 87.0,
           "y": 0.0,
           "width": 93.0,
           "height": 39.0
@@ -2983,6 +3067,20 @@
       ]
     },
     {
+      "textureName": "Fire_Icon",
+      "path": "Assets/SourceTextures/Fire_Icon.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "f29994989e632e749b99a566bd310dc8_Fire_Icon",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 48.0,
+          "height": 59.0
+        }
+      ]
+    },
+    {
       "textureName": "wide_bench_0_b",
       "path": "Assets/SourceTextures/wide_bench_0_b.png",
       "single": false,
@@ -3087,10 +3185,17 @@
       "sprites": [
         {
           "name": "90e1b9b7b8c2334458845c9e48b7a922_interior_rugs_9",
-          "x": 0.0,
-          "y": 0.0,
+          "x": 138.0,
+          "y": 122.0,
           "width": 64.0,
           "height": 64.0
+        },
+        {
+          "name": "90e1b9b7b8c2334458845c9e48b7a922_interior_rugs_15",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 152.0,
+          "height": 48.0
         }
       ]
     },
@@ -3228,6 +3333,20 @@
       ]
     },
     {
+      "textureName": "Black Couch Seat",
+      "path": "Assets/SourceTextures/Black Couch Seat.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "2d50a72dc0cfa534591be049c9f299e2_Black_Couch_Seat",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 47.0,
+          "height": 55.0
+        }
+      ]
+    },
+    {
       "textureName": "Basic Fireplace",
       "path": "Assets/SourceTextures/Basic Fireplace.png",
       "single": false,
@@ -3326,6 +3445,20 @@
       ]
     },
     {
+      "textureName": "cloud_couch_V2",
+      "path": "Assets/SourceTextures/cloud_couch_V2.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "6dd4abdb743e2084f84e95a52b71f818_cloud_couch_V2",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 84.0,
+          "height": 48.0
+        }
+      ]
+    },
+    {
       "textureName": "cloud_table",
       "path": "Assets/SourceTextures/cloud_table.png",
       "single": false,
@@ -3394,6 +3527,13 @@
           "height": 75.0
         },
         {
+          "name": "75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_1",
+          "x": 93.0,
+          "y": 80.0,
+          "width": 72.0,
+          "height": 45.0
+        },
+        {
           "name": "75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_2",
           "x": 181.0,
           "y": 114.0,
@@ -3420,6 +3560,13 @@
           "y": 58.0,
           "width": 48.0,
           "height": 33.0
+        },
+        {
+          "name": "75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_6",
+          "x": 61.0,
+          "y": 0.0,
+          "width": 27.0,
+          "height": 52.0
         },
         {
           "name": "75ad61b1fa5abb34581b76c243626c65_ICECREAM_FURN_PNG_7",
@@ -3599,6 +3746,20 @@
       ]
     },
     {
+      "textureName": "leaf_chair",
+      "path": "Assets/SourceTextures/leaf_chair.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "3d172166d4c4a764ab52cdb15da17998_leaf_chair",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 24.0,
+          "height": 43.0
+        }
+      ]
+    },
+    {
       "textureName": "Elven Leaf Couch",
       "path": "Assets/SourceTextures/Elven Leaf Couch.png",
       "single": false,
@@ -3630,6 +3791,20 @@
           "y": 0.0,
           "width": 79.0,
           "height": 31.0
+        }
+      ]
+    },
+    {
+      "textureName": "leaf_couch",
+      "path": "Assets/SourceTextures/leaf_couch.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "81f7461f2ba7e694ca6a840c97c6d98c_leaf_couch",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 83.0,
+          "height": 47.0
         }
       ]
     },
@@ -3709,6 +3884,13 @@
           "height": 44.0
         },
         {
+          "name": "ab67d87d86308fb4286982e644552095_orange_furnitureset_2",
+          "x": 191.0,
+          "y": 131.0,
+          "width": 20.0,
+          "height": 42.0
+        },
+        {
           "name": "ab67d87d86308fb4286982e644552095_orange_furnitureset_4",
           "x": 83.0,
           "y": 83.0,
@@ -3742,6 +3924,13 @@
           "y": 0.0,
           "width": 40.0,
           "height": 69.0
+        },
+        {
+          "name": "ab67d87d86308fb4286982e644552095_orange_furnitureset_11",
+          "x": 168.0,
+          "y": 0.0,
+          "width": 74.0,
+          "height": 52.0
         }
       ]
     },
@@ -3844,6 +4033,104 @@
       ]
     },
     {
+      "textureName": "furniture_directional_couch_side__otherassets_assets_furniture_directional_couch_side2",
+      "path": "Assets/SourceTextures/furniture_directional_couch_side__otherassets_assets_furniture_directional_couch_side2.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "c7dc4d41000c44c4194b9ae7d27ae8c4_furniture_directional_couch_side_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 99.0,
+          "height": 53.0
+        },
+        {
+          "name": "c7dc4d41000c44c4194b9ae7d27ae8c4_furniture_directional_couch_side_2",
+          "x": 144.0,
+          "y": 0.0,
+          "width": 99.0,
+          "height": 42.0
+        },
+        {
+          "name": "c7dc4d41000c44c4194b9ae7d27ae8c4_furniture_directional_couch_side_1",
+          "x": 100.0,
+          "y": 0.0,
+          "width": 40.0,
+          "height": 95.0
+        },
+        {
+          "name": "c7dc4d41000c44c4194b9ae7d27ae8c4_furniture_directional_couch_side_3",
+          "x": 247.0,
+          "y": 0.0,
+          "width": 40.0,
+          "height": 95.0
+        }
+      ]
+    },
+    {
+      "textureName": "couch_side_espresso",
+      "path": "Assets/SourceTextures/couch_side_espresso.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "2444fae3ee3117e4d956bb48c9f8d6cb_couch_side_espresso",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 40.0,
+          "height": 95.0
+        }
+      ]
+    },
+    {
+      "textureName": "furniture_directional_couch_side__otherassets_assets_furniture_directional_couch_side1",
+      "path": "Assets/SourceTextures/furniture_directional_couch_side__otherassets_assets_furniture_directional_couch_side1.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "80b89ba8e0f977e48be5117e99064176_furniture_directional_couch_side_3",
+          "x": 247.0,
+          "y": 0.0,
+          "width": 40.0,
+          "height": 95.0
+        },
+        {
+          "name": "80b89ba8e0f977e48be5117e99064176_furniture_directional_couch_side_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 99.0,
+          "height": 53.0
+        },
+        {
+          "name": "80b89ba8e0f977e48be5117e99064176_furniture_directional_couch_side_2",
+          "x": 144.0,
+          "y": 0.0,
+          "width": 99.0,
+          "height": 42.0
+        },
+        {
+          "name": "80b89ba8e0f977e48be5117e99064176_furniture_directional_couch_side_1",
+          "x": 100.0,
+          "y": 0.0,
+          "width": 40.0,
+          "height": 95.0
+        }
+      ]
+    },
+    {
+      "textureName": "couch_side_black",
+      "path": "Assets/SourceTextures/couch_side_black.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "47a46d618f3c2a14eac2bc4eb48b8379_couch_side_black",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 40.0,
+          "height": 95.0
+        }
+      ]
+    },
+    {
       "textureName": "rug_oval_black",
       "path": "Assets/SourceTextures/rug_oval_black.png",
       "single": false,
@@ -3902,6 +4189,55 @@
           "x": 0.0,
           "y": 49.0,
           "width": 79.0,
+          "height": 45.0
+        }
+      ]
+    },
+    {
+      "textureName": "6sofas",
+      "path": "Assets/SourceTextures/6sofas.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "e7762d9856085f043867cc968b23c7e9_6sofas_0",
+          "x": 0.0,
+          "y": 52.0,
+          "width": 80.0,
+          "height": 45.0
+        },
+        {
+          "name": "e7762d9856085f043867cc968b23c7e9_6sofas_1",
+          "x": 83.0,
+          "y": 52.0,
+          "width": 76.0,
+          "height": 47.0
+        },
+        {
+          "name": "e7762d9856085f043867cc968b23c7e9_6sofas_2",
+          "x": 175.0,
+          "y": 54.0,
+          "width": 72.0,
+          "height": 45.0
+        },
+        {
+          "name": "e7762d9856085f043867cc968b23c7e9_6sofas_3",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 84.0,
+          "height": 45.0
+        },
+        {
+          "name": "e7762d9856085f043867cc968b23c7e9_6sofas_4",
+          "x": 85.0,
+          "y": 0.0,
+          "width": 76.0,
+          "height": 45.0
+        },
+        {
+          "name": "e7762d9856085f043867cc968b23c7e9_6sofas_5",
+          "x": 163.0,
+          "y": 0.0,
+          "width": 84.0,
           "height": 45.0
         }
       ]
@@ -4138,6 +4474,20 @@
       ]
     },
     {
+      "textureName": "withergate_chair",
+      "path": "Assets/SourceTextures/withergate_chair.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "9234fae862624804b995558d6acd0eb2_withergate_chair",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 24.0,
+          "height": 47.0
+        }
+      ]
+    },
+    {
       "textureName": "withergate_chair_4_directions",
       "path": "Assets/SourceTextures/withergate_chair_4_directions.png",
       "single": false,
@@ -4201,6 +4551,20 @@
       ]
     },
     {
+      "textureName": "Cool Cat Couch",
+      "path": "Assets/SourceTextures/Cool Cat Couch.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "11b76d10716259e4f9e2e2a3b6b57b5a_Cool_Cat_Couch",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 172.0,
+          "height": 111.0
+        }
+      ]
+    },
+    {
       "textureName": "cool_cat_couch",
       "path": "Assets/SourceTextures/cool_cat_couch.png",
       "single": false,
@@ -4236,12 +4600,12 @@
       ]
     },
     {
-      "textureName": "gold_bed_covers",
-      "path": "Assets/SourceTextures/gold_bed_covers.png",
+      "textureName": "gold_bed",
+      "path": "Assets/SourceTextures/gold_bed.png",
       "single": false,
       "sprites": [
         {
-          "name": "acf57bf92b2124b45931ef7d9016d659_gold_bed_covers",
+          "name": "b7c30d68a808a2947b6080e4b36eada9_gold_bed",
           "x": 0.0,
           "y": 0.0,
           "width": 74.0,
@@ -4250,12 +4614,12 @@
       ]
     },
     {
-      "textureName": "gold_bed",
-      "path": "Assets/SourceTextures/gold_bed.png",
+      "textureName": "gold_bed_covers",
+      "path": "Assets/SourceTextures/gold_bed_covers.png",
       "single": false,
       "sprites": [
         {
-          "name": "b7c30d68a808a2947b6080e4b36eada9_gold_bed",
+          "name": "acf57bf92b2124b45931ef7d9016d659_gold_bed_covers",
           "x": 0.0,
           "y": 0.0,
           "width": 74.0,
@@ -4279,6 +4643,13 @@
           "name": "1a247a7cab505024f870a323d9c977b7_Dynus_Altar_Rareitems_8",
           "x": 0.0,
           "y": 0.0,
+          "width": 191.0,
+          "height": 136.0
+        },
+        {
+          "name": "1a247a7cab505024f870a323d9c977b7_Dynus_Altar_Rareitems_0",
+          "x": 0.0,
+          "y": 136.0,
           "width": 191.0,
           "height": 136.0
         }
@@ -4332,16 +4703,16 @@
       "single": false,
       "sprites": [
         {
-          "name": "f9820618a81ecfb43966adf5c133e66e_Dynus_Altar_Gold_8",
+          "name": "f9820618a81ecfb43966adf5c133e66e_Dynus_Altar_Gold_0",
           "x": 0.0,
-          "y": 0.0,
+          "y": 136.0,
           "width": 191.0,
           "height": 136.0
         },
         {
-          "name": "f9820618a81ecfb43966adf5c133e66e_Dynus_Altar_Gold_0",
+          "name": "f9820618a81ecfb43966adf5c133e66e_Dynus_Altar_Gold_8",
           "x": 0.0,
-          "y": 136.0,
+          "y": 0.0,
           "width": 191.0,
           "height": 136.0
         }
@@ -4670,6 +5041,20 @@
       ]
     },
     {
+      "textureName": "withergate_anvil",
+      "path": "Assets/SourceTextures/withergate_anvil.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "eabd06a64702dcf46a98c846de324f2a_withergate_anvil",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 49.0,
+          "height": 28.0
+        }
+      ]
+    },
+    {
       "textureName": "anvil1upperglow2",
       "path": "Assets/SourceTextures/anvil1upperglow2.png",
       "single": false,
@@ -4838,20 +5223,6 @@
       ]
     },
     {
-      "textureName": "Bottom_8_frames",
-      "path": "Assets/SourceTextures/Bottom_8_frames.png",
-      "single": false,
-      "sprites": [
-        {
-          "name": "c87438a2fb044fe4f8f79fd6ac6fc002_Bottom_8_frames_0",
-          "x": 0.0,
-          "y": 0.0,
-          "width": 127.0,
-          "height": 90.0
-        }
-      ]
-    },
-    {
       "textureName": "Wishing_Well_2",
       "path": "Assets/SourceTextures/Wishing_Well_2.png",
       "single": false,
@@ -4862,6 +5233,20 @@
           "y": 0.0,
           "width": 77.0,
           "height": 107.0
+        }
+      ]
+    },
+    {
+      "textureName": "Bottom_8_frames",
+      "path": "Assets/SourceTextures/Bottom_8_frames.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "c87438a2fb044fe4f8f79fd6ac6fc002_Bottom_8_frames_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 127.0,
+          "height": 90.0
         }
       ]
     },
@@ -4950,6 +5335,20 @@
       ]
     },
     {
+      "textureName": "icon_Player_House",
+      "path": "Assets/SourceTextures/icon_Player_House.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "71d5bd4f55197d04f8a4582566fb01ba_icon_Player_House",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 251.0,
+          "height": 198.0
+        }
+      ]
+    },
+    {
       "textureName": "dragon_chest",
       "path": "Assets/SourceTextures/dragon_chest.png",
       "single": false,
@@ -4988,6 +5387,20 @@
           "y": 0.0,
           "width": 64.0,
           "height": 50.0
+        }
+      ]
+    },
+    {
+      "textureName": "shipping_portal_nelvari_assembled",
+      "path": "Assets/SourceTextures/shipping_portal_nelvari_assembled.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "a91d8f8ce33b204448538a64eae60b6a_shipping_portal_nelvari_assembled",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 64.0,
+          "height": 80.0
         }
       ]
     },
@@ -5048,6 +5461,76 @@
       ]
     },
     {
+      "textureName": "Player_farm_grass_bundle",
+      "path": "Assets/SourceTextures/Player_farm_grass_bundle.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "af0dfc40b4570fb43acedb039ee86509_Player_farm_grass_bundle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 24.0,
+          "height": 22.0
+        }
+      ]
+    },
+    {
+      "textureName": "grass_props_lined",
+      "path": "Assets/SourceTextures/grass_props_lined.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "56cf7f2dabb672242a3e66246d3616b0_grass_props_lined_25",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 23.0,
+          "height": 17.0
+        }
+      ]
+    },
+    {
+      "textureName": "environment_props_human",
+      "path": "Assets/SourceTextures/environment_props_human.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "779c538b9a8ad7349bbb1f770e81fcfa_environment_props_human_44",
+          "x": 142.0,
+          "y": 14.0,
+          "width": 12.0,
+          "height": 12.0
+        },
+        {
+          "name": "779c538b9a8ad7349bbb1f770e81fcfa_environment_props_human_50",
+          "x": 94.0,
+          "y": 35.0,
+          "width": 10.0,
+          "height": 6.0
+        },
+        {
+          "name": "779c538b9a8ad7349bbb1f770e81fcfa_environment_props_human_43",
+          "x": 98.0,
+          "y": 0.0,
+          "width": 15.0,
+          "height": 10.0
+        },
+        {
+          "name": "779c538b9a8ad7349bbb1f770e81fcfa_environment_props_human_54",
+          "x": 115.0,
+          "y": 6.0,
+          "width": 5.0,
+          "height": 4.0
+        },
+        {
+          "name": "779c538b9a8ad7349bbb1f770e81fcfa_environment_props_human_9",
+          "x": 0.0,
+          "y": 13.0,
+          "width": 14.0,
+          "height": 12.0
+        }
+      ]
+    },
+    {
       "textureName": "human_decal",
       "path": "Assets/SourceTextures/human_decal.png",
       "single": false,
@@ -5079,6 +5562,20 @@
           "y": 0.0,
           "width": 34.0,
           "height": 38.0
+        }
+      ]
+    },
+    {
+      "textureName": "feeding_station_icon",
+      "path": "Assets/SourceTextures/feeding_station_icon.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "34f19246baa12cd449c3ec6cae94aeca_feeding_station_icon",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 41.0,
+          "height": 46.0
         }
       ]
     },
@@ -5132,12 +5629,12 @@
       ]
     },
     {
-      "textureName": "stage2-sheet-glow",
-      "path": "Assets/SourceTextures/stage2-sheet-glow.png",
+      "textureName": "crafting_alchemy",
+      "path": "Assets/SourceTextures/crafting_alchemy.png",
       "single": false,
       "sprites": [
         {
-          "name": "a63a1bd9adb0459459c3b56525f90157_stage2_sheet_glow_7",
+          "name": "a82fd4153cd67b7498e3d5029f9cd381_crafting_alchemy",
           "x": 0.0,
           "y": 0.0,
           "width": 56.0,
@@ -5146,12 +5643,12 @@
       ]
     },
     {
-      "textureName": "crafting_alchemy",
-      "path": "Assets/SourceTextures/crafting_alchemy.png",
+      "textureName": "stage2-sheet-glow",
+      "path": "Assets/SourceTextures/stage2-sheet-glow.png",
       "single": false,
       "sprites": [
         {
-          "name": "a82fd4153cd67b7498e3d5029f9cd381_crafting_alchemy",
+          "name": "a63a1bd9adb0459459c3b56525f90157_stage2_sheet_glow_7",
           "x": 0.0,
           "y": 0.0,
           "width": 56.0,
@@ -5247,6 +5744,20 @@
           "y": 0.0,
           "width": 40.0,
           "height": 72.0
+        }
+      ]
+    },
+    {
+      "textureName": "couch_seat_blue",
+      "path": "Assets/SourceTextures/couch_seat_blue.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "f2abc2f0c2c787741b12c4c32a201a9c_couch_seat_blue",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 47.0,
+          "height": 55.0
         }
       ]
     },
@@ -5475,6 +5986,34 @@
       ]
     },
     {
+      "textureName": "dark_emerald_green_chaise",
+      "path": "Assets/SourceTextures/dark_emerald_green_chaise.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "cbb4d618c8db3294e8dfff6999a6954b_dark_emerald_green_chaise",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 75.0,
+          "height": 44.0
+        }
+      ]
+    },
+    {
+      "textureName": "elegant_chaise",
+      "path": "Assets/SourceTextures/elegant_chaise.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "7bff2e927e2df664aad6d7422522d427_elegant_chaise",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 75.0,
+          "height": 44.0
+        }
+      ]
+    },
+    {
       "textureName": "Beige Chaise Couch",
       "path": "Assets/SourceTextures/Beige Chaise Couch.png",
       "single": false,
@@ -5559,6 +6098,34 @@
       ]
     },
     {
+      "textureName": "8_couches",
+      "path": "Assets/SourceTextures/8_couches.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "6d67e7e2bb7ebdb4e9f615ef460a2a80_8_couches_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 85.0,
+          "height": 46.0
+        },
+        {
+          "name": "6d67e7e2bb7ebdb4e9f615ef460a2a80_8_couches_1",
+          "x": 99.0,
+          "y": 3.0,
+          "width": 85.0,
+          "height": 43.0
+        },
+        {
+          "name": "6d67e7e2bb7ebdb4e9f615ef460a2a80_8_couches_2",
+          "x": 198.0,
+          "y": 1.0,
+          "width": 82.0,
+          "height": 45.0
+        }
+      ]
+    },
+    {
       "textureName": "teal_bubble_couch",
       "path": "Assets/SourceTextures/teal_bubble_couch.png",
       "single": false,
@@ -5625,6 +6192,20 @@
           "y": 62.0,
           "width": 82.0,
           "height": 44.0
+        }
+      ]
+    },
+    {
+      "textureName": "withergate_shipping_portal_assembled",
+      "path": "Assets/SourceTextures/withergate_shipping_portal_assembled.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "b2b84c37eebd5184393bb9b1184665de_withergate_shipping_portal_assembled",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 59.0,
+          "height": 80.0
         }
       ]
     },
@@ -5783,6 +6364,20 @@
       ]
     },
     {
+      "textureName": "jewelry_bench",
+      "path": "Assets/SourceTextures/jewelry_bench.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "f7b7a0421343ad34286054ebb72b0457_jewelry_bench",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 73.0,
+          "height": 53.0
+        }
+      ]
+    },
+    {
       "textureName": "decorations-alone_v2",
       "path": "Assets/SourceTextures/decorations-alone_v2.png",
       "single": false,
@@ -5905,6 +6500,41 @@
           "y": 2.0,
           "width": 31.0,
           "height": 22.0
+        }
+      ]
+    },
+    {
+      "textureName": "player_farm_grass_bundle_nelvari",
+      "path": "Assets/SourceTextures/player_farm_grass_bundle_nelvari.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "dda1153148b68d84c9c1f5f01f3d9cf4_player_farm_grass_bundle_nelvari",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 24.0,
+          "height": 22.0
+        }
+      ]
+    },
+    {
+      "textureName": "grass_props_lined_nelvari",
+      "path": "Assets/SourceTextures/grass_props_lined_nelvari.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "320e46b00a16e15439523589598153e2_grass_props_lined_nelvari_16",
+          "x": 72.0,
+          "y": 0.0,
+          "width": 34.0,
+          "height": 32.0
+        },
+        {
+          "name": "320e46b00a16e15439523589598153e2_grass_props_lined_nelvari_13",
+          "x": 0.0,
+          "y": 4.0,
+          "width": 23.0,
+          "height": 17.0
         }
       ]
     },
@@ -6048,6 +6678,13 @@
       "sprites": [
         {
           "name": "b5f22994ab3513f45a21c528483eb66f_jam_maker_close_5",
+          "x": 240.0,
+          "y": 0.0,
+          "width": 48.0,
+          "height": 55.0
+        },
+        {
+          "name": "b5f22994ab3513f45a21c528483eb66f_jam_maker_close_0",
           "x": 0.0,
           "y": 0.0,
           "width": 48.0,
@@ -6206,6 +6843,20 @@
           "y": 0.0,
           "width": 61.0,
           "height": 68.0
+        }
+      ]
+    },
+    {
+      "textureName": "icon_anvil",
+      "path": "Assets/SourceTextures/icon_anvil.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "b5d1d925d3fb3ee4cb7107f3e36025fd_icon_anvil",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 49.0,
+          "height": 45.0
         }
       ]
     },
@@ -6447,8 +7098,15 @@
       "sprites": [
         {
           "name": "c270d8489c7c86c4c97cf72737eb7590_Compost_Crafting_Table_17",
-          "x": 0.0,
+          "x": 522.0,
           "y": 0.0,
+          "width": 58.0,
+          "height": 85.0
+        },
+        {
+          "name": "c270d8489c7c86c4c97cf72737eb7590_Compost_Crafting_Table_0",
+          "x": 0.0,
+          "y": 85.0,
           "width": 58.0,
           "height": 85.0
         }
@@ -6630,13 +7288,20 @@
         {
           "name": "30c732e69ae372343a187d7683671353_Tea_Kettle_0",
           "x": 0.0,
-          "y": 54.0,
+          "y": 108.0,
           "width": 33.0,
           "height": 54.0
         },
         {
           "name": "30c732e69ae372343a187d7683671353_Tea_Kettle_8",
           "x": 0.0,
+          "y": 54.0,
+          "width": 33.0,
+          "height": 54.0
+        },
+        {
+          "name": "30c732e69ae372343a187d7683671353_Tea_Kettle_22",
+          "x": 231.0,
           "y": 0.0,
           "width": 33.0,
           "height": 54.0
@@ -6805,6 +7470,13 @@
         {
           "name": "76d7b3b39388c374f9a68d930ec42342_Soda_Machine_Crafting_Table_0",
           "x": 0.0,
+          "y": 82.0,
+          "width": 45.0,
+          "height": 82.0
+        },
+        {
+          "name": "76d7b3b39388c374f9a68d930ec42342_Soda_Machine_Crafting_Table_8",
+          "x": 0.0,
           "y": 0.0,
           "width": 45.0,
           "height": 82.0
@@ -6818,6 +7490,20 @@
       "sprites": [
         {
           "name": "c7cd87b8f9f3bc146878159970e6fdb4_Monster_Loom_Idle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 106.0,
+          "height": 75.0
+        }
+      ]
+    },
+    {
+      "textureName": "Monster_Loom",
+      "path": "Assets/SourceTextures/Monster_Loom.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "6a9871d15b498614196e92fc098c4c09_Monster_Loom_0",
           "x": 0.0,
           "y": 0.0,
           "width": 106.0,
@@ -6980,6 +7666,20 @@
       ]
     },
     {
+      "textureName": "keg_crafting_table",
+      "path": "Assets/SourceTextures/keg_crafting_table.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "32776b1d715295f418b25df69799cb78_keg_crafting_table",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 43.0,
+          "height": 58.0
+        }
+      ]
+    },
+    {
       "textureName": "scarecrow_sun_haven",
       "path": "Assets/SourceTextures/scarecrow_sun_haven.png",
       "single": false,
@@ -6990,6 +7690,20 @@
           "y": 0.0,
           "width": 57.0,
           "height": 70.0
+        }
+      ]
+    },
+    {
+      "textureName": "aquarium_placement",
+      "path": "Assets/SourceTextures/aquarium_placement.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "87d2ed753d7f91842acaf7d1bc265579_aquarium_placement",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 142.0,
+          "height": 118.0
         }
       ]
     },
@@ -7190,6 +7904,20 @@
       ]
     },
     {
+      "textureName": "shed_basic_day",
+      "path": "Assets/SourceTextures/shed_basic_day.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "09b14883d6dcf8c4792472ecac3cb6c1_shed_basic_day",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 145.0,
+          "height": 165.0
+        }
+      ]
+    },
+    {
       "textureName": "icon_Aquarium_Spring",
       "path": "Assets/SourceTextures/icon_Aquarium_Spring.png",
       "single": false,
@@ -7270,6 +7998,237 @@
           "y": 0.0,
           "width": 145.0,
           "height": 136.0
+        }
+      ]
+    },
+    {
+      "textureName": "Danger Poster",
+      "path": "Assets/SourceTextures/Danger Poster.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "46452e69b63ebba44b09d8e014559226_Danger_Poster",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 25.0,
+          "height": 33.0
+        }
+      ]
+    },
+    {
+      "textureName": "No Sailing Poster",
+      "path": "Assets/SourceTextures/No Sailing Poster.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "355f33b5a9d75d54d84d53e1a45dfda3_No_Sailing_Poster",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 30.0,
+          "height": 33.0
+        }
+      ]
+    },
+    {
+      "textureName": "Iron Feeding Trough",
+      "path": "Assets/SourceTextures/Iron Feeding Trough.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "ae7838901d96ce045af33eb05cdd6308_Iron_Feeding_Trough",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 21.0,
+          "height": 57.0
+        }
+      ]
+    },
+    {
+      "textureName": "sewer_assets",
+      "path": "Assets/SourceTextures/sewer_assets.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "ee74a5ad30c8184408fe1d9ff261cbe0_Red_Oil_Drum",
+          "x": 35.0,
+          "y": 0.0,
+          "width": 25.0,
+          "height": 42.0
+        },
+        {
+          "name": "ee74a5ad30c8184408fe1d9ff261cbe0_Green_Oil_Drum",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 25.0,
+          "height": 42.0
+        },
+        {
+          "name": "ee74a5ad30c8184408fe1d9ff261cbe0_Blue_Oil_Drum",
+          "x": 70.0,
+          "y": 0.0,
+          "width": 25.0,
+          "height": 42.0
+        },
+        {
+          "name": "ee74a5ad30c8184408fe1d9ff261cbe0_Barrel_Cluster",
+          "x": 20.0,
+          "y": 136.0,
+          "width": 49.0,
+          "height": 63.0
+        }
+      ]
+    },
+    {
+      "textureName": "Worm Infested Apples",
+      "path": "Assets/SourceTextures/Worm Infested Apples.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "2bb4f270cd26fc4459e3585111a76399_Worm_Infested_Apples",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 37.0,
+          "height": 34.0
+        }
+      ]
+    },
+    {
+      "textureName": "Thorny Planter",
+      "path": "Assets/SourceTextures/Thorny Planter.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "d30cae4b7cd5c0b49a183bbcf91864df_Thorny_Planter",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 34.0,
+          "height": 39.0
+        }
+      ]
+    },
+    {
+      "textureName": "Bitey Planter",
+      "path": "Assets/SourceTextures/Bitey Planter.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "18808ee38efee9f4cb0798bb5a8e03b6_Bitey_Planter",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 39.0,
+          "height": 39.0
+        }
+      ]
+    },
+    {
+      "textureName": "Pumpkin Filled Wheelbarrow",
+      "path": "Assets/SourceTextures/Pumpkin Filled Wheelbarrow.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "5466e5a7cd3a9f943988965609096d14_Pumpkin_Filled_Wheelbarrow",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 64.0,
+          "height": 55.0
+        }
+      ]
+    },
+    {
+      "textureName": "Old Scythe",
+      "path": "Assets/SourceTextures/Old Scythe.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "89071f05b255ff547947da4e15c1fbc7_Old_Scythe",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 42.0,
+          "height": 49.0
+        }
+      ]
+    },
+    {
+      "textureName": "Empty Planter",
+      "path": "Assets/SourceTextures/Empty Planter.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "c2ef0c035d66ebb41afab93f3eaaff5a_Empty_Planter",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 33.0,
+          "height": 31.0
+        }
+      ]
+    },
+    {
+      "textureName": "Pipe3",
+      "path": "Assets/SourceTextures/Pipe3.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "f3befee511c7d7f4ca7f08fc738e2457_Pipe3",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 67.0,
+          "height": 53.0
+        }
+      ]
+    },
+    {
+      "textureName": "pipe",
+      "path": "Assets/SourceTextures/pipe.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "110e8014a430b9e4e8018faf5f162c46_pipe",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 53.0,
+          "height": 110.0
+        }
+      ]
+    },
+    {
+      "textureName": "WGBarnInterior_Pipes2",
+      "path": "Assets/SourceTextures/WGBarnInterior_Pipes2.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "5c8ca26d68cf49e48986699ac16e25d7_WGBarnInterior_Pipes2",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 233.0,
+          "height": 56.0
+        }
+      ]
+    },
+    {
+      "textureName": "Hanging Spool of Rope",
+      "path": "Assets/SourceTextures/Hanging Spool of Rope.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "9357ad5ca09d0b845b995cf40fcedbdf_Hanging_Spool_of_Rope",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 10.0,
+          "height": 27.0
+        }
+      ]
+    },
+    {
+      "textureName": "WGBarnInterior_Rake",
+      "path": "Assets/SourceTextures/WGBarnInterior_Rake.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "da4d47e17b8acd745913e99d4b8fec65_WGBarnInterior_Rake",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 23.0,
+          "height": 44.0
         }
       ]
     },
@@ -7659,12 +8618,12 @@
       ]
     },
     {
-      "textureName": "NV_Mana_Siphoner_light",
-      "path": "Assets/SourceTextures/NV_Mana_Siphoner_light.png",
+      "textureName": "icon_NV_Mana_Siphoner",
+      "path": "Assets/SourceTextures/icon_NV_Mana_Siphoner.png",
       "single": false,
       "sprites": [
         {
-          "name": "22869958958cbb0488315a41e78aff27_NV_Mana_Siphoner_light_0",
+          "name": "cd7fd82f48b38c94c8ed4d97337db430_icon_NV_Mana_Siphoner",
           "x": 0.0,
           "y": 0.0,
           "width": 62.0,
@@ -7673,12 +8632,12 @@
       ]
     },
     {
-      "textureName": "icon_NV_Mana_Siphoner",
-      "path": "Assets/SourceTextures/icon_NV_Mana_Siphoner.png",
+      "textureName": "NV_Mana_Siphoner_light",
+      "path": "Assets/SourceTextures/NV_Mana_Siphoner_light.png",
       "single": false,
       "sprites": [
         {
-          "name": "cd7fd82f48b38c94c8ed4d97337db430_icon_NV_Mana_Siphoner",
+          "name": "22869958958cbb0488315a41e78aff27_NV_Mana_Siphoner_light_0",
           "x": 0.0,
           "y": 0.0,
           "width": 62.0,
@@ -8415,6 +9374,20 @@
       ]
     },
     {
+      "textureName": "zaria_empty_bucket",
+      "path": "Assets/SourceTextures/zaria_empty_bucket.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "a8fa947db15eb2a46804087b48fce3b4_zaria_empty_bucket",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 20.0,
+          "height": 21.0
+        }
+      ]
+    },
+    {
       "textureName": "Diamond Display",
       "path": "Assets/SourceTextures/Diamond Display.png",
       "single": false,
@@ -8513,6 +9486,34 @@
       ]
     },
     {
+      "textureName": "Wall Mounted Sword",
+      "path": "Assets/SourceTextures/Wall Mounted Sword.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "9badac80082db9944ad5cf6f9bc22722_Wall_Mounted_Sword",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 45.0,
+          "height": 71.0
+        }
+      ]
+    },
+    {
+      "textureName": "Donovan Town Flag",
+      "path": "Assets/SourceTextures/Donovan Town Flag.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "43eb9871a6df44242ac9570f88eb5345_Donovan_Town_Flag",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 34.0,
+          "height": 65.0
+        }
+      ]
+    },
+    {
       "textureName": "Luminesent Pumpkin",
       "path": "Assets/SourceTextures/Luminesent Pumpkin.png",
       "single": false,
@@ -8527,6 +9528,20 @@
       ]
     },
     {
+      "textureName": "Glowing Flower Lights",
+      "path": "Assets/SourceTextures/Glowing Flower Lights.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "8a86b64b2f3dbcc4a851ad4cc4e04c02_Glowing_Flower_Lights",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 57.0,
+          "height": 55.0
+        }
+      ]
+    },
+    {
       "textureName": "Young Bonsai",
       "path": "Assets/SourceTextures/Young Bonsai.png",
       "single": false,
@@ -8537,6 +9552,20 @@
           "y": 0.0,
           "width": 26.0,
           "height": 26.0
+        }
+      ]
+    },
+    {
+      "textureName": "Woodblock Printed Scroll",
+      "path": "Assets/SourceTextures/Woodblock Printed Scroll.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "34aea096eb2534d4eaf19d7c21e73b61_Woodblock_Printed_Scroll",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 22.0,
+          "height": 41.0
         }
       ]
     },
@@ -8667,6 +9696,20 @@
       ]
     },
     {
+      "textureName": "Moontouched Mirror",
+      "path": "Assets/SourceTextures/Moontouched Mirror.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "25e7b90e3daf1fe4abdb42f893cbcba7_Moontouched_Mirror",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 56.0,
+          "height": 56.0
+        }
+      ]
+    },
+    {
       "textureName": "Model Train Set",
       "path": "Assets/SourceTextures/Model Train Set.png",
       "single": false,
@@ -8723,6 +9766,34 @@
       ]
     },
     {
+      "textureName": "Great Army Guard Banner",
+      "path": "Assets/SourceTextures/Great Army Guard Banner.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "4339fbd64c0f575488d29d1c76ae8eeb_Great_Army_Guard_Banner",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 64.0,
+          "height": 64.0
+        }
+      ]
+    },
+    {
+      "textureName": "Hanging Shortsword",
+      "path": "Assets/SourceTextures/Hanging Shortsword.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "cb0bc08a33133304e846936bbfcbfcf0_Hanging_Shortsword",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 25.0,
+          "height": 28.0
+        }
+      ]
+    },
+    {
       "textureName": "Honorific Katana",
       "path": "Assets/SourceTextures/Honorific Katana.png",
       "single": false,
@@ -8733,6 +9804,34 @@
           "y": 0.0,
           "width": 58.0,
           "height": 62.0
+        }
+      ]
+    },
+    {
+      "textureName": "Watercolor Tiger Wall Scroll",
+      "path": "Assets/SourceTextures/Watercolor Tiger Wall Scroll.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "1d6d5aaf6ba47ec408e593355ce86cce_Watercolor_Tiger_Wall_Scroll",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 38.0,
+          "height": 70.0
+        }
+      ]
+    },
+    {
+      "textureName": "Wall Hanging Necklace",
+      "path": "Assets/SourceTextures/Wall Hanging Necklace.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "ea4d487831ca1354680802e00dc7d127_Wall_Hanging_Necklace",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 25.0,
+          "height": 41.0
         }
       ]
     },
@@ -8779,6 +9878,20 @@
       ]
     },
     {
+      "textureName": "Elven Lore Tapestry",
+      "path": "Assets/SourceTextures/Elven Lore Tapestry.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "b1bbb16f6d7e48d4b9cddaad2a97f2f3_Elven_Lore_Tapestry",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 100.0,
+          "height": 72.0
+        }
+      ]
+    },
+    {
       "textureName": "Personal Med Kit",
       "path": "Assets/SourceTextures/Personal Med Kit.png",
       "single": false,
@@ -8817,6 +9930,20 @@
           "y": 0.0,
           "width": 108.0,
           "height": 61.0
+        }
+      ]
+    },
+    {
+      "textureName": "Neon Sign",
+      "path": "Assets/SourceTextures/Neon Sign.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "b0352a9c952939b448419528afaa1210_Neon_Sign_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 85.0,
+          "height": 63.0
         }
       ]
     },
@@ -8891,6 +10018,34 @@
       ]
     },
     {
+      "textureName": "Deeps Treasure Map",
+      "path": "Assets/SourceTextures/Deeps Treasure Map.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "3b7ae601a13f99844a1e84ff6adee92f_Deeps_Treasure_Map",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 60.0,
+          "height": 40.0
+        }
+      ]
+    },
+    {
+      "textureName": "Chronologically Coordinated Clocks",
+      "path": "Assets/SourceTextures/Chronologically Coordinated Clocks.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "6dfa41fd243ec704b979c53f2703d92d_Chronologically_Coordinated_Clocks",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 103.0,
+          "height": 50.0
+        }
+      ]
+    },
+    {
       "textureName": "Magnifying Glass Collection",
       "path": "Assets/SourceTextures/Magnifying Glass Collection.png",
       "single": false,
@@ -8915,6 +10070,62 @@
           "y": 0.0,
           "width": 59.0,
           "height": 62.0
+        }
+      ]
+    },
+    {
+      "textureName": "Mona-Vara",
+      "path": "Assets/SourceTextures/Mona-Vara.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "c2523515b1d316e4895d8f18f21174c8_Mona_Vara",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 113.0,
+          "height": 82.0
+        }
+      ]
+    },
+    {
+      "textureName": "air_hockey",
+      "path": "Assets/SourceTextures/air_hockey.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "1522548c92b91214286295294ad76577_air_hockey_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 40.0,
+          "height": 79.0
+        }
+      ]
+    },
+    {
+      "textureName": "foosball_table",
+      "path": "Assets/SourceTextures/foosball_table.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "83dd410de81620849833b1bda25907dd_foosball_table_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 52.0,
+          "height": 80.0
+        }
+      ]
+    },
+    {
+      "textureName": "pinball_machine",
+      "path": "Assets/SourceTextures/pinball_machine.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "c1bc275f30a3be941a7cbae640479ea8_pinball_machine_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 40.0,
+          "height": 100.0
         }
       ]
     },
@@ -9246,6 +10457,20 @@
           "height": 54.0
         },
         {
+          "name": "ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_5",
+          "x": 238.0,
+          "y": 4.0,
+          "width": 55.0,
+          "height": 53.0
+        },
+        {
+          "name": "ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_0",
+          "x": 4.0,
+          "y": 116.0,
+          "width": 87.0,
+          "height": 79.0
+        },
+        {
           "name": "ab8a86103a1831c4baf2699ddceb9f88_Snacoon_Furniture_Set_2",
           "x": 194.0,
           "y": 118.0,
@@ -9458,6 +10683,34 @@
       ]
     },
     {
+      "textureName": "SmallAquarium",
+      "path": "Assets/SourceTextures/SmallAquarium.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "88f9f8f87dbbca14fa00e51af14e8765_SmallAquarium",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 142.0,
+          "height": 118.0
+        }
+      ]
+    },
+    {
+      "textureName": "aquarium_glass",
+      "path": "Assets/SourceTextures/aquarium_glass.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "f5391a7a124e73f44b95154f6489f457_aquarium_glass",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 142.0,
+          "height": 118.0
+        }
+      ]
+    },
+    {
       "textureName": "Aquarium_Cover_WG",
       "path": "Assets/SourceTextures/Aquarium_Cover_WG.png",
       "single": false,
@@ -9660,6 +10913,20 @@
       "sprites": [
         {
           "name": "f2b5b49fc4c70e04f89cf7a0290591a6_snaccoon_wearing_ghost_costume_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 157.0,
+          "height": 106.0
+        }
+      ]
+    },
+    {
+      "textureName": "sleeping_monster",
+      "path": "Assets/SourceTextures/sleeping_monster.png",
+      "single": false,
+      "sprites": [
+        {
+          "name": "628e61bed723a7b4ba374ee1b85b353e_sleeping_monster",
           "x": 0.0,
           "y": 0.0,
           "width": 157.0,

@@ -101,7 +101,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
+        y: 82
         width: 45
         height: 82
       alignment: 9
@@ -113,6 +113,27 @@ TextureImporter:
       bones: []
       spriteID: ce4264118ad970940800000000000000
       internalID: 5262348034775590124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 76d7b3b39388c374f9a68d930ec42342_Soda_Machine_Crafting_Table_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 45
+        height: 82
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -129,6 +150,7 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       76d7b3b39388c374f9a68d930ec42342_Soda_Machine_Crafting_Table_0: 5262348034775590124
+      76d7b3b39388c374f9a68d930ec42342_Soda_Machine_Crafting_Table_8: 0
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

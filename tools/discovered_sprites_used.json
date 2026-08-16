@@ -67,6 +67,12 @@
   },
   {
     "decoration": "Sun Haven Selling Portal",
+    "bundle": "otherassets_assets_shipping_portal_assembled.bundle",
+    "name": "shipping_portal_assembled",
+    "guid": "7ead2b6f19834df4782c7ceadfc31936"
+  },
+  {
+    "decoration": "Sun Haven Selling Portal",
     "bundle": "otherassets_assets_shipping_portal_pedastle.bundle",
     "name": "shipping_portal_pedastle",
     "guid": "dde84fc60e696f246bbfe54f90336bd0"
@@ -100,6 +106,18 @@
     "bundle": "otherassets_assets_tiled_fences.bundle",
     "name": "tiled_fences_2",
     "guid": "9297cf547e2541d44a64a0b9da1ac589"
+  },
+  {
+    "decoration": "Large Window",
+    "bundle": "otherassets_assets_window_2.bundle",
+    "name": "window_2",
+    "guid": "7140503af4b2b4a4bafff168674bb253"
+  },
+  {
+    "decoration": "Lantern",
+    "bundle": "otherassets_assets_lamps_lanterns.bundle",
+    "name": "lamps_lanterns_12",
+    "guid": "5ea84c2de3d083244a281a594802fad6"
   },
   {
     "decoration": "Blue Rug",
@@ -644,13 +662,13 @@
   {
     "decoration": "Yellow Bed",
     "bundle": "otherassets_assets_bedroom.bundle",
-    "name": "bedroom_14",
+    "name": "bedroom_3",
     "guid": "323ee3efd59e0df438ac9777f992de32"
   },
   {
     "decoration": "Yellow Bed",
     "bundle": "otherassets_assets_bedroom.bundle",
-    "name": "bedroom_3",
+    "name": "bedroom_14",
     "guid": "323ee3efd59e0df438ac9777f992de32"
   },
   {
@@ -700,6 +718,12 @@
     "bundle": "otherassets_assets_goldcouch.bundle",
     "name": "Gold Couch_2",
     "guid": "283637e460fbf67409af0026d03430fe"
+  },
+  {
+    "decoration": "Gold Couch",
+    "bundle": "otherassets_assets_gold_nice_couch.bundle",
+    "name": "gold_nice_couch",
+    "guid": "8cf4d25849e2f66488a4033678152375"
   },
   {
     "decoration": "Gold Couch",
@@ -853,6 +877,12 @@
   },
   {
     "decoration": "Withergate Apartment Chair",
+    "bundle": "otherassets_assets_wg_player_apartment.bundle",
+    "name": "WG_player_apartment_3",
+    "guid": "709d90226e9bd8d4596cded25cd8e175"
+  },
+  {
+    "decoration": "Withergate Apartment Chair",
     "bundle": "otherassets_assets_withergate_player_apartment_chair_4_directions.bundle",
     "name": "Withergate_Player_Apartment_Chair_4_Directions_0",
     "guid": "088b23497af7f4a43bc58869af84c78e"
@@ -925,6 +955,12 @@
   },
   {
     "decoration": "Rocking Chair",
+    "bundle": "otherassets_assets_rockingchair.bundle",
+    "name": "Rocking Chair",
+    "guid": "53d6e7916a387034da77615c7db69206"
+  },
+  {
+    "decoration": "Rocking Chair",
     "bundle": "otherassets_assets_rocking_chair.bundle",
     "name": "rocking_chair_1",
     "guid": "04ba40445eff36b4ea9b415344182c7e"
@@ -952,6 +988,12 @@
     "bundle": "otherassets_assets_bigredcomfysidecouch.bundle",
     "name": "Big Red Comfy Side Couch_3",
     "guid": "e148b5df2d5e7c443bb148151f654f7b"
+  },
+  {
+    "decoration": "Big Red Comfy Couch",
+    "bundle": "otherassets_assets_cafe_interior_assets.bundle",
+    "name": "Cafe_interior_assets_26",
+    "guid": "c3ee3af68e1a9064abbfe5dd35a786e7"
   },
   {
     "decoration": "Big Red Comfy Couch",
@@ -1141,6 +1183,12 @@
   },
   {
     "decoration": "Royal Withergate Fireplace",
+    "bundle": "otherassets_assets_darius_interior_assets.bundle",
+    "name": "Darius_interior_assets_16",
+    "guid": "dd9c6c88b75850e469efbd240c092774"
+  },
+  {
+    "decoration": "Royal Withergate Fireplace",
     "bundle": "otherassets_assets_darius_fireplace.bundle",
     "name": "darius_fireplace_0",
     "guid": "1f4828dc2464ab845acc0050e4edd716"
@@ -1255,6 +1303,12 @@
   },
   {
     "decoration": "Light Green Couch",
+    "bundle": "otherassets_assets_couch_side_green.bundle",
+    "name": "couch_side_green",
+    "guid": "c0b883aac85181a499beb849520e0ac3"
+  },
+  {
+    "decoration": "Light Green Couch",
     "bundle": "otherassets_assets_lightgreensidecouch.bundle",
     "name": "Light Green Side Couch_3",
     "guid": "1605dd2996cbc1b48a960a281d981f60"
@@ -1338,6 +1392,12 @@
     "guid": "3fbfae3a6fb34df4ca3f778671c4bedc"
   },
   {
+    "decoration": "Blue Cushion Side Couch",
+    "bundle": "otherassets_assets_couch_side_blue.bundle",
+    "name": "couch_side_blue",
+    "guid": "2e16f8677308a9c4aa320589d3faa492"
+  },
+  {
     "decoration": "Collector's Shelf",
     "bundle": "otherassets_assets_jun_shelf.bundle",
     "name": "Jun_shelf",
@@ -1360,6 +1420,12 @@
     "bundle": "otherassets_assets_brownleathersidecouchseat.bundle",
     "name": "Brown Leather Side Couch Seat_2",
     "guid": "ba0c81205859fce4dad3a513fe31ae60"
+  },
+  {
+    "decoration": "Brown Leather Couch Seat",
+    "bundle": "otherassets_assets_kitchen_cutup.bundle",
+    "name": "kitchen_cutup_0",
+    "guid": "65d2a3e92a9d4d346b0672093fc1836a"
   },
   {
     "decoration": "Brown Leather Couch Seat",
@@ -1438,6 +1504,12 @@
     "bundle": "otherassets_assets_redquiltedcouch.bundle",
     "name": "Red Quilted Couch_0",
     "guid": "e6c64ac10e5ac814aad5c0e81514a959"
+  },
+  {
+    "decoration": "Red Quilted Couch",
+    "bundle": "otherassets_assets_couch_quilted-red.bundle",
+    "name": "couch_quilted-red",
+    "guid": "dbcb3762d27023848aa5c95c33fdeb04"
   },
   {
     "decoration": "Bunny Carrot Painting",
@@ -1626,6 +1698,12 @@
     "guid": "941ee15a5f23fef46b719867b308cc1b"
   },
   {
+    "decoration": "Mouse Buddy Decoration",
+    "bundle": "otherassets_assets_wornhardt_interior_assests.bundle",
+    "name": "Wornhardt_interior_assests_7",
+    "guid": "ff221880fa059974c9061818e245bead"
+  },
+  {
     "decoration": "Dark Teal Sink Counter",
     "bundle": "otherassets_assets_wornhardt_interior_assests.bundle",
     "name": "Wornhardt_interior_assests_10",
@@ -1666,6 +1744,12 @@
     "bundle": "otherassets_assets_campfire.bundle",
     "name": "campfire_1",
     "guid": "dc8c9942d6b363a4fa2763c2f118eb2c"
+  },
+  {
+    "decoration": "Camp Fire",
+    "bundle": "otherassets_assets_fire_icon.bundle",
+    "name": "Fire_Icon",
+    "guid": "f29994989e632e749b99a566bd310dc8"
   },
   {
     "decoration": "Camp Fire",
@@ -1764,6 +1848,12 @@
     "guid": "c10b0e4108e36544182f8c628f8d177d"
   },
   {
+    "decoration": "Long Red Desert Rug",
+    "bundle": "otherassets_assets_interior_rugs.bundle",
+    "name": "interior_rugs_15",
+    "guid": "90e1b9b7b8c2334458845c9e48b7a922"
+  },
+  {
     "decoration": "Neon Bat",
     "bundle": "otherassets_assets_neon_bat.bundle",
     "name": "neon_bat",
@@ -1804,6 +1894,12 @@
     "bundle": "otherassets_assets_black_couch_seat.bundle",
     "name": "black_couch_seat_0",
     "guid": "bed2c8732335a9a4a9e74e72775d518f"
+  },
+  {
+    "decoration": "Black Couch Seat",
+    "bundle": "otherassets_assets_blackcouchseat.bundle",
+    "name": "Black Couch Seat",
+    "guid": "2d50a72dc0cfa534591be049c9f299e2"
   },
   {
     "decoration": "Black Couch Seat",
@@ -1858,6 +1954,12 @@
     "bundle": "otherassets_assets_cloud_couch.bundle",
     "name": "cloud_couch_1",
     "guid": "e6478be5e897460418058f1f62c470ee"
+  },
+  {
+    "decoration": "Cloud Couch",
+    "bundle": "otherassets_assets_cloud_couch_v2.bundle",
+    "name": "cloud_couch_V2",
+    "guid": "6dd4abdb743e2084f84e95a52b71f818"
   },
   {
     "decoration": "Cloud Couch",
@@ -1921,6 +2023,12 @@
   },
   {
     "decoration": "Ice Cream Couch",
+    "bundle": "otherassets_assets_icecream_furn.bundle",
+    "name": "ICECREAM_FURN.PNG_1",
+    "guid": "75ad61b1fa5abb34581b76c243626c65"
+  },
+  {
+    "decoration": "Ice Cream Couch",
     "bundle": "otherassets_assets_icecreamcouch.bundle",
     "name": "Ice Cream Couch_0",
     "guid": "e8f359b1f9978cd4db150b461663167e"
@@ -1960,6 +2068,12 @@
     "bundle": "otherassets_assets_icecreamchair.bundle",
     "name": "Ice Cream Chair_2",
     "guid": "b402c69b477953149989675f7e3fd1e0"
+  },
+  {
+    "decoration": "Ice Cream Chair",
+    "bundle": "otherassets_assets_icecream_furn.bundle",
+    "name": "ICECREAM_FURN.PNG_6",
+    "guid": "75ad61b1fa5abb34581b76c243626c65"
   },
   {
     "decoration": "Ice Cream Chair",
@@ -2029,6 +2143,12 @@
   },
   {
     "decoration": "Elven Leaf Chair",
+    "bundle": "otherassets_assets_leaf_chair.bundle",
+    "name": "leaf_chair",
+    "guid": "3d172166d4c4a764ab52cdb15da17998"
+  },
+  {
+    "decoration": "Elven Leaf Chair",
     "bundle": "otherassets_assets_elvenleafchair.bundle",
     "name": "Elven Leaf Chair_3",
     "guid": "1324a6e0b2f814649b0c3983d4a2f607"
@@ -2044,6 +2164,12 @@
     "bundle": "otherassets_assets_elvenleafcouch.bundle",
     "name": "Elven Leaf Couch_0",
     "guid": "ff2746ca49564284b81cfe8d4a4efd66"
+  },
+  {
+    "decoration": "Elven Leaf Couch",
+    "bundle": "otherassets_assets_leaf_couch.bundle",
+    "name": "leaf_couch",
+    "guid": "81f7461f2ba7e694ca6a840c97c6d98c"
   },
   {
     "decoration": "Elven Leaf Couch",
@@ -2113,6 +2239,12 @@
   },
   {
     "decoration": "Orange Slice Chair",
+    "bundle": "otherassets_assets_orange_furnitureset.bundle",
+    "name": "orange_furnitureset_2",
+    "guid": "ab67d87d86308fb4286982e644552095"
+  },
+  {
+    "decoration": "Orange Slice Chair",
     "bundle": "otherassets_assets_orange_furniture_set.bundle",
     "name": "orange_furniture_set_2",
     "guid": "371d0fc6b215754459eff5d08c2cbb8a"
@@ -2173,6 +2305,12 @@
   },
   {
     "decoration": "Orange Slice Couch",
+    "bundle": "otherassets_assets_orange_furnitureset.bundle",
+    "name": "orange_furnitureset_11",
+    "guid": "ab67d87d86308fb4286982e644552095"
+  },
+  {
+    "decoration": "Orange Slice Couch",
     "bundle": "otherassets_assets_orangeslicecouch.bundle",
     "name": "Orange Slice Couch_1",
     "guid": "7cc72a5ef1ad16240b473537b949408d"
@@ -2203,6 +2341,12 @@
   },
   {
     "decoration": "Espresso Cushioned Couch",
+    "bundle": "otherassets_assets_couch_side_espresso.bundle",
+    "name": "couch_side_espresso",
+    "guid": "2444fae3ee3117e4d956bb48c9f8d6cb"
+  },
+  {
+    "decoration": "Espresso Cushioned Couch",
     "bundle": "otherassets_assets_furniture_directional_couch_side2.bundle",
     "name": "furniture_directional_couch_side_1",
     "guid": "c7dc4d41000c44c4194b9ae7d27ae8c4"
@@ -2236,6 +2380,12 @@
     "bundle": "otherassets_assets_furniture_directional_couch_side1.bundle",
     "name": "furniture_directional_couch_side_1",
     "guid": "80b89ba8e0f977e48be5117e99064176"
+  },
+  {
+    "decoration": "Black Cushioned Couch",
+    "bundle": "otherassets_assets_couch_side_black.bundle",
+    "name": "couch_side_black",
+    "guid": "47a46d618f3c2a14eac2bc4eb48b8379"
   },
   {
     "decoration": "Black Ornate Oval Rug",
@@ -2269,9 +2419,21 @@
   },
   {
     "decoration": "Yellow Deep Couch",
+    "bundle": "otherassets_assets_6sofas.bundle",
+    "name": "6sofas_0",
+    "guid": "e7762d9856085f043867cc968b23c7e9"
+  },
+  {
+    "decoration": "Yellow Deep Couch",
     "bundle": "otherassets_assets_yellow_deep_couch.bundle",
     "name": "yellow_deep_couch_0",
     "guid": "c5b2663567a48d7418b4a97dca64c67f"
+  },
+  {
+    "decoration": "Red Burst Couch",
+    "bundle": "otherassets_assets_6sofas.bundle",
+    "name": "6sofas_1",
+    "guid": "e7762d9856085f043867cc968b23c7e9"
   },
   {
     "decoration": "Red Burst Couch",
@@ -2311,6 +2473,12 @@
   },
   {
     "decoration": "Light Gray Diamond Couch",
+    "bundle": "otherassets_assets_6sofas.bundle",
+    "name": "6sofas_2",
+    "guid": "e7762d9856085f043867cc968b23c7e9"
+  },
+  {
+    "decoration": "Light Gray Diamond Couch",
     "bundle": "otherassets_assets_lightgraydiamondcouch.bundle",
     "name": "Light Gray Diamond Couch_0",
     "guid": "744c577f4e912a0428e8d8ac0ccccd16"
@@ -2320,6 +2488,12 @@
     "bundle": "otherassets_assets_lightgraydiamondcouch.bundle",
     "name": "Light Gray Diamond Couch_2",
     "guid": "744c577f4e912a0428e8d8ac0ccccd16"
+  },
+  {
+    "decoration": "Blue Velvet Couch",
+    "bundle": "otherassets_assets_6sofas.bundle",
+    "name": "6sofas_3",
+    "guid": "e7762d9856085f043867cc968b23c7e9"
   },
   {
     "decoration": "Blue Velvet Couch",
@@ -2344,6 +2518,12 @@
     "bundle": "otherassets_assets_blue_velvet_couch.bundle",
     "name": "blue_velvet_couch_3",
     "guid": "cee1d547a933d6a4caa158d17edaa578"
+  },
+  {
+    "decoration": "Brown Geo Couch",
+    "bundle": "otherassets_assets_6sofas.bundle",
+    "name": "6sofas_4",
+    "guid": "e7762d9856085f043867cc968b23c7e9"
   },
   {
     "decoration": "Brown Geo Couch",
@@ -2389,6 +2569,12 @@
   },
   {
     "decoration": "Earthy Striped Couch",
+    "bundle": "otherassets_assets_6sofas.bundle",
+    "name": "6sofas_5",
+    "guid": "e7762d9856085f043867cc968b23c7e9"
+  },
+  {
+    "decoration": "Earthy Striped Couch",
     "bundle": "otherassets_assets_earthy_striped_couch.bundle",
     "name": "earthy_striped_couch_2",
     "guid": "aabbd6c4d6baec54abfa899485249783"
@@ -2416,6 +2602,12 @@
     "bundle": "otherassets_assets_withergatecouch.bundle",
     "name": "withergatecouch_0",
     "guid": "bf5f5606f1ca782469386ff46404eb22"
+  },
+  {
+    "decoration": "Withergate Chair",
+    "bundle": "otherassets_assets_withergate_chair.bundle",
+    "name": "withergate_chair",
+    "guid": "9234fae862624804b995558d6acd0eb2"
   },
   {
     "decoration": "Withergate Chair",
@@ -2467,6 +2659,12 @@
   },
   {
     "decoration": "Cool Cat Couch",
+    "bundle": "otherassets_assets_coolcatcouch.bundle",
+    "name": "Cool Cat Couch",
+    "guid": "11b76d10716259e4f9e2e2a3b6b57b5a"
+  },
+  {
+    "decoration": "Cool Cat Couch",
     "bundle": "otherassets_assets_cool_cat_couch.bundle",
     "name": "cool_cat_couch_2",
     "guid": "f5b3b9a1c8618dc49815874f16334a55"
@@ -2503,15 +2701,15 @@
   },
   {
     "decoration": "Gold Bed",
-    "bundle": "otherassets_assets_gold_bed_covers.bundle",
-    "name": "gold_bed_covers",
-    "guid": "acf57bf92b2124b45931ef7d9016d659"
-  },
-  {
-    "decoration": "Gold Bed",
     "bundle": "otherassets_assets_gold_bed.bundle",
     "name": "gold_bed",
     "guid": "b7c30d68a808a2947b6080e4b36eada9"
+  },
+  {
+    "decoration": "Gold Bed",
+    "bundle": "otherassets_assets_gold_bed_covers.bundle",
+    "name": "gold_bed_covers",
+    "guid": "acf57bf92b2124b45931ef7d9016d659"
   },
   {
     "decoration": "Dynus Altar Rareitems",
@@ -2523,6 +2721,12 @@
     "decoration": "Dynus Altar Rareitems",
     "bundle": "otherassets_assets_dynus_altar_rareitems.bundle",
     "name": "Dynus_Altar_Rareitems_8",
+    "guid": "1a247a7cab505024f870a323d9c977b7"
+  },
+  {
+    "decoration": "Dynus Altar Rareitems",
+    "bundle": "otherassets_assets_dynus_altar_rareitems.bundle",
+    "name": "Dynus_Altar_Rareitems_0",
     "guid": "1a247a7cab505024f870a323d9c977b7"
   },
   {
@@ -2552,13 +2756,13 @@
   {
     "decoration": "Dynus Altar Gold 0",
     "bundle": "otherassets_assets_dynus_altar_gold1.bundle",
-    "name": "Dynus_Altar_Gold_8",
+    "name": "Dynus_Altar_Gold_0",
     "guid": "f9820618a81ecfb43966adf5c133e66e"
   },
   {
     "decoration": "Dynus Altar Gold 0",
     "bundle": "otherassets_assets_dynus_altar_gold1.bundle",
-    "name": "Dynus_Altar_Gold_0",
+    "name": "Dynus_Altar_Gold_8",
     "guid": "f9820618a81ecfb43966adf5c133e66e"
   },
   {
@@ -2737,6 +2941,12 @@
   },
   {
     "decoration": "Withergate Anvil",
+    "bundle": "otherassets_assets_withergate_anvil.bundle",
+    "name": "withergate_anvil",
+    "guid": "eabd06a64702dcf46a98c846de324f2a"
+  },
+  {
+    "decoration": "Withergate Anvil",
     "bundle": "otherassets_assets_anvil1upperglow2.bundle",
     "name": "anvil1upperglow2_0",
     "guid": "1a41f7b586a0ecc4eaa359c37d2b2ee2"
@@ -2809,15 +3019,15 @@
   },
   {
     "decoration": "Wishing Well",
-    "bundle": "otherassets_assets_bottom_8_frames.bundle",
-    "name": "Bottom_8_frames_0",
-    "guid": "c87438a2fb044fe4f8f79fd6ac6fc002"
-  },
-  {
-    "decoration": "Wishing Well",
     "bundle": "otherassets_assets_wishing_well_2.bundle",
     "name": "Wishing_Well_2",
     "guid": "1a45d2a5b57b6554e840e64654f8ceb7"
+  },
+  {
+    "decoration": "Wishing Well",
+    "bundle": "otherassets_assets_bottom_8_frames.bundle",
+    "name": "Bottom_8_frames_0",
+    "guid": "c87438a2fb044fe4f8f79fd6ac6fc002"
   },
   {
     "decoration": "Crate Purple-Crystals 1",
@@ -2856,6 +3066,12 @@
     "guid": "c63d6a8e3499e3040b4b4081bd4eaf15"
   },
   {
+    "decoration": "House",
+    "bundle": "otherassets_assets_icon_player_house.bundle",
+    "name": "icon_Player_House",
+    "guid": "71d5bd4f55197d04f8a4582566fb01ba"
+  },
+  {
     "decoration": "Dragon Chest One Time",
     "bundle": "otherassets_assets_dragon_chest.bundle",
     "name": "dragon_chest",
@@ -2872,6 +3088,12 @@
     "bundle": "otherassets_assets_nv_shipping_portal.bundle",
     "name": "NV_shipping_portal_0",
     "guid": "ea2b22ba6846cda4b852c0840451de57"
+  },
+  {
+    "decoration": "Nel'Vari Selling Portal",
+    "bundle": "otherassets_assets_shipping_portal_nelvari_assembled.bundle",
+    "name": "shipping_portal_nelvari_assembled",
+    "guid": "a91d8f8ce33b204448538a64eae60b6a"
   },
   {
     "decoration": "Nel'vari Treehouse Rug",
@@ -2916,6 +3138,24 @@
     "guid": "e462466061d55f546b190b7ebb5b8a85"
   },
   {
+    "decoration": "Foliage 9",
+    "bundle": "otherassets_assets_player_farm_grass_bundle.bundle",
+    "name": "Player_farm_grass_bundle",
+    "guid": "af0dfc40b4570fb43acedb039ee86509"
+  },
+  {
+    "decoration": "Foliage 10",
+    "bundle": "otherassets_assets_grass_props_lined.bundle",
+    "name": "grass_props_lined_25",
+    "guid": "56cf7f2dabb672242a3e66246d3616b0"
+  },
+  {
+    "decoration": "Foliage 12",
+    "bundle": "otherassets_assets_environment_props_human.bundle",
+    "name": "environment_props_human_44",
+    "guid": "779c538b9a8ad7349bbb1f770e81fcfa"
+  },
+  {
     "decoration": "Foliage 12",
     "bundle": "otherassets_assets_human_decal.bundle",
     "name": "human_decal_11",
@@ -2928,10 +3168,40 @@
     "guid": "54eba19a811cb7d4c9b5294c942c0aaf"
   },
   {
+    "decoration": "Foliage 13",
+    "bundle": "otherassets_assets_environment_props_human.bundle",
+    "name": "environment_props_human_50",
+    "guid": "779c538b9a8ad7349bbb1f770e81fcfa"
+  },
+  {
+    "decoration": "Foliage 14",
+    "bundle": "otherassets_assets_environment_props_human.bundle",
+    "name": "environment_props_human_43",
+    "guid": "779c538b9a8ad7349bbb1f770e81fcfa"
+  },
+  {
+    "decoration": "Foliage 15",
+    "bundle": "otherassets_assets_environment_props_human.bundle",
+    "name": "environment_props_human_54",
+    "guid": "779c538b9a8ad7349bbb1f770e81fcfa"
+  },
+  {
+    "decoration": "Foliage 16",
+    "bundle": "otherassets_assets_environment_props_human.bundle",
+    "name": "environment_props_human_9",
+    "guid": "779c538b9a8ad7349bbb1f770e81fcfa"
+  },
+  {
     "decoration": "Feeding Station",
     "bundle": "otherassets_assets_feeding_station.bundle",
     "name": "feeding_station",
     "guid": "ceabbaba8a47bfd488f241978127b5e5"
+  },
+  {
+    "decoration": "Feeding Station",
+    "bundle": "otherassets_assets_feeding_station_icon.bundle",
+    "name": "feeding_station_icon",
+    "guid": "34f19246baa12cd449c3ec6cae94aeca"
   },
   {
     "decoration": "Automatic Feeder",
@@ -2959,15 +3229,15 @@
   },
   {
     "decoration": "Alchemy Table",
-    "bundle": "otherassets_assets_stage2-sheet-glow.bundle",
-    "name": "stage2-sheet-glow_7",
-    "guid": "a63a1bd9adb0459459c3b56525f90157"
-  },
-  {
-    "decoration": "Alchemy Table",
     "bundle": "otherassets_assets_crafting_alchemy.bundle",
     "name": "crafting_alchemy",
     "guid": "a82fd4153cd67b7498e3d5029f9cd381"
+  },
+  {
+    "decoration": "Alchemy Table",
+    "bundle": "otherassets_assets_stage2-sheet-glow.bundle",
+    "name": "stage2-sheet-glow_7",
+    "guid": "a63a1bd9adb0459459c3b56525f90157"
   },
   {
     "decoration": "Candyfloss Machine",
@@ -3028,6 +3298,12 @@
     "bundle": "otherassets_assets_blue_couch_seat.bundle",
     "name": "blue_couch_seat_0",
     "guid": "892f6e7afa059e14186c1530f3b43b67"
+  },
+  {
+    "decoration": "Blue Couch Seat",
+    "bundle": "otherassets_assets_couch_seat_blue.bundle",
+    "name": "couch_seat_blue",
+    "guid": "f2abc2f0c2c787741b12c4c32a201a9c"
   },
   {
     "decoration": "Blue Couch Seat",
@@ -3175,6 +3451,12 @@
   },
   {
     "decoration": "Emerald Chaise Couch",
+    "bundle": "otherassets_assets_dark_emerald_green_chaise.bundle",
+    "name": "dark_emerald_green_chaise",
+    "guid": "cbb4d618c8db3294e8dfff6999a6954b"
+  },
+  {
+    "decoration": "Emerald Chaise Couch",
     "bundle": "otherassets_assets_emeraldchaisecouch.bundle",
     "name": "Emerald Chaise Couch_2",
     "guid": "59bc5ced79516c24787c1ae96bba805d"
@@ -3184,6 +3466,12 @@
     "bundle": "otherassets_assets_emeraldchaisecouch.bundle",
     "name": "Emerald Chaise Couch_3",
     "guid": "59bc5ced79516c24787c1ae96bba805d"
+  },
+  {
+    "decoration": "Beige Chaise Couch",
+    "bundle": "otherassets_assets_elegant_chaise.bundle",
+    "name": "elegant_chaise",
+    "guid": "7bff2e927e2df664aad6d7422522d427"
   },
   {
     "decoration": "Beige Chaise Couch",
@@ -3229,6 +3517,12 @@
   },
   {
     "decoration": "Purple Loveseat",
+    "bundle": "otherassets_assets_8_couches.bundle",
+    "name": "8_couches_0",
+    "guid": "6d67e7e2bb7ebdb4e9f615ef460a2a80"
+  },
+  {
+    "decoration": "Purple Loveseat",
     "bundle": "otherassets_assets_purple_love_seat.bundle",
     "name": "purple_love_seat_3",
     "guid": "58cae76f72132304aa8da3bfa1a58ca5"
@@ -3264,6 +3558,12 @@
     "guid": "44d42016da598b049bbcf15c472eedbe"
   },
   {
+    "decoration": "Teal Bubble Couch",
+    "bundle": "otherassets_assets_8_couches.bundle",
+    "name": "8_couches_1",
+    "guid": "6d67e7e2bb7ebdb4e9f615ef460a2a80"
+  },
+  {
     "decoration": "Purple Cabriole Couch",
     "bundle": "otherassets_assets_purplecabriolecouch.bundle",
     "name": "Purple Cabriole Couch_1",
@@ -3283,9 +3583,21 @@
   },
   {
     "decoration": "Purple Cabriole Couch",
+    "bundle": "otherassets_assets_8_couches.bundle",
+    "name": "8_couches_2",
+    "guid": "6d67e7e2bb7ebdb4e9f615ef460a2a80"
+  },
+  {
+    "decoration": "Purple Cabriole Couch",
     "bundle": "otherassets_assets_purplecabriolecouch.bundle",
     "name": "Purple Cabriole Couch_0",
     "guid": "c5ed301b7db8b1d439f9012c2cdeb6f4"
+  },
+  {
+    "decoration": "Withergate Selling Portal",
+    "bundle": "otherassets_assets_withergate_shipping_portal_assembled.bundle",
+    "name": "withergate_shipping_portal_assembled",
+    "guid": "b2b84c37eebd5184393bb9b1184665de"
   },
   {
     "decoration": "Withergate Selling Portal",
@@ -3352,6 +3664,12 @@
     "bundle": "otherassets_assets_jewelry_bench_lightlayer.bundle",
     "name": "jewelry_bench_lightLayer_0",
     "guid": "4b5bf5dab308e474d8172d4e80dc0308"
+  },
+  {
+    "decoration": "Jeweler's Desk",
+    "bundle": "otherassets_assets_jewelry_bench.bundle",
+    "name": "jewelry_bench",
+    "guid": "f7b7a0421343ad34286054ebb72b0457"
   },
   {
     "decoration": "Farm Barrel",
@@ -3436,6 +3754,24 @@
     "bundle": "otherassets_assets_decorations-alone_v2.bundle",
     "name": "decorations-alone_v2_13",
     "guid": "d5e54d77e822eea4c9babfa2a3e46c5b"
+  },
+  {
+    "decoration": "Foliage 17",
+    "bundle": "otherassets_assets_player_farm_grass_bundle_nelvari.bundle",
+    "name": "player_farm_grass_bundle_nelvari",
+    "guid": "dda1153148b68d84c9c1f5f01f3d9cf4"
+  },
+  {
+    "decoration": "Foliage 18",
+    "bundle": "otherassets_assets_grass_props_lined_nelvari.bundle",
+    "name": "grass_props_lined_nelvari_16",
+    "guid": "320e46b00a16e15439523589598153e2"
+  },
+  {
+    "decoration": "Foliage 19",
+    "bundle": "otherassets_assets_grass_props_lined_nelvari.bundle",
+    "name": "grass_props_lined_nelvari_13",
+    "guid": "320e46b00a16e15439523589598153e2"
   },
   {
     "decoration": "Foliage 22",
@@ -3534,6 +3870,12 @@
     "guid": "b5f22994ab3513f45a21c528483eb66f"
   },
   {
+    "decoration": "Orchard Jam Maker",
+    "bundle": "otherassets_assets_jam_maker_close.bundle",
+    "name": "jam_maker_close_0",
+    "guid": "b5f22994ab3513f45a21c528483eb66f"
+  },
+  {
     "decoration": "Orchard Honey Maker",
     "bundle": "otherassets_assets_bee_box.bundle",
     "name": "bee_box_0",
@@ -3604,6 +3946,12 @@
     "bundle": "otherassets_assets_anvil_floor.bundle",
     "name": "Anvil_Floor",
     "guid": "16b04cfb4c9f24b4ba1a72f9b549a337"
+  },
+  {
+    "decoration": "Anvil",
+    "bundle": "otherassets_assets_icon_anvil.bundle",
+    "name": "icon_anvil",
+    "guid": "b5d1d925d3fb3ee4cb7107f3e36025fd"
   },
   {
     "decoration": "Furnace",
@@ -3721,6 +4069,12 @@
   },
   {
     "decoration": "Composter",
+    "bundle": "otherassets_assets_compost_crafting_table.bundle",
+    "name": "Compost_Crafting_Table_0",
+    "guid": "c270d8489c7c86c4c97cf72737eb7590"
+  },
+  {
+    "decoration": "Composter",
     "bundle": "otherassets_assets_compost_crafting_table_light.bundle",
     "name": "Compost_Crafting_Table_light_0",
     "guid": "0add2657561ba69438cf6b7cb11b4d2c"
@@ -3804,6 +4158,12 @@
     "guid": "30c732e69ae372343a187d7683671353"
   },
   {
+    "decoration": "Tea Kettle",
+    "bundle": "otherassets_assets_tea_kettle.bundle",
+    "name": "Tea_Kettle_22",
+    "guid": "30c732e69ae372343a187d7683671353"
+  },
+  {
     "decoration": "Elven Loom",
     "bundle": "otherassets_assets_elven_loom.bundle",
     "name": "Elven_Loom_0",
@@ -3876,10 +4236,22 @@
     "guid": "76d7b3b39388c374f9a68d930ec42342"
   },
   {
+    "decoration": "Soda Machine",
+    "bundle": "otherassets_assets_soda_machine_crafting_table.bundle",
+    "name": "Soda_Machine_Crafting_Table_8",
+    "guid": "76d7b3b39388c374f9a68d930ec42342"
+  },
+  {
     "decoration": "Monster Loom",
     "bundle": "otherassets_assets_monster_loom_idle.bundle",
     "name": "Monster_Loom_Idle",
     "guid": "c7cd87b8f9f3bc146878159970e6fdb4"
+  },
+  {
+    "decoration": "Monster Loom",
+    "bundle": "otherassets_assets_monster_loom1.bundle",
+    "name": "Monster_Loom_0",
+    "guid": "6a9871d15b498614196e92fc098c4c09"
   },
   {
     "decoration": "Monster Seed Maker",
@@ -3954,10 +4326,22 @@
     "guid": "21fd8476266e83b42a8c78d60571b342"
   },
   {
+    "decoration": "Seltzer Keg",
+    "bundle": "otherassets_assets_keg_crafting_table.bundle",
+    "name": "keg_crafting_table",
+    "guid": "32776b1d715295f418b25df69799cb78"
+  },
+  {
     "decoration": "Sun Haven Totem",
     "bundle": "otherassets_assets_scarecrow_sun_haven.bundle",
     "name": "scarecrow_sun_haven",
     "guid": "6e8c3ece507247644a40764ed14e2d1d"
+  },
+  {
+    "decoration": "Small Aquarium",
+    "bundle": "otherassets_assets_aquarium_placement.bundle",
+    "name": "aquarium_placement",
+    "guid": "87d2ed753d7f91842acaf7d1bc265579"
   },
   {
     "decoration": "Golden Bundle",
@@ -4056,6 +4440,12 @@
     "guid": "002355fc36de62d4bb38e530e059acfb"
   },
   {
+    "decoration": "Basic Shed",
+    "bundle": "otherassets_assets_shed_basic_day.bundle",
+    "name": "shed_basic_day",
+    "guid": "09b14883d6dcf8c4792472ecac3cb6c1"
+  },
+  {
     "decoration": "Spring Aquarium",
     "bundle": "otherassets_assets_icon_aquarium_spring.bundle",
     "name": "icon_Aquarium_Spring",
@@ -4090,6 +4480,114 @@
     "bundle": "otherassets_assets_icon_aquarium_wg.bundle",
     "name": "icon_Aquarium_WG",
     "guid": "1b18b81ccae4d634bbd622b8ecf6d12b"
+  },
+  {
+    "decoration": "Danger Poster",
+    "bundle": "otherassets_assets_dangerposter.bundle",
+    "name": "Danger Poster",
+    "guid": "46452e69b63ebba44b09d8e014559226"
+  },
+  {
+    "decoration": "No Sailing Poster",
+    "bundle": "otherassets_assets_nosailingposter.bundle",
+    "name": "No Sailing Poster",
+    "guid": "355f33b5a9d75d54d84d53e1a45dfda3"
+  },
+  {
+    "decoration": "Iron Feeding Trough",
+    "bundle": "otherassets_assets_ironfeedingtrough.bundle",
+    "name": "Iron Feeding Trough",
+    "guid": "ae7838901d96ce045af33eb05cdd6308"
+  },
+  {
+    "decoration": "Red Oil Drum",
+    "bundle": "otherassets_assets_sewer_assets.bundle",
+    "name": "Red Oil Drum",
+    "guid": "ee74a5ad30c8184408fe1d9ff261cbe0"
+  },
+  {
+    "decoration": "Green Oil Drum",
+    "bundle": "otherassets_assets_sewer_assets.bundle",
+    "name": "Green Oil Drum",
+    "guid": "ee74a5ad30c8184408fe1d9ff261cbe0"
+  },
+  {
+    "decoration": "Blue Oil Drum",
+    "bundle": "otherassets_assets_sewer_assets.bundle",
+    "name": "Blue Oil Drum",
+    "guid": "ee74a5ad30c8184408fe1d9ff261cbe0"
+  },
+  {
+    "decoration": "Barrel Cluster",
+    "bundle": "otherassets_assets_sewer_assets.bundle",
+    "name": "Barrel Cluster",
+    "guid": "ee74a5ad30c8184408fe1d9ff261cbe0"
+  },
+  {
+    "decoration": "Worm Infested Apples",
+    "bundle": "otherassets_assets_worminfestedapples.bundle",
+    "name": "Worm Infested Apples",
+    "guid": "2bb4f270cd26fc4459e3585111a76399"
+  },
+  {
+    "decoration": "Thorny Planter",
+    "bundle": "otherassets_assets_thornyplanter.bundle",
+    "name": "Thorny Planter",
+    "guid": "d30cae4b7cd5c0b49a183bbcf91864df"
+  },
+  {
+    "decoration": "Bitey Planter",
+    "bundle": "otherassets_assets_biteyplanter.bundle",
+    "name": "Bitey Planter",
+    "guid": "18808ee38efee9f4cb0798bb5a8e03b6"
+  },
+  {
+    "decoration": "Pumpkin Filled Wheelbarrow",
+    "bundle": "otherassets_assets_pumpkinfilledwheelbarrow.bundle",
+    "name": "Pumpkin Filled Wheelbarrow",
+    "guid": "5466e5a7cd3a9f943988965609096d14"
+  },
+  {
+    "decoration": "Old Scythe",
+    "bundle": "otherassets_assets_oldscythe.bundle",
+    "name": "Old Scythe",
+    "guid": "89071f05b255ff547947da4e15c1fbc7"
+  },
+  {
+    "decoration": "Empty Planter",
+    "bundle": "otherassets_assets_emptyplanter.bundle",
+    "name": "Empty Planter",
+    "guid": "c2ef0c035d66ebb41afab93f3eaaff5a"
+  },
+  {
+    "decoration": "T Shaped Pipe",
+    "bundle": "otherassets_assets_pipe3.bundle",
+    "name": "Pipe3",
+    "guid": "f3befee511c7d7f4ca7f08fc738e2457"
+  },
+  {
+    "decoration": "Thick Green Pipe",
+    "bundle": "otherassets_assets_pipe.bundle",
+    "name": "pipe",
+    "guid": "110e8014a430b9e4e8018faf5f162c46"
+  },
+  {
+    "decoration": "Line of Pipes",
+    "bundle": "otherassets_assets_wgbarninterior_pipes2.bundle",
+    "name": "WGBarnInterior_Pipes2",
+    "guid": "5c8ca26d68cf49e48986699ac16e25d7"
+  },
+  {
+    "decoration": "Hanging Spool of Rope",
+    "bundle": "otherassets_assets_hangingspoolofrope.bundle",
+    "name": "Hanging Spool of Rope",
+    "guid": "9357ad5ca09d0b845b995cf40fcedbdf"
+  },
+  {
+    "decoration": "Rake",
+    "bundle": "otherassets_assets_wgbarninterior_rake.bundle",
+    "name": "WGBarnInterior_Rake",
+    "guid": "da4d47e17b8acd745913e99d4b8fec65"
   },
   {
     "decoration": "Peter Bomb Fish Bundle 1",
@@ -4291,15 +4789,15 @@
   },
   {
     "decoration": "Mana Siphoner",
-    "bundle": "otherassets_assets_nv_mana_siphoner_light.bundle",
-    "name": "NV_Mana_Siphoner_light_0",
-    "guid": "22869958958cbb0488315a41e78aff27"
-  },
-  {
-    "decoration": "Mana Siphoner",
     "bundle": "otherassets_assets_icon_nv_mana_siphoner.bundle",
     "name": "icon_NV_Mana_Siphoner",
     "guid": "cd7fd82f48b38c94c8ed4d97337db430"
+  },
+  {
+    "decoration": "Mana Siphoner",
+    "bundle": "otherassets_assets_nv_mana_siphoner_light.bundle",
+    "name": "NV_Mana_Siphoner_light_0",
+    "guid": "22869958958cbb0488315a41e78aff27"
   },
   {
     "decoration": "Ticket Counterfeiter",
@@ -4758,6 +5256,12 @@
     "guid": "c4a6f7d52e7101641ac4aae479be4b20"
   },
   {
+    "decoration": "Zaria's Empty Bucket",
+    "bundle": "otherassets_assets_zaria_empty_bucket.bundle",
+    "name": "zaria_empty_bucket",
+    "guid": "a8fa947db15eb2a46804087b48fce3b4"
+  },
+  {
     "decoration": "Diamond Display",
     "bundle": "otherassets_assets_diamonddisplay.bundle",
     "name": "Diamond Display",
@@ -4800,16 +5304,40 @@
     "guid": "084b7304fe7aa9c418789fe294a37aba"
   },
   {
+    "decoration": "Wall Mounted Sword",
+    "bundle": "otherassets_assets_wallmountedsword.bundle",
+    "name": "Wall Mounted Sword",
+    "guid": "9badac80082db9944ad5cf6f9bc22722"
+  },
+  {
+    "decoration": "Donovan Town Flag",
+    "bundle": "otherassets_assets_donovantownflag.bundle",
+    "name": "Donovan Town Flag",
+    "guid": "43eb9871a6df44242ac9570f88eb5345"
+  },
+  {
     "decoration": "Luminesent Pumpkin",
     "bundle": "otherassets_assets_luminesentpumpkin.bundle",
     "name": "Luminesent Pumpkin_0",
     "guid": "1f064605e60cb7a458e2f582c3b7afab"
   },
   {
+    "decoration": "Glowing Flower Lights",
+    "bundle": "otherassets_assets_glowingflowerlights.bundle",
+    "name": "Glowing Flower Lights",
+    "guid": "8a86b64b2f3dbcc4a851ad4cc4e04c02"
+  },
+  {
     "decoration": "Young Bonsai",
     "bundle": "otherassets_assets_youngbonsai.bundle",
     "name": "Young Bonsai",
     "guid": "65fcecc10700b2e479a608b417d9206a"
+  },
+  {
+    "decoration": "Woodblock Printed Scroll",
+    "bundle": "otherassets_assets_woodblockbrintedscroll.bundle",
+    "name": "Woodblock Printed Scroll",
+    "guid": "34aea096eb2534d4eaf19d7c21e73b61"
   },
   {
     "decoration": "Soggy Sandcastle",
@@ -4866,6 +5394,12 @@
     "guid": "60fec1b3fcaa2634bb960ccb3b84e7ef"
   },
   {
+    "decoration": "Moontouched Mirror",
+    "bundle": "otherassets_assets_moontouchedmirror.bundle",
+    "name": "Moontouched Mirror",
+    "guid": "25e7b90e3daf1fe4abdb42f893cbcba7"
+  },
+  {
     "decoration": "Model Train Set",
     "bundle": "otherassets_assets_modeltrainset.bundle",
     "name": "Model Train Set",
@@ -4890,10 +5424,34 @@
     "guid": "4486c76e44512594795de6b75a6f6642"
   },
   {
+    "decoration": "Great Army Guard Banner",
+    "bundle": "otherassets_assets_greatarmyguardbanner.bundle",
+    "name": "Great Army Guard Banner",
+    "guid": "4339fbd64c0f575488d29d1c76ae8eeb"
+  },
+  {
+    "decoration": "Hanging Shortsword",
+    "bundle": "otherassets_assets_hangingshortsword.bundle",
+    "name": "Hanging Shortsword",
+    "guid": "cb0bc08a33133304e846936bbfcbfcf0"
+  },
+  {
     "decoration": "Honorific Katana",
     "bundle": "otherassets_assets_honorifickatana.bundle",
     "name": "Honorific Katana",
     "guid": "f0662d70c9f81554f86729c42ee1ff50"
+  },
+  {
+    "decoration": "Watercolor Tiger Wall Scroll",
+    "bundle": "otherassets_assets_watercolortigerwallscroll.bundle",
+    "name": "Watercolor Tiger Wall Scroll",
+    "guid": "1d6d5aaf6ba47ec408e593355ce86cce"
+  },
+  {
+    "decoration": "Wall Hanging Necklace",
+    "bundle": "otherassets_assets_wallhangingnecklace.bundle",
+    "name": "Wall Hanging Necklace",
+    "guid": "ea4d487831ca1354680802e00dc7d127"
   },
   {
     "decoration": "Enchanted Pinwheel",
@@ -4914,6 +5472,12 @@
     "guid": "286da5970a28c0345b9661b12bc4cda2"
   },
   {
+    "decoration": "Elven Lore Tapestry",
+    "bundle": "otherassets_assets_elvenloretapestry.bundle",
+    "name": "Elven Lore Tapestry",
+    "guid": "b1bbb16f6d7e48d4b9cddaad2a97f2f3"
+  },
+  {
     "decoration": "Personal Med Kit",
     "bundle": "otherassets_assets_personalmedkit.bundle",
     "name": "Personal Med Kit",
@@ -4930,6 +5494,12 @@
     "bundle": "otherassets_assets_entertainmentbar.bundle",
     "name": "Entertainment Bar",
     "guid": "777fb65e26618374aa69f7e1327c28ee"
+  },
+  {
+    "decoration": "Neon Sign",
+    "bundle": "otherassets_assets_neonsign.bundle",
+    "name": "Neon Sign_0",
+    "guid": "b0352a9c952939b448419528afaa1210"
   },
   {
     "decoration": "Cyberpop Record Player",
@@ -4962,6 +5532,18 @@
     "guid": "f8d34d2cca99ada41836aad4f1c7fb92"
   },
   {
+    "decoration": "Deeps Treasure Map",
+    "bundle": "otherassets_assets_deepstreasuremap.bundle",
+    "name": "Deeps Treasure Map",
+    "guid": "3b7ae601a13f99844a1e84ff6adee92f"
+  },
+  {
+    "decoration": "Chronologically Coordinated Clocks",
+    "bundle": "otherassets_assets_chronologicallycoordinatedclocks.bundle",
+    "name": "Chronologically Coordinated Clocks",
+    "guid": "6dfa41fd243ec704b979c53f2703d92d"
+  },
+  {
     "decoration": "Magnifying Glass Collection",
     "bundle": "otherassets_assets_magnifyingglasscollection.bundle",
     "name": "Magnifying Glass Collection",
@@ -4972,6 +5554,30 @@
     "bundle": "otherassets_assets_magicglobe.bundle",
     "name": "Magic Globe",
     "guid": "46bf29b83dc527b438eddef8c40acabd"
+  },
+  {
+    "decoration": "Mona-Vara",
+    "bundle": "otherassets_assets_mona-vara.bundle",
+    "name": "Mona-Vara",
+    "guid": "c2523515b1d316e4895d8f18f21174c8"
+  },
+  {
+    "decoration": "Air Hockey Table",
+    "bundle": "otherassets_assets_air_hockey.bundle",
+    "name": "air_hockey_0",
+    "guid": "1522548c92b91214286295294ad76577"
+  },
+  {
+    "decoration": "Foosball Table",
+    "bundle": "otherassets_assets_foosball_table.bundle",
+    "name": "foosball_table_0",
+    "guid": "83dd410de81620849833b1bda25907dd"
+  },
+  {
+    "decoration": "Pinball Table",
+    "bundle": "otherassets_assets_pinball_machine.bundle",
+    "name": "pinball_machine_0",
+    "guid": "c1bc275f30a3be941a7cbae640479ea8"
   },
   {
     "decoration": "Snaccoon Plushie",
@@ -5131,6 +5737,12 @@
   },
   {
     "decoration": "Snaccoon Chair",
+    "bundle": "otherassets_assets_snacoon_furniture_set.bundle",
+    "name": "Snacoon_Furniture_Set_5",
+    "guid": "ab8a86103a1831c4baf2699ddceb9f88"
+  },
+  {
+    "decoration": "Snaccoon Chair",
     "bundle": "otherassets_assets_snaccoon_chair.bundle",
     "name": "Snaccoon_Chair_3",
     "guid": "20fc9380e93d2b34cbd441eea021a2a9"
@@ -5158,6 +5770,12 @@
     "bundle": "otherassets_assets_snaccooncouch.bundle",
     "name": "Snaccoon Couch_0",
     "guid": "850cb9df782cf48459032ff0ac59aa74"
+  },
+  {
+    "decoration": "Snaccoon Couch",
+    "bundle": "otherassets_assets_snacoon_furniture_set.bundle",
+    "name": "Snacoon_Furniture_Set_0",
+    "guid": "ab8a86103a1831c4baf2699ddceb9f88"
   },
   {
     "decoration": "Snaccoon Couch",
@@ -5262,6 +5880,18 @@
     "guid": "e1b7f89d602c7a84186ae997ad47e658"
   },
   {
+    "decoration": "otherassets_assets_bundle_aquarium_bigtank_placeable",
+    "bundle": "otherassets_assets_smallaquarium.bundle",
+    "name": "SmallAquarium",
+    "guid": "88f9f8f87dbbca14fa00e51af14e8765"
+  },
+  {
+    "decoration": "otherassets_assets_bundle_aquarium_nelvari_placeable",
+    "bundle": "otherassets_assets_aquarium_glass.bundle",
+    "name": "aquarium_glass",
+    "guid": "f5391a7a124e73f44b95154f6489f457"
+  },
+  {
     "decoration": "otherassets_assets_bundle_aquarium_withergate",
     "bundle": "otherassets_assets_aquarium_cover_wg.bundle",
     "name": "Aquarium_Cover_WG_0",
@@ -5350,6 +5980,12 @@
     "bundle": "otherassets_assets_snaccoon_wearing_ghost_costume.bundle",
     "name": "snaccoon_wearing_ghost_costume_0",
     "guid": "f2b5b49fc4c70e04f89cf7a0290591a6"
+  },
+  {
+    "decoration": "otherassets_assets_snacoon_beachbridge_placeable",
+    "bundle": "otherassets_assets_sleeping_monster.bundle",
+    "name": "sleeping_monster",
+    "guid": "628e61bed723a7b4ba374ee1b85b353e"
   },
   {
     "decoration": "otherassets_assets_snacoon_mines20a_placeable",

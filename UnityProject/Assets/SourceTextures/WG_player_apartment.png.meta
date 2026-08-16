@@ -160,6 +160,27 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: 709d90226e9bd8d4596cded25cd8e175_WG_player_apartment_3
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 127
+        width: 16
+        height: 31
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: 709d90226e9bd8d4596cded25cd8e175_WG_player_apartment_1
       rect:
         serializedVersion: 2
@@ -193,6 +214,7 @@ TextureImporter:
     nameFileIdTable:
       709d90226e9bd8d4596cded25cd8e175_WG_player_apartment_1: 1800530918391663531
       709d90226e9bd8d4596cded25cd8e175_WG_player_apartment_2: -6372955410996949317
+      709d90226e9bd8d4596cded25cd8e175_WG_player_apartment_3: 0
       709d90226e9bd8d4596cded25cd8e175_WG_player_apartment_6: 8161230550176221672
       709d90226e9bd8d4596cded25cd8e175_WG_player_apartment_8: 4212779811654821097
   mipmapLimitGroupName: 

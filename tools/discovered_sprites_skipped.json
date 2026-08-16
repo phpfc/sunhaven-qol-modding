@@ -14,6 +14,13 @@
     "reason": "pivot inesperado ({'x': 0.2916666567325592, 'y': 0.0})"
   },
   {
+    "decoration": "House (Old)",
+    "bundle": "otherassets_assets_player_house_assets1.bundle",
+    "name": "player_house_assets 1_0",
+    "guid": "bb8637b3d811a3047a39d9ab9c574f2e",
+    "reason": "pivot inesperado ({'x': 0.0, 'y': 0.05945946276187897})"
+  },
+  {
     "decoration": "Barn",
     "bundle": "otherassets_assets_barn.bundle",
     "name": "Barn_0",
@@ -42,11 +49,39 @@
     "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
   },
   {
+    "decoration": "Chest",
+    "bundle": "otherassets_assets_player_chest.bundle",
+    "name": "player_chest_0",
+    "guid": "b3d2d29c74b427041b955b40ff0df1c1",
+    "reason": "pivot inesperado ({'x': 0.0555555559694767, 'y': -0.0})"
+  },
+  {
+    "decoration": "Gold Record Player",
+    "bundle": "otherassets_assets_goldrecordplayer.bundle",
+    "name": "goldrecordplayer_1",
+    "guid": "69a60305e0a3c21498b63613f196235e",
+    "reason": "pivot inesperado ({'x': 0.3333333432674408, 'y': 0.0})"
+  },
+  {
+    "decoration": "Record Player",
+    "bundle": "otherassets_assets_recordplayer.bundle",
+    "name": "recordplayer_0",
+    "guid": "3b5ae2ca86a5a3f4d86e5581b25a52cb",
+    "reason": "pivot inesperado ({'x': 0.3333333134651184, 'y': 0.0})"
+  },
+  {
     "decoration": "Wooden Bench",
     "bundle": "otherassets_assets_benchesheet.bundle",
     "name": "benchesheet_0",
     "guid": "929dcd2ef09b94246aa3c8fc3411d85e",
     "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Dynus Altar Foraging 0",
+    "bundle": "otherassets_assets_dynus_altar_foraging.bundle",
+    "name": "Dynus_Altar_Foraging_0",
+    "guid": "2a68cbd913a85bb438883c486e37fb26",
+    "reason": "rect nao inteiro ({'x': 0.0, 'y': 0.0, 'width': 191.3333282470703, 'height': 143.0})"
   },
   {
     "decoration": "Rock1b",
@@ -210,11 +245,11 @@
     "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
   },
   {
-    "decoration": "Spiral Tree Seeds",
-    "bundle": "otherassets_assets_spiral_tree_stages.bundle",
-    "name": "spiral_tree_stages_5",
-    "guid": "1d241c9e7b43c924383f739d0334b130",
-    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+    "decoration": "Rustic Elegant Window",
+    "bundle": "otherassets_assets_barn_window_1_unlit.bundle",
+    "name": "barn_window_1_unlit",
+    "guid": "b5c9be17c9b2a58458bc4f1c36d5939d",
+    "reason": "pivot inesperado ({'x': 0.1538461595773697, 'y': 0.23333333432674408})"
   },
   {
     "decoration": "Spiral Tree Seeds",
@@ -224,9 +259,23 @@
     "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
   },
   {
+    "decoration": "Spiral Tree Seeds",
+    "bundle": "otherassets_assets_spiral_tree_stages.bundle",
+    "name": "spiral_tree_stages_5",
+    "guid": "1d241c9e7b43c924383f739d0334b130",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
     "decoration": "Withergate Tree Seeds",
     "bundle": "otherassets_assets_withergate_tree.bundle",
     "name": "withergate_tree_5",
+    "guid": "56c216f703d5aa2418765056d81a00fc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Withergate Tree Seeds",
+    "bundle": "otherassets_assets_withergate_tree.bundle",
+    "name": "withergate_tree_4",
     "guid": "56c216f703d5aa2418765056d81a00fc",
     "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
   },
@@ -269,6 +318,13 @@
     "decoration": "Beryl Node",
     "bundle": "otherassets_assets_boss_mining_crystal_nodes.bundle",
     "name": "boss_mining_Crystal_Nodes_4",
+    "guid": "126b9aa33480e944fa88da33899f9bfd",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Lapis Node",
+    "bundle": "otherassets_assets_boss_mining_crystal_nodes.bundle",
+    "name": "boss_mining_Crystal_Nodes_5",
     "guid": "126b9aa33480e944fa88da33899f9bfd",
     "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
   },
@@ -469,6 +525,13 @@
     "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
   },
   {
+    "decoration": "Fire Fertilizer Totem",
+    "bundle": "otherassets_assets_scarecrow_fire_fertilizer.bundle",
+    "name": "scarecrow_fire_fertilizer_0",
+    "guid": "dc7af639b10d13248bb90fc8304661e5",
+    "reason": "pivot inesperado ({'x': 0.035087719559669495, 'y': 0.012987012974917889})"
+  },
+  {
     "decoration": "Geode Bundle",
     "bundle": "otherassets_assets_icon_gold_strawberries.bundle",
     "name": "icon_gold_strawberries",
@@ -530,6 +593,13 @@
     "name": "icon_goldenegg",
     "guid": "a9b85aad70e9b4c49970fd345d31c957",
     "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Golden Tree Seeds",
+    "bundle": "otherassets_assets_goldentree_stages.bundle",
+    "name": "goldenTree_stages_1",
+    "guid": "2e99b23563328e54c8266334771682ea",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
   },
   {
     "decoration": "Bones Bundle",
@@ -604,14 +674,14 @@
   {
     "decoration": "Deadwood Gate",
     "bundle": "otherassets_assets_deadwood_fence_gate.bundle",
-    "name": "Deadwood_Fence_Gate_2",
+    "name": "Deadwood_Fence_Gate_0",
     "guid": "63a7c698207b6464fa0cbda022b67604",
     "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
   },
   {
     "decoration": "Deadwood Gate",
     "bundle": "otherassets_assets_deadwood_fence_gate.bundle",
-    "name": "Deadwood_Fence_Gate_0",
+    "name": "Deadwood_Fence_Gate_2",
     "guid": "63a7c698207b6464fa0cbda022b67604",
     "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
   },
@@ -800,14 +870,14 @@
   {
     "decoration": "Copper Paneled Gate",
     "bundle": "otherassets_assets_copper_paneled_gate.bundle",
-    "name": "copper_paneled_gate_2",
+    "name": "copper_paneled_gate_0",
     "guid": "5bd617f01443c124981c87b0fbb0a76a",
     "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
   },
   {
     "decoration": "Copper Paneled Gate",
     "bundle": "otherassets_assets_copper_paneled_gate.bundle",
-    "name": "copper_paneled_gate_0",
+    "name": "copper_paneled_gate_2",
     "guid": "5bd617f01443c124981c87b0fbb0a76a",
     "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
   },
