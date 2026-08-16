@@ -35,7 +35,9 @@ internal static class ConsolidatedAssetBundleLoader
 		}
 		if (!_spritesByName.TryGetValue(assetName, out Sprite sprite))
 		{
-			Plugin.Log.LogWarning($"[ConsolidatedAssetBundleLoader] Sprite \"{assetName}\" não encontrado no bundle. Disponíveis: {string.Join(", ", _spritesByName.Keys)}");
+			// Só a contagem: são ~900 sprites, despejar a lista inteira aqui enche o log
+			// com dezenas de KB por miss.
+			Plugin.Log.LogWarning($"[ConsolidatedAssetBundleLoader] Sprite \"{assetName}\" não encontrado no bundle ({_spritesByName.Count} sprites disponíveis).");
 			return null;
 		}
 		return sprite;
@@ -73,7 +75,7 @@ internal static class ConsolidatedAssetBundleLoader
 				_spritesByName[sprite.name] = sprite;
 			}
 
-			Plugin.Log.LogInfo($"[ConsolidatedAssetBundleLoader] Bundle consolidado carregado com sucesso ({_spritesByName.Count} sprites: {string.Join(", ", _spritesByName.Keys)}).");
+			Plugin.Log.LogInfo($"[ConsolidatedAssetBundleLoader] Bundle consolidado carregado com sucesso ({_spritesByName.Count} sprites).");
 			return true;
 		}
 		catch (Exception ex)

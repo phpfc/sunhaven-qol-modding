@@ -64,6 +64,14 @@ non-`(0,0)` pivot; at ~1,800 entries there will be more of every kind of edge ca
   needed for this pipeline. (`catalog_parser.py` remains independently useful as a
   general-purpose Addressables catalog reader and was how the discovery approach itself was
   validated, but it is not a dependency of the production pipeline built in this phase.)
+  > **Correção (durante a implementação):** as duas frases acima se mostraram falsas e o
+  > código diverge delas de propósito. O bundle onde o loader mora quase nunca é o bundle
+  > que contém a Sprite referenciada (ela vem de um `otherassets_*.bundle` carregado como
+  > dependência), então a resolução GUID→bundle **é** necessária e `catalog_parser.py`
+  > virou dependência de runtime de `discover_sprite_loaders.py`: `resolve_sprite_bundle()`
+  > usa o catálogo tanto pra achar o bundle certo quanto pra confirmar que o GUID é mesmo
+  > de uma `UnityEngine.Sprite`. Um catálogo ausente/ilegível agora derruba o scan na hora,
+  > de propósito (ver `main()`).
 - Making the extraction step resilient: skip and log any sprite whose pivot, PPU, or mesh
   type doesn't match the pipeline's fixed assumptions, instead of aborting the whole run.
 - Running the existing build+verify+deploy pipeline at this new scale, fixing whatever new

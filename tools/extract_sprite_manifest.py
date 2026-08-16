@@ -4,10 +4,11 @@ manifest.json + arquivo C# gerado consumidos pelo pipeline de consolidacao de as
 
 Uso: python3 tools/extract_sprite_manifest.py
 
-Le tools/sprite_targets.json, escreve:
+Le tools/discovered_sprites.json (gerado por tools/discover_sprite_loaders.py), escreve:
   - UnityProject/Assets/SourceTextures/<Textura>.png (uma por textura de origem)
   - UnityProject/manifest.json
   - SunHavenQoLFixes/Patches/ConsolidatedSpriteMap.Generated.cs
+  - tools/discovered_sprites_used.json + tools/discovered_sprites_skipped.json
 """
 import json
 import os
@@ -127,6 +128,20 @@ def prune_stale_textures(keep_names):
     return removed
 
 
+def cs_string(value):
+    """Escapa uma string vinda do jogo pra dentro de um literal C#.
+
+    Hoje nenhum dos nomes descobertos tem aspas ou barra invertida, mas isso agora e
+    dado auto-descoberto do jogo: um update que introduza um nome com aspas quebraria a
+    compilacao do arquivo gerado."""
+    return (
+        value.replace("\\", "\\\\")
+        .replace('"', '\\"')
+        .replace("\n", "\\n")
+        .replace("\r", "\\r")
+    )
+
+
 def main():
     with open(TARGETS_PATH) as f:
         targets = json.load(f)
@@ -204,7 +219,6 @@ def main():
         max_x = max(i["rect"]["x"] + i["rect"]["width"] for i in infos)
         max_y = max(i["rect"]["y"] + i["rect"]["height"] for i in infos)
 
-        tex_w = infos[0]["textureWidth"]
         tex_h = infos[0]["textureHeight"]
         crop_box = (min_x, tex_h - max_y, max_x, tex_h - min_y)
         cropped = infos[0]["textureImage"].crop(crop_box)
@@ -253,7 +267,9 @@ def main():
         "\t{",
     ]
     for guid, sub_object, asset_name in guid_map_entries:
-        cs_lines.append(f'\t\t[("{guid}", "{sub_object}")] = "{asset_name}",')
+        cs_lines.append(
+            f'\t\t[("{cs_string(guid)}", "{cs_string(sub_object)}")] = "{cs_string(asset_name)}",'
+        )
     cs_lines.append("\t};")
     cs_lines.append("}")
     cs_lines.append("")

@@ -35,7 +35,9 @@ public static class BuildConsolidatedBundle
 {
 	// Confirmado via UnityPy contra os dados originais do jogo, igual em toda decoracao
 	// checada ate agora (ver Global Constraints do plano). extract_sprite_manifest.py
-	// garante essa premissa com assert antes de qualquer sprite chegar aqui.
+	// garante essa premissa com skip-and-log antes de qualquer sprite chegar aqui:
+	// sprite com PPU diferente vai pra discovered_sprites_skipped.json e nunca entra no
+	// manifest (o pipeline nao aborta mais no primeiro outlier, como fazia com assert).
 	private const float PixelsPerUnit = 24f;
 
 	public static void Run()
