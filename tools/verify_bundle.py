@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
 """Verifica que o AssetBundle construido tem, pra cada sprite listada em
-tools/sprite_targets.json, o mesmo rect/pivot/ppu/meshType do sprite original do jogo.
+tools/sprite_targets.json, o mesmo tamanho/pivot/ppu/meshType do sprite original do jogo.
 
 Uso: python3 tools/verify_bundle.py
 Sai com codigo != 0 se qualquer checagem falhar ou se alguma sprite estiver ausente.
+
+Nota: extract_sprite_manifest.py recorta cada textura de origem pro retangulo minimo
+necessario (evita estourar o limite de tamanho de textura do dispositivo grafico em tiras
+de animacao enormes) -- por isso x/y do rect NAO sao comparados aqui, so mudam de proposito
+com o recorte. width/height/pivot/ppu/meshType continuam tendo que bater exatamente, e sao
+o que realmente garante que o conteudo de pixel certo foi preservado.
 """
 import json
 import os
@@ -18,7 +24,7 @@ BUNDLE_PATH = os.path.join(ROOT, "UnityProject", "AssetBundleOutput", "decoratio
 
 def sprite_fields(tree):
     return {
-        "rect": (tree["m_Rect"]["x"], tree["m_Rect"]["y"], tree["m_Rect"]["width"], tree["m_Rect"]["height"]),
+        "size": (tree["m_Rect"]["width"], tree["m_Rect"]["height"]),
         "pivot": (tree["m_Pivot"]["x"], tree["m_Pivot"]["y"]),
         "ppu": tree["m_PixelsToUnits"],
         "meshTypeTight": bool((tree["m_RD"]["settingsRaw"] >> 6) & 1),

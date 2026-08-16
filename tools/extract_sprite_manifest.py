@@ -62,7 +62,7 @@ def main():
 
     os.makedirs(SOURCE_TEXTURES_DIR, exist_ok=True)
 
-    textures_by_name = {}
+    infos_by_texture = {}
     guid_map_entries = []
 
     for decoration in targets:
@@ -80,31 +80,62 @@ def main():
                 f"Sprite original {sprite_ref['name']} usa Tight mesh -- pipeline assume Full Rect fixo, revisar"
             )
 
-            tex_name = info["textureName"]
-            if tex_name not in textures_by_name:
-                png_path = os.path.join(SOURCE_TEXTURES_DIR, f"{tex_name}.png")
-                info["textureImage"].save(png_path)
-                rect = info["rect"]
-                is_single = (
-                    rect["x"] == 0 and rect["y"] == 0
-                    and rect["width"] == info["textureWidth"]
-                    and rect["height"] == info["textureHeight"]
-                )
-                textures_by_name[tex_name] = {
-                    "textureName": tex_name,
-                    "path": f"Assets/SourceTextures/{tex_name}.png",
-                    "single": is_single,
-                    "sprites": [],
-                }
-            textures_by_name[tex_name]["sprites"].append({
+            infos_by_texture.setdefault(info["textureName"], []).append(info)
+            guid_map_entries.append((sprite_ref["guid"], sprite_ref["name"], sprite_ref["name"]))
+
+    # Algumas texturas de origem sao tiras de animacao enormes (uma chegou a 5550px de
+    # largura) das quais so precisamos de UM frame pequeno -- importar a tira inteira
+    # estourava o limite de tamanho de textura do dispositivo grafico (4096px), fazendo o
+    # Unity cair num "dummy texture" silencioso em vez do conteudo real. Recortamos cada
+    # textura pro retangulo minimo (uniao dos sprites necessarios daquela textura) antes de
+    # salvar, e deslocamos os rects de cada sprite pra continuarem batendo com o recorte.
+    textures_by_name = {}
+    for tex_name, infos in infos_by_texture.items():
+        min_x = min(i["rect"]["x"] for i in infos)
+        min_y = min(i["rect"]["y"] for i in infos)
+        max_x = max(i["rect"]["x"] + i["rect"]["width"] for i in infos)
+        max_y = max(i["rect"]["y"] + i["rect"]["height"] for i in infos)
+
+        tex_w = infos[0]["textureWidth"]
+        tex_h = infos[0]["textureHeight"]
+        # Unity mede y a partir de baixo; PIL mede a partir de cima.
+        crop_box = (min_x, tex_h - max_y, max_x, tex_h - min_y)
+        cropped = infos[0]["textureImage"].crop(crop_box)
+
+        png_path = os.path.join(SOURCE_TEXTURES_DIR, f"{tex_name}.png")
+        cropped.save(png_path)
+
+        sprites = []
+        for info in infos:
+            rect = info["rect"]
+            new_x = rect["x"] - min_x
+            new_y = rect["y"] - min_y
+            is_single = (
+                new_x == 0 and new_y == 0
+                and rect["width"] == cropped.width
+                and rect["height"] == cropped.height
+            )
+            sprites.append({
                 "name": info["name"],
-                "x": info["rect"]["x"],
-                "y": info["rect"]["y"],
-                "width": info["rect"]["width"],
-                "height": info["rect"]["height"],
+                "x": new_x,
+                "y": new_y,
+                "width": rect["width"],
+                "height": rect["height"],
+                "_single": is_single,
             })
 
-            guid_map_entries.append((sprite_ref["guid"], sprite_ref["name"], sprite_ref["name"]))
+        # single so faz sentido quando a textura recortada contem exatamente 1 sprite --
+        # com 2+, o recorte da uniao quase nunca bate exato com nenhum sprite individual.
+        single = len(sprites) == 1 and sprites[0].pop("_single")
+        for s in sprites:
+            s.pop("_single", None)
+
+        textures_by_name[tex_name] = {
+            "textureName": tex_name,
+            "path": f"Assets/SourceTextures/{tex_name}.png",
+            "single": single,
+            "sprites": sprites,
+        }
 
     manifest = {"textures": list(textures_by_name.values())}
     with open(MANIFEST_PATH, "w") as f:

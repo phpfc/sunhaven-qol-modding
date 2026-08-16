@@ -100,7 +100,7 @@ TextureImporter:
       name: Anvil_light_10
       rect:
         serializedVersion: 2
-        x: 549
+        x: 0
         y: 0
         width: 61
         height: 68
@@ -120,7 +120,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 

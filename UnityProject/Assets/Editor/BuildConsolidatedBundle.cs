@@ -71,7 +71,12 @@ public static class BuildConsolidatedBundle
 		}
 
 		importer.textureType = TextureImporterType.Sprite;
-		importer.spriteImportMode = texture.single ? SpriteImportMode.Single : SpriteImportMode.Multiple;
+		// Sempre Multiple, mesmo quando a textura só tem 1 sprite: no modo Single o Unity
+		// nomeia a sprite pelo nome do ARQUIVO, não pelo nome real -- com 27 decorações
+		// isso silenciosamente quebrou 15 delas (qualquer sprite cujo nome tem sufixo tipo
+		// "_0"/"_17" diferente do nome do arquivo). Multiple sempre respeita
+		// SpriteMetaData.name explicitamente, então nunca depende dessa coincidência.
+		importer.spriteImportMode = SpriteImportMode.Multiple;
 		importer.filterMode = FilterMode.Point;
 		importer.textureCompression = TextureImporterCompression.Uncompressed;
 		importer.mipmapEnabled = false;
@@ -89,21 +94,18 @@ public static class BuildConsolidatedBundle
 		settings.spritePivot = new Vector2(0f, 0f);
 		importer.SetTextureSettings(settings);
 
-		if (!texture.single)
+		SpriteMetaData[] metas = new SpriteMetaData[texture.sprites.Length];
+		for (int i = 0; i < texture.sprites.Length; i++)
 		{
-			SpriteMetaData[] metas = new SpriteMetaData[texture.sprites.Length];
-			for (int i = 0; i < texture.sprites.Length; i++)
-			{
-				ManifestSpriteEntry sprite = texture.sprites[i];
-				SpriteMetaData meta = default;
-				meta.name = sprite.name;
-				meta.rect = new Rect(sprite.x, sprite.y, sprite.width, sprite.height);
-				meta.pivot = new Vector2(0f, 0f);
-				meta.alignment = (int)SpriteAlignment.Custom;
-				metas[i] = meta;
-			}
-			importer.spritesheet = metas;
+			ManifestSpriteEntry sprite = texture.sprites[i];
+			SpriteMetaData meta = default;
+			meta.name = sprite.name;
+			meta.rect = new Rect(sprite.x, sprite.y, sprite.width, sprite.height);
+			meta.pivot = new Vector2(0f, 0f);
+			meta.alignment = (int)SpriteAlignment.Custom;
+			metas[i] = meta;
 		}
+		importer.spritesheet = metas;
 
 		importer.assetBundleName = "decorations_consolidated";
 

@@ -100,7 +100,7 @@ TextureImporter:
       name: Compost_Crafting_Table_17
       rect:
         serializedVersion: 2
-        x: 522
+        x: 0
         y: 0
         width: 58
         height: 85
@@ -120,7 +120,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
