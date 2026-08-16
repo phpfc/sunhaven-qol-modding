@@ -3,12 +3,12 @@
     {
       "textureName": "Anvil",
       "path": "Assets/SourceTextures/Anvil.png",
-      "single": false,
+      "single": true,
       "sprites": [
         {
           "name": "Anvil_0",
           "x": 0.0,
-          "y": 68.0,
+          "y": 0.0,
           "width": 61.0,
           "height": 68.0
         }
@@ -17,11 +17,11 @@
     {
       "textureName": "Anvil_light",
       "path": "Assets/SourceTextures/Anvil_light.png",
-      "single": false,
+      "single": true,
       "sprites": [
         {
           "name": "Anvil_light_10",
-          "x": 549.0,
+          "x": 0.0,
           "y": 0.0,
           "width": 61.0,
           "height": 68.0
@@ -45,12 +45,12 @@
     {
       "textureName": "Elven_Furnace",
       "path": "Assets/SourceTextures/Elven_Furnace.png",
-      "single": false,
+      "single": true,
       "sprites": [
         {
           "name": "Elven_Furnace_0",
           "x": 0.0,
-          "y": 208.0,
+          "y": 0.0,
           "width": 88.0,
           "height": 104.0
         }
@@ -59,11 +59,11 @@
     {
       "textureName": "Compost_Crafting_Table",
       "path": "Assets/SourceTextures/Compost_Crafting_Table.png",
-      "single": false,
+      "single": true,
       "sprites": [
         {
           "name": "Compost_Crafting_Table_17",
-          "x": 522.0,
+          "x": 0.0,
           "y": 0.0,
           "width": 58.0,
           "height": 85.0
@@ -73,14 +73,308 @@
     {
       "textureName": "Elven_Crafting_Table",
       "path": "Assets/SourceTextures/Elven_Crafting_Table.png",
-      "single": false,
+      "single": true,
       "sprites": [
         {
           "name": "Elven_Crafting_Table_0",
           "x": 0.0,
-          "y": 140.0,
+          "y": 0.0,
           "width": 90.0,
           "height": 70.0
+        }
+      ]
+    },
+    {
+      "textureName": "snaccoon_wearing_ghost_costume",
+      "path": "Assets/SourceTextures/snaccoon_wearing_ghost_costume.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "snaccoon_wearing_ghost_costume_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 157.0,
+          "height": 106.0
+        }
+      ]
+    },
+    {
+      "textureName": "snaccoon_wearing_ghost_costume_light",
+      "path": "Assets/SourceTextures/snaccoon_wearing_ghost_costume_light.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "snaccoon_wearing_ghost_costume_light_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 99.0,
+          "height": 92.0
+        }
+      ]
+    },
+    {
+      "textureName": "crafting_alchemy",
+      "path": "Assets/SourceTextures/crafting_alchemy.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "crafting_alchemy",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 56.0,
+          "height": 57.0
+        }
+      ]
+    },
+    {
+      "textureName": "stage2-sheet-glow",
+      "path": "Assets/SourceTextures/stage2-sheet-glow.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "stage2-sheet-glow_7",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 56.0,
+          "height": 57.0
+        }
+      ]
+    },
+    {
+      "textureName": "baker_crafting_table",
+      "path": "Assets/SourceTextures/baker_crafting_table.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "baker_crafting_table",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 71.0,
+          "height": 56.0
+        }
+      ]
+    },
+    {
+      "textureName": "Basic_Furniture_Table_Idle",
+      "path": "Assets/SourceTextures/Basic_Furniture_Table_Idle.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "Basic_Furniture_Table_Idle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 56.0,
+          "height": 58.0
+        }
+      ]
+    },
+    {
+      "textureName": "Construction_Table_Idle",
+      "path": "Assets/SourceTextures/Construction_Table_Idle.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "Construction_Table_Idle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 65.0,
+          "height": 67.0
+        }
+      ]
+    },
+    {
+      "textureName": "shipping_portal_openclose",
+      "path": "Assets/SourceTextures/shipping_portal_openclose.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "shipping_portal_openclose_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 56.0,
+          "height": 49.0
+        }
+      ]
+    },
+    {
+      "textureName": "shipping_portal_pedastle",
+      "path": "Assets/SourceTextures/shipping_portal_pedastle.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "shipping_portal_pedastle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 56.0,
+          "height": 60.0
+        }
+      ]
+    },
+    {
+      "textureName": "Farmer Snaccoon Plush",
+      "path": "Assets/SourceTextures/Farmer Snaccoon Plush.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "Farmer Snaccoon Plush",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 37.0,
+          "height": 36.0
+        }
+      ]
+    },
+    {
+      "textureName": "Fish_Grill_Idle",
+      "path": "Assets/SourceTextures/Fish_Grill_Idle.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "Fish_Grill_Idle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 87.0,
+          "height": 61.0
+        }
+      ]
+    },
+    {
+      "textureName": "miner_snaccoon_plush",
+      "path": "Assets/SourceTextures/miner_snaccoon_plush.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "miner_snaccoon_plush",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 35.0,
+          "height": 38.0
+        }
+      ]
+    },
+    {
+      "textureName": "Cooking_Pot_Rework",
+      "path": "Assets/SourceTextures/Cooking_Pot_Rework.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "Cooking_Pot_Rework_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 59.0,
+          "height": 61.0
+        }
+      ]
+    },
+    {
+      "textureName": "new_crafting_table_Idle",
+      "path": "Assets/SourceTextures/new_crafting_table_Idle.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "new_crafting_table_Idle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 53.0,
+          "height": 60.0
+        }
+      ]
+    },
+    {
+      "textureName": "Furnace",
+      "path": "Assets/SourceTextures/Furnace.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "Furnace_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 71.0,
+          "height": 98.0
+        }
+      ]
+    },
+    {
+      "textureName": "NewLoom_Idle",
+      "path": "Assets/SourceTextures/NewLoom_Idle.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "NewLoom_Idle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 88.0,
+          "height": 67.0
+        }
+      ]
+    },
+    {
+      "textureName": "Oven_Crafting_Table",
+      "path": "Assets/SourceTextures/Oven_Crafting_Table.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "Oven_Crafting_Table_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 76.0,
+          "height": 60.0
+        }
+      ]
+    },
+    {
+      "textureName": "seed_maker_Idle",
+      "path": "Assets/SourceTextures/seed_maker_Idle.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "seed_maker_Idle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 65.0,
+          "height": 59.0
+        }
+      ]
+    },
+    {
+      "textureName": "snaccoon_wearing_beach_shirt",
+      "path": "Assets/SourceTextures/snaccoon_wearing_beach_shirt.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "snaccoon_wearing_beach_shirt_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 157.0,
+          "height": 106.0
+        }
+      ]
+    },
+    {
+      "textureName": "snaccoon_wearing_farmer_clothes",
+      "path": "Assets/SourceTextures/snaccoon_wearing_farmer_clothes.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "snaccoon_wearing_farmer_clothes_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 185.0,
+          "height": 110.0
+        }
+      ]
+    },
+    {
+      "textureName": "sushi_table",
+      "path": "Assets/SourceTextures/sushi_table.png",
+      "single": true,
+      "sprites": [
+        {
+          "name": "sushi_table_0",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 49.0,
+          "height": 58.0
         }
       ]
     }

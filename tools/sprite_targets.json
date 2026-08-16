@@ -2,27 +2,246 @@
   {
     "decoration": "anvil",
     "sprites": [
-      { "bundle": "otherassets_assets_anvil.bundle", "name": "Anvil_0", "guid": "0b7a1f9d774d956439770e5ea89ceb52" },
-      { "bundle": "otherassets_assets_anvil_light.bundle", "name": "Anvil_light_10", "guid": "b3cc1594a31b17147a54745bf3545304" },
-      { "bundle": "otherassets_assets_anvil_floor.bundle", "name": "Anvil_Floor", "guid": "16b04cfb4c9f24b4ba1a72f9b549a337" }
+      {
+        "bundle": "otherassets_assets_anvil.bundle",
+        "name": "Anvil_0",
+        "guid": "0b7a1f9d774d956439770e5ea89ceb52"
+      },
+      {
+        "bundle": "otherassets_assets_anvil_light.bundle",
+        "name": "Anvil_light_10",
+        "guid": "b3cc1594a31b17147a54745bf3545304"
+      },
+      {
+        "bundle": "otherassets_assets_anvil_floor.bundle",
+        "name": "Anvil_Floor",
+        "guid": "16b04cfb4c9f24b4ba1a72f9b549a337"
+      }
     ]
   },
   {
     "decoration": "elven_furnace",
     "sprites": [
-      { "bundle": "otherassets_assets_elven_furnace.bundle", "name": "Elven_Furnace_0", "guid": "43b792280f14c1b4f829185d51964f82" }
+      {
+        "bundle": "otherassets_assets_elven_furnace.bundle",
+        "name": "Elven_Furnace_0",
+        "guid": "43b792280f14c1b4f829185d51964f82"
+      }
     ]
   },
   {
     "decoration": "composter_table",
     "sprites": [
-      { "bundle": "otherassets_assets_compost_crafting_table.bundle", "name": "Compost_Crafting_Table_17", "guid": "c270d8489c7c86c4c97cf72737eb7590" }
+      {
+        "bundle": "otherassets_assets_compost_crafting_table.bundle",
+        "name": "Compost_Crafting_Table_17",
+        "guid": "c270d8489c7c86c4c97cf72737eb7590"
+      }
     ]
   },
   {
     "decoration": "elven_crafting_table",
     "sprites": [
-      { "bundle": "otherassets_assets_elven_crafting_table.bundle", "name": "Elven_Crafting_Table_0", "guid": "339c649d93e074d4bb62059d649188b8" }
+      {
+        "bundle": "otherassets_assets_elven_crafting_table.bundle",
+        "name": "Elven_Crafting_Table_0",
+        "guid": "339c649d93e074d4bb62059d649188b8"
+      }
+    ]
+  },
+  {
+    "decoration": "snaccoon_wheatfield",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_snaccoon_wearing_ghost_costume.bundle",
+        "name": "snaccoon_wearing_ghost_costume_0",
+        "guid": "f2b5b49fc4c70e04f89cf7a0290591a6"
+      },
+      {
+        "bundle": "otherassets_assets_snaccoon_wearing_ghost_costume_light.bundle",
+        "name": "snaccoon_wearing_ghost_costume_light_0",
+        "guid": "adda4591670851f4f97070af44149565"
+      }
+    ]
+  },
+  {
+    "decoration": "alchemy_table",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_crafting_alchemy.bundle",
+        "name": "crafting_alchemy",
+        "guid": "a82fd4153cd67b7498e3d5029f9cd381"
+      },
+      {
+        "bundle": "otherassets_assets_stage2-sheet-glow.bundle",
+        "name": "stage2-sheet-glow_7",
+        "guid": "a63a1bd9adb0459459c3b56525f90157"
+      }
+    ]
+  },
+  {
+    "decoration": "bakers_station",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_baker_crafting_table.bundle",
+        "name": "baker_crafting_table",
+        "guid": "ea91061b46748e94496c8cae3607a251"
+      }
+    ]
+  },
+  {
+    "decoration": "basic_furniture_table",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_basic_furniture_table_idle.bundle",
+        "name": "Basic_Furniture_Table_Idle",
+        "guid": "9edd65f651ae23d4fa1f2f0f100fd892"
+      }
+    ]
+  },
+  {
+    "decoration": "construction_table",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_construction_table_idle.bundle",
+        "name": "Construction_Table_Idle",
+        "guid": "49d5dec146f46d347abbde78d6850df3"
+      }
+    ]
+  },
+  {
+    "decoration": "farm_selling_crate",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_shipping_portal_openclose.bundle",
+        "name": "shipping_portal_openclose_0",
+        "guid": "94448fa2a34ff374483e80bd0500075c"
+      },
+      {
+        "bundle": "otherassets_assets_shipping_portal_pedastle.bundle",
+        "name": "shipping_portal_pedastle",
+        "guid": "dde84fc60e696f246bbfe54f90336bd0"
+      }
+    ]
+  },
+  {
+    "decoration": "farmer_snaccoon_plush",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_farmersnaccoonplush.bundle",
+        "name": "Farmer Snaccoon Plush",
+        "guid": "60159d956942bc944be74304d78945a5"
+      }
+    ]
+  },
+  {
+    "decoration": "fish_grill",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_fish_grill_idle.bundle",
+        "name": "Fish_Grill_Idle",
+        "guid": "8df9a5e58bf54ad4e98f50a71143812c"
+      }
+    ]
+  },
+  {
+    "decoration": "miner_snaccoon_plush",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_miner_snaccoon_plush.bundle",
+        "name": "miner_snaccoon_plush",
+        "guid": "8ab3778b568825140bf39781efb5fe3a"
+      }
+    ]
+  },
+  {
+    "decoration": "new_cooking_pot",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_cooking_pot_rework.bundle",
+        "name": "Cooking_Pot_Rework_0",
+        "guid": "560a6e08de2cbd94ab418a660232156c"
+      }
+    ]
+  },
+  {
+    "decoration": "new_crafting_table",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_new_crafting_table_idle.bundle",
+        "name": "new_crafting_table_Idle",
+        "guid": "21810ccabeb4f3b4db73fc5ab97956f4"
+      }
+    ]
+  },
+  {
+    "decoration": "new_furnace",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_furnace.bundle",
+        "name": "Furnace_0",
+        "guid": "dec301c4554b2e54b8d1805e240a7a6c"
+      }
+    ]
+  },
+  {
+    "decoration": "new_loom",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_newloom_idle.bundle",
+        "name": "NewLoom_Idle",
+        "guid": "9d38c65a68760e54dbd9449b12505ac6"
+      }
+    ]
+  },
+  {
+    "decoration": "oven",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_oven_crafting_table.bundle",
+        "name": "Oven_Crafting_Table_0",
+        "guid": "1ef833a834d2eb9428205dd670dab2d6"
+      }
+    ]
+  },
+  {
+    "decoration": "seed_maker",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_seed_maker_idle.bundle",
+        "name": "seed_maker_Idle",
+        "guid": "df47b915d24bd4e43b45d4b7b3b9a0a4"
+      }
+    ]
+  },
+  {
+    "decoration": "snaccoon_beachbridge",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_snaccoon_wearing_beach_shirt.bundle",
+        "name": "snaccoon_wearing_beach_shirt_0",
+        "guid": "f452f0fd3b5019b48a6e8ced45546545"
+      }
+    ]
+  },
+  {
+    "decoration": "snaccoon_farm",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_snaccoon_wearing_farmer_clothes.bundle",
+        "name": "snaccoon_wearing_farmer_clothes_0",
+        "guid": "6d7d14f905c05e54db046ea4e55316c8"
+      }
+    ]
+  },
+  {
+    "decoration": "sushi_table",
+    "sprites": [
+      {
+        "bundle": "otherassets_assets_sushi_table.bundle",
+        "name": "sushi_table_0",
+        "guid": "67e65f5a31a2998479f52159ce3deda5"
+      }
     ]
   }
 ]
