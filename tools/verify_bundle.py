@@ -16,6 +16,8 @@ import os
 import sys
 import UnityPy
 
+from extract_sprite_manifest import synthetic_sprite_name
+
 GAMEDIR = "/Users/pedrofranca/Library/Application Support/Steam/steamapps/common/Sun Haven/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGETS_PATH = os.path.join(ROOT, "tools", "discovered_sprites_used.json")
@@ -61,14 +63,18 @@ def main():
     checked = 0
     for sprite_ref in targets:
         name = sprite_ref["name"]
+        # No bundle construido a sprite foi renomeada por synthetic_sprite_name()
+        # (extract_sprite_manifest.py) pra garantir nome unico -- o bundle original do
+        # jogo ainda usa o nome curto de sempre.
+        asset_name = synthetic_sprite_name(sprite_ref["guid"], name)
         original = load_original(sprite_ref["bundle"], name)
-        ours = load_ours(name)
+        ours = load_ours(asset_name)
         checked += 1
         if ours is None:
-            failures.append(f"{name}: ausente do bundle construido ({BUNDLE_PATH})")
+            failures.append(f"{name} ({asset_name}): ausente do bundle construido ({BUNDLE_PATH})")
             continue
         if ours != original:
-            failures.append(f"{name}: original={original} nosso={ours}")
+            failures.append(f"{name} ({asset_name}): original={original} nosso={ours}")
 
     print(f"{checked} sprites verificadas, {len(failures)} falha(s)")
     for failure in failures:
