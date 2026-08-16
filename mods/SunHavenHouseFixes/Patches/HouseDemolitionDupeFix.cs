@@ -1,7 +1,7 @@
 using HarmonyLib;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenHouseFixes.Patches;
 
 // WorldController.SetPrePlacedDecorations(int scene) espalha a mobília padrão da casa
 // (janela, mesa, cama, velas) sem nunca checar a flag "Preplaced"+cena que ele mesmo seta

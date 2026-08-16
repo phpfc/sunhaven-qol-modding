@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.Events;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenSaveTools.Patches;
 
 // Ao carregar um personagem existente, MainMenuController.PlayGame() nunca olha pra posição
 // real salva -- ele sempre manda o jogador pra um de poucos pontos fixos ("home") com base

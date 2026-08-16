@@ -5,7 +5,7 @@ using HarmonyLib;
 using UnityEngine.Events;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenProgressFixes.Patches;
 
 // Uma vez que o jogador dá uma chave de um tier (Adamant/Mithril/Sunite) pra Wilt, aquele tier
 // fica liberado pra sempre: a Wilt para de pedir a chave e passa a perguntar direto qual veio

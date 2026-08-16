@@ -3,7 +3,7 @@ using System.IO;
 using HarmonyLib;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenSaveTools.Patches;
 
 // Gatilhos por arquivo (em vez de atalho de teclado, que não deu pra confirmar funcionando
 // no macOS): cria um arquivo vazio na pasta de comandos do plugin e o mod executa e apaga.

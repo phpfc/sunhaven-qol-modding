@@ -1,7 +1,7 @@
 using HarmonyLib;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenProgressFixes.Patches;
 
 // Todo progress flag de bloqueio de caminho por Snaccoon segue o padrão "<Local>Snaccoon"
 // (ex: BeachBridgeSnaccoon, BlockFarmSnaccoon, QuarrySnaccoon...) — confirmado em ProgressID.cs.

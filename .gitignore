@@ -16,7 +16,7 @@ AtlasConsolidation/
 
 # Built classic AssetBundle -- reproducible from UnityProject/ via
 # tools/extract_sprite_manifest.py + BuildConsolidatedBundle.cs (see README).
-SunHavenQoLFixes/AssetBundles/
+mods/SunHavenAssetOptimization/AssetBundles/
 
 .DS_Store
 

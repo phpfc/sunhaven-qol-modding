@@ -1,11 +1,15 @@
-<Project Sdk="Microsoft.NET.Sdk">
+<Project>
+
+  <!-- Compartilhado por todo projeto dentro de mods/ (MSBuild importa Directory.Build.props
+       automaticamente de qualquer diretório ancestral), evitando repetir referências ao jogo/
+       BepInEx em cada .csproj. Cada mod continua um plugin BepInEx independente: assembly,
+       PluginGuid e pasta de deploy próprios (ver Directory.Build.targets), só a lista de
+       referências é compartilhada. -->
 
   <PropertyGroup>
     <TargetFramework>net48</TargetFramework>
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
-    <AssemblyName>SunHavenQoLFixes</AssemblyName>
-    <RootNamespace>SunHavenQoLFixes</RootNamespace>
     <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
   </PropertyGroup>
 
@@ -90,18 +94,5 @@
       <Private>false</Private>
     </Reference>
   </ItemGroup>
-
-  <!-- Copia o mod compilado direto para a pasta de plugins do jogo, pra testar rapidamente;
-       inclui o(s) AssetBundle(s) consolidados (ver ConsolidatedAssetBundleLoader.cs) junto. -->
-  <Target Name="CopyToPlugins" AfterTargets="Build">
-    <ItemGroup>
-      <ModOutput Include="$(OutDir)$(AssemblyName).dll" />
-      <ConsolidatedBundles Include="AssetBundles\**\*" />
-    </ItemGroup>
-    <MakeDir Directories="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)" />
-    <MakeDir Directories="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)/AssetBundles" />
-    <Copy SourceFiles="@(ModOutput)" DestinationFolder="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)" />
-    <Copy SourceFiles="@(ConsolidatedBundles)" DestinationFolder="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)/AssetBundles" />
-  </Target>
 
 </Project>

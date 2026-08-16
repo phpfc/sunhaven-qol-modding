@@ -2,7 +2,7 @@ using QFSW.QC;
 using UnityEngine;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenSaveTools.Patches;
 
 // A pasta de saves já suporta N arquivos por nome de personagem: characterIndex > 0 vira
 // "Nome1.save", "Nome2.save" etc (SaveLoadingSystem.HandleNewCharacterPath, usado quando
@@ -21,7 +21,7 @@ internal static class SaveSlotCommands
 		GameSave gameSave = SingletonBehaviour<GameSave>.Instance;
 		if (gameSave == null || gameSave.CurrentSave == null)
 		{
-			Debug.LogError("[SunHavenQoLFixes] Nenhum save carregado -- entre no jogo antes de usar /duplicatesave.");
+			Debug.LogError("[SunHavenSaveTools] Nenhum save carregado -- entre no jogo antes de usar /duplicatesave.");
 			return;
 		}
 
@@ -29,8 +29,6 @@ internal static class SaveSlotCommands
 		DuplicateSaveEntry(gameSave.CurrentSave);
 	}
 
-	// Usado tanto pelo comando acima (save da sessão atual) quanto pelo botão "Duplicar" na
-	// tela de Load Game (save de qualquer linha da lista, mesmo sem estar em jogo).
 	internal static void DuplicateSaveEntry(GameSaveData data)
 	{
 		byte originalIndex = data.characterData.characterIndex;
@@ -38,7 +36,7 @@ internal static class SaveSlotCommands
 		try
 		{
 			SaveLoadingSystem.WriteCharacterToFile(data, newCharacter: true);
-			Debug.Log($"[SunHavenQoLFixes] Save duplicado como slot {data.characterData.characterIndex} (arquivo: {data.fileName}). Vai aparecer como um save separado na tela de Load Game.");
+			Debug.Log($"[SunHavenSaveTools] Save duplicado como slot {data.characterData.characterIndex} (arquivo: {data.fileName}). Vai aparecer como um save separado na tela de Load Game.");
 		}
 		finally
 		{

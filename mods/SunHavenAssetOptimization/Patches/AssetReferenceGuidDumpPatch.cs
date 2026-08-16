@@ -3,7 +3,7 @@ using HarmonyLib;
 using UnityEngine;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenAssetOptimization.Patches;
 
 // Diagnóstico temporário: MeshGenSpriteLoader.assetReference guarda o GUID do sprite
 // original (do projeto Unity de origem) que o AssetLoader carrega via Addressables. Esse
@@ -27,7 +27,7 @@ internal static class MeshGenSpriteLoader_Awake_GuidDumpPatch
 			string hierarchyPath = GetHierarchyPath(__instance.transform);
 			string line = $"{hierarchyPath}\tGUID={assetReference.AssetGUID}\tSubObject={assetReference.SubObjectName}\tScene={SceneAsset()}";
 
-			string path = Path.Combine(Plugin.CommandsDir, "..", "guid_dump.tsv");
+			string path = Path.Combine(Plugin.PluginDir, "guid_dump.tsv");
 			File.AppendAllText(path, line + "\n");
 		}
 		catch
@@ -74,7 +74,7 @@ internal static class AnimatorLoader_Awake_GuidDumpPatch
 			string hierarchyPath = GetHierarchyPathFor(__instance.transform);
 			string line = $"[ANIMATOR] {hierarchyPath}\tGUID={assetReference.AssetGUID}\tSubObject={assetReference.SubObjectName}\tScene={ScenePortalManager.ActiveSceneName}";
 
-			string path = Path.Combine(Plugin.CommandsDir, "..", "guid_dump.tsv");
+			string path = Path.Combine(Plugin.PluginDir, "guid_dump.tsv");
 			File.AppendAllText(path, line + "\n");
 		}
 		catch

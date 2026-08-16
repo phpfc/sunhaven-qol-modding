@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>SunHavenProgressFixes</AssemblyName>
+    <RootNamespace>SunHavenProgressFixes</RootNamespace>
+  </PropertyGroup>
+
+</Project>

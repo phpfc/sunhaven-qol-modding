@@ -3,7 +3,7 @@ using System.Reflection;
 using HarmonyLib;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenHouseFixes.Patches;
 
 // Demolir uma casa deveria ser "pegar e mudar de lugar", não "perder tudo e recomeçar do
 // zero". Duas mudanças, encadeadas:

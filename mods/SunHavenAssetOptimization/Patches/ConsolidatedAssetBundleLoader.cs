@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenAssetOptimization.Patches;
 
 // Carrega, uma única vez, o AssetBundle clássico (não-Addressables) que construímos no Unity
 // com os sprites/animators consolidados -- e expõe uma tabela GUID+SubObject -> asset pra os
@@ -56,7 +56,7 @@ internal static class ConsolidatedAssetBundleLoader
 		_attempted = true;
 		try
 		{
-			string path = Path.Combine(Plugin.CommandsDir, "..", "AssetBundles", "decorations_consolidated");
+			string path = Path.Combine(Plugin.PluginDir, "AssetBundles", "decorations_consolidated");
 			if (!File.Exists(path))
 			{
 				Plugin.Log.LogWarning($"[ConsolidatedAssetBundleLoader] Bundle não encontrado em {path}.");

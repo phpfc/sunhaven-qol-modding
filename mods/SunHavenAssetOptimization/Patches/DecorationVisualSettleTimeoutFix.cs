@@ -3,7 +3,7 @@ using HarmonyLib;
 using UnityEngine;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenAssetOptimization.Patches;
 
 // ScenePortalManager.WaitForDecorationVisuals calcula quanto tempo esperar por sprites ainda
 // carregando com base na CONTAGEM DE DECORAÇÕES da cena (Mathf.Clamp(decorationCount * 0.0025f,
@@ -49,7 +49,7 @@ internal static class ScenePortalManager_WaitForDecorationVisuals_Patch
 		float startTime = Time.realtimeSinceStartup;
 		float deadline = startTime + MaxSettleSeconds;
 		float quietSince = -1f;
-		Plugin.Log.LogInfo($"[SunHavenQoLFixes] Esperando até {MaxSettleSeconds:F1}s por sprites de decoração ({decorationCount} decorações).");
+		Plugin.Log.LogInfo($"[SunHavenAssetOptimization] Esperando até {MaxSettleSeconds:F1}s por sprites de decoração ({decorationCount} decorações).");
 
 		while (Time.realtimeSinceStartup < deadline)
 		{
@@ -62,7 +62,7 @@ internal static class ScenePortalManager_WaitForDecorationVisuals_Patch
 				else if (Time.realtimeSinceStartup - quietSince >= QuietSeconds)
 				{
 					float elapsed = Time.realtimeSinceStartup - startTime;
-					Plugin.Log.LogInfo($"[SunHavenQoLFixes] Sprites de decoração prontos após {elapsed:F1}s ({decorationCount} decorações).");
+					Plugin.Log.LogInfo($"[SunHavenAssetOptimization] Sprites de decoração prontos após {elapsed:F1}s ({decorationCount} decorações).");
 					yield break;
 				}
 			}
@@ -76,7 +76,7 @@ internal static class ScenePortalManager_WaitForDecorationVisuals_Patch
 
 		if (VisualAssetLoadTracker.HasPendingLoads)
 		{
-			Plugin.Log.LogWarning($"[SunHavenQoLFixes] Ainda restam {VisualAssetLoadTracker.PendingLoads} cargas visuais pendentes após {MaxSettleSeconds:F1}s ({decorationCount} decorações).");
+			Plugin.Log.LogWarning($"[SunHavenAssetOptimization] Ainda restam {VisualAssetLoadTracker.PendingLoads} cargas visuais pendentes após {MaxSettleSeconds:F1}s ({decorationCount} decorações).");
 		}
 	}
 }

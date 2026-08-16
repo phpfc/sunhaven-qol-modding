@@ -1,0 +1,19 @@
+<Project>
+
+  <!-- Copia o mod compilado direto para a pasta de plugins do jogo, pra testar rapidamente;
+       inclui o(s) AssetBundle(s) do projeto (se houver) junto. Directory.Build.targets é
+       importado DEPOIS do .csproj do projeto (ao contrário de Directory.Build.props, importado
+       antes), então $(AssemblyName) já está definido aqui: cada mod cai na sua própria pasta
+       BepInEx/plugins/<AssemblyName>, sem pisar nos outros. -->
+  <Target Name="CopyToPlugins" AfterTargets="Build">
+    <ItemGroup>
+      <ModOutput Include="$(OutDir)$(AssemblyName).dll" />
+      <ConsolidatedBundles Include="AssetBundles\**\*" />
+    </ItemGroup>
+    <MakeDir Directories="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)" />
+    <Copy SourceFiles="@(ModOutput)" DestinationFolder="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)" />
+    <MakeDir Directories="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)/AssetBundles" Condition="'@(ConsolidatedBundles)' != ''" />
+    <Copy SourceFiles="@(ConsolidatedBundles)" DestinationFolder="$(SunHavenDir)/BepInEx/plugins/$(AssemblyName)/AssetBundles" Condition="'@(ConsolidatedBundles)' != ''" />
+  </Target>
+
+</Project>

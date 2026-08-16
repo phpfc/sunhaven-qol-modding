@@ -2,16 +2,15 @@ using System.IO;
 using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
-using SunHavenQoLFixes.Patches;
 
-namespace SunHavenQoLFixes;
+namespace SunHavenSaveTools;
 
 [BepInPlugin(PluginGuid, PluginName, PluginVersion)]
 public class Plugin : BaseUnityPlugin
 {
-	public const string PluginGuid = "com.pedrofranca.sunhavenqolfixes";
-	public const string PluginName = "Sun Haven QoL Fixes";
-	public const string PluginVersion = "0.1.0";
+	public const string PluginGuid = "com.pedrofranca.sunhaven.savetools";
+	public const string PluginName = "Sun Haven Save Tools";
+	public const string PluginVersion = "1.0.0";
 
 	internal static ManualLogSource Log;
 
@@ -27,7 +26,6 @@ public class Plugin : BaseUnityPlugin
 	{
 		Log = Logger;
 		Harmony.CreateAndPatchAll(typeof(Plugin).Assembly, PluginGuid);
-		ItemIconLoadTrackingFix.Apply();
 
 		CommandsDir = Path.Combine(Path.GetDirectoryName(Info.Location) ?? ".", "commands");
 		Directory.CreateDirectory(CommandsDir);

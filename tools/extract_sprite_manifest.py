@@ -7,7 +7,7 @@ Uso: python3 tools/extract_sprite_manifest.py
 Le tools/discovered_sprites.json (gerado por tools/discover_sprite_loaders.py), escreve:
   - UnityProject/Assets/SourceTextures/<Textura>.png (uma por textura de origem)
   - UnityProject/manifest.json
-  - SunHavenQoLFixes/Patches/ConsolidatedSpriteMap.Generated.cs
+  - mods/SunHavenAssetOptimization/Patches/ConsolidatedSpriteMap.Generated.cs
   - tools/discovered_sprites_used.json + tools/discovered_sprites_skipped.json
 """
 import json
@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGETS_PATH = os.path.join(ROOT, "tools", "discovered_sprites.json")
 SOURCE_TEXTURES_DIR = os.path.join(ROOT, "UnityProject", "Assets", "SourceTextures")
 MANIFEST_PATH = os.path.join(ROOT, "UnityProject", "manifest.json")
-GENERATED_CS_PATH = os.path.join(ROOT, "SunHavenQoLFixes", "Patches", "ConsolidatedSpriteMap.Generated.cs")
+GENERATED_CS_PATH = os.path.join(ROOT, "mods", "SunHavenAssetOptimization", "Patches", "ConsolidatedSpriteMap.Generated.cs")
 
 
 def find_sprite_and_texture(bundle_filename, sprite_name):
@@ -259,7 +259,7 @@ def main():
         "// Rode tools/discover_sprite_loaders.py de novo depois de um update do jogo.",
         "using System.Collections.Generic;",
         "",
-        "namespace SunHavenQoLFixes.Patches;",
+        "namespace SunHavenAssetOptimization.Patches;",
         "",
         "internal static class ConsolidatedSpriteMap",
         "{",

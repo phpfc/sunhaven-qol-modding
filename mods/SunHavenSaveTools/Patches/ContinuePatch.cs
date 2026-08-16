@@ -5,7 +5,7 @@ using TMPro;
 using UnityEngine;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenSaveTools.Patches;
 
 // O jogo já tem toda a infraestrutura de um botão "Continue" pronta em Wish.LastCharacterPlayed
 // (ShouldShowContinueButton/GetLastCharacterPlayedIndex leem um arquivo "LastCharacterPlayed.info"
@@ -147,13 +147,13 @@ internal static class ContinueCommand
 	{
 		if (Player.Instance)
 		{
-			Debug.LogError("[SunHavenQoLFixes] Já tem um personagem em jogo.");
+			Debug.LogError("[SunHavenSaveTools] Já tem um personagem em jogo.");
 			return;
 		}
 
 		if (!LastCharacterPlayed.ShouldShowContinueButton())
 		{
-			Debug.LogError("[SunHavenQoLFixes] Nenhum personagem jogado recentemente.");
+			Debug.LogError("[SunHavenSaveTools] Nenhum personagem jogado recentemente.");
 			return;
 		}
 

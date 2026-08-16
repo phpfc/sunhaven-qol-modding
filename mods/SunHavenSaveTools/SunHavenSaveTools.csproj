@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>SunHavenSaveTools</AssemblyName>
+    <RootNamespace>SunHavenSaveTools</RootNamespace>
+  </PropertyGroup>
+
+</Project>

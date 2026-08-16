@@ -7,7 +7,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using Wish;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenDevTools.Patches;
 
 // Utilitário de diagnóstico: escreve a hierarquia real da UI do menu principal num arquivo
 // de texto, pra dar pra entender o layout de verdade (nomes, posições, botões, textos) sem

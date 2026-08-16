@@ -2,7 +2,7 @@
 // Rode tools/discover_sprite_loaders.py de novo depois de um update do jogo.
 using System.Collections.Generic;
 
-namespace SunHavenQoLFixes.Patches;
+namespace SunHavenAssetOptimization.Patches;
 
 internal static class ConsolidatedSpriteMap
 {
