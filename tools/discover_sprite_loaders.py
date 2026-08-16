@@ -6,13 +6,16 @@ em tools/catalog_investigation_report.md).
 
 Uso: python3 tools/discover_sprite_loaders.py
 Escreve tools/discovered_sprites.json.
+
+Variavel de ambiente SUNHAVEN_CATALOG sobrescreve o caminho do catalog.json
+(mesma convencao do CLI do catalog_parser.py).
 """
 from __future__ import annotations
 
 import json
 import os
 import UnityPy
-from catalog_parser import Catalog
+from catalog_parser import Catalog, DEFAULT_CATALOG
 
 GAMEDIR = "/Users/pedrofranca/Library/Application Support/Steam/steamapps/common/Sun Haven/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -34,19 +37,11 @@ LOADER_SIGNATURE = {"assetReference", "loadAssetOnStart", "loadOnEnableAndDisabl
 TARGET_CLASSES = {"MeshGenSpriteLoader", "PlaceableSpriteLoader"}
 
 
-# Initialize catalog for verifying external sprite references
-_catalog_instance = None
+def catalog_path() -> str:
+    return os.environ.get("SUNHAVEN_CATALOG", DEFAULT_CATALOG)
 
 
-def get_catalog():
-    """Lazy-load the catalog on first use."""
-    global _catalog_instance
-    if _catalog_instance is None:
-        _catalog_instance = Catalog()
-    return _catalog_instance
-
-
-def resolve_sprite_bundle(guid: str) -> str | None:
+def resolve_sprite_bundle(catalog: Catalog, guid: str) -> str | None:
     """Acha o bundle que REALMENTE contem a Sprite (guid), via catalogo Addressables.
 
     O bundle onde um loader (o componente que referencia a sprite) mora -- normalmente
@@ -59,11 +54,7 @@ def resolve_sprite_bundle(guid: str) -> str | None:
     Retornar None tambem serve de checagem de tipo: se o guid nao resolve pra nenhuma
     UnityEngine.Sprite, a entrada e descartada. Isso vale igual pros dois caminhos de
     resolucao de script (interno e externo)."""
-    try:
-        catalog = get_catalog()
-        locations = catalog.resolve(guid)
-    except Exception:
-        return None
+    locations = catalog.resolve(guid)
     bundle_names = set()
     for loc in locations:
         if "UnityEngine.Sprite" in loc.resource_type:
@@ -118,7 +109,7 @@ def monoscript_classes(env) -> dict[int, str]:
     return out
 
 
-def scan_bundle(path, filename, cab_index, pending, results):
+def scan_bundle(catalog, path, filename, cab_index, pending, results):
     """Varre um bundle. Entradas com script interno ja saem decididas; as com script
     externo entram em `pending` e sao resolvidas depois (resolve_pending_externals),
     quando o indice CAB -> bundle estiver completo. Em ambos os casos o registro ja e
@@ -171,7 +162,7 @@ def scan_bundle(path, filename, cab_index, pending, results):
         if not guid or not sub_object:
             continue
 
-        sprite_bundle = resolve_sprite_bundle(guid)
+        sprite_bundle = resolve_sprite_bundle(catalog, guid)
         if sprite_bundle is None:
             continue
 
@@ -220,6 +211,14 @@ def resolve_pending_externals(pending, cab_index, results):
 
 
 def main():
+    # Construido AQUI, fora de qualquer try/except: se o catalogo sumiu, mudou de
+    # formato ou de lugar (exatamente o cenario que esse pipeline existe pra sobreviver),
+    # o script tem que morrer alto e na hora. Antes cada funcao construia o seu
+    # preguicosamente engolindo excecao, entao uma falha de catalogo virava
+    # "TOTAL: 0 loaders" com exit 0 e um discovered_sprites.json vazio.
+    catalog = Catalog(catalog_path())
+    print(f"catalogo carregado de {catalog.path} ({len(catalog.entries)} entradas)")
+
     targets = sorted(
         f for f in os.listdir(GAMEDIR)
         if (f.startswith("items_assets_") or f.startswith("otherassets_")) and f.endswith(".bundle")
@@ -231,7 +230,7 @@ def main():
     cab_index = {}
     errors = []
     for i, fn in enumerate(targets):
-        err = scan_bundle(os.path.join(GAMEDIR, fn), fn, cab_index, pending, all_results)
+        err = scan_bundle(catalog, os.path.join(GAMEDIR, fn), fn, cab_index, pending, all_results)
         if err:
             errors.append((fn, err))
         if i % 2000 == 0 and i > 0:

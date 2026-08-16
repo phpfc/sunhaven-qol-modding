@@ -67,9 +67,28 @@ def synthetic_sprite_name(guid, sub_object):
     return f"{guid}_{safe}"
 
 
+def previous_sprite_count():
+    """Quantas sprites o manifest.json ja commitado cobre (0 se ainda nao existe)."""
+    try:
+        with open(MANIFEST_PATH) as f:
+            return sum(len(t["sprites"]) for t in json.load(f)["textures"])
+    except Exception:
+        return 0
+
+
 def main():
     with open(TARGETS_PATH) as f:
         targets = json.load(f)
+
+    # Guarda anti-apagao: uma falha de descoberta (ex.: catalog.json mudou de formato)
+    # produzia um discovered_sprites.json vazio, e este script alegremente sobrescrevia
+    # manifest.json e ConsolidatedSpriteMap.Generated.cs com nada -- zerando as ~893
+    # mapeamentos sem nenhum erro em lugar nenhum da cadeia.
+    if not targets:
+        raise RuntimeError(
+            f"{TARGETS_PATH} esta vazio -- rode tools/discover_sprite_loaders.py de novo. "
+            "Recusando sobrescrever manifest.json/ConsolidatedSpriteMap.Generated.cs."
+        )
 
     infos_by_texture = {}
     guid_map_entries = []
@@ -104,6 +123,14 @@ def main():
         infos_by_texture.setdefault(info["textureName"], []).append(info)
         guid_map_entries.append((sprite_ref["guid"], sprite_ref["name"], asset_name))
         used.append(sprite_ref)
+
+    previous = previous_sprite_count()
+    if len(used) < previous * 0.9 and not os.environ.get("SUNHAVEN_ALLOW_SHRINK"):
+        raise RuntimeError(
+            f"cobertura despencou: {len(used)} sprites agora vs {previous} no manifest.json atual. "
+            "Recusando sobrescrever. Se a queda for esperada (ex.: o jogo removeu decoracoes), "
+            "rode de novo com SUNHAVEN_ALLOW_SHRINK=1."
+        )
 
     os.makedirs(SOURCE_TEXTURES_DIR, exist_ok=True)
 
