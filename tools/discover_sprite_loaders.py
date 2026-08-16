@@ -10,6 +10,7 @@ Escreve tools/discovered_sprites.json.
 import json
 import os
 import UnityPy
+from catalog_parser import Catalog
 
 GAMEDIR = "/Users/pedrofranca/Library/Application Support/Steam/steamapps/common/Sun Haven/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -17,6 +18,25 @@ OUTPUT_PATH = os.path.join(ROOT, "tools", "discovered_sprites.json")
 
 LOADER_SIGNATURE = {"assetReference", "loadAssetOnStart", "loadOnEnableAndDisable"}
 TARGET_CLASS = "MeshGenSpriteLoader"
+
+# Initialize catalog for verifying external sprite references
+_catalog_instance = None
+
+def get_catalog():
+    """Lazy-load the catalog on first use."""
+    global _catalog_instance
+    if _catalog_instance is None:
+        _catalog_instance = Catalog()
+    return _catalog_instance
+
+def is_sprite_reference(guid: str) -> bool:
+    """Check if a GUID resolves to a Sprite in the catalog."""
+    try:
+        cat = get_catalog()
+        locations = cat.resolve(guid)
+        return any("UnityEngine.Sprite" in loc.resource_type for loc in locations)
+    except Exception:
+        return False
 
 
 def find_item_name(env):
@@ -72,10 +92,16 @@ def scan_bundle(path, filename):
                 continue
             if script_tree.get("m_ClassName") != TARGET_CLASS:
                 continue
-        # If script is external (FileID != 0), trust the LOADER_SIGNATURE since it's very specific
-        elif file_id != 1:
-            # Skip if it's not a standard external reference
-            continue
+        # If script is external (FileID != 0), verify the referenced asset is a Sprite
+        elif file_id != 0:
+            ref = tree.get("assetReference") or {}
+            guid = ref.get("m_AssetGUID", "")
+            # Verify that this GUID resolves to a Sprite in the catalog
+            # (this ensures the component is actually referencing sprite assets, not other types)
+            if not guid or not is_sprite_reference(guid):
+                continue
+        else:
+            continue  # Unknown FileID
 
         ref = tree.get("assetReference") or {}
         guid = ref.get("m_AssetGUID", "")
