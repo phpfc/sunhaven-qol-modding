@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Elven_Furnace_0
+      name: 43b792280f14c1b4f829185d51964f82_Elven_Furnace_0
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 292cd9810cb148530800000000000000
-      internalID: 3856237692796650130
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      43b792280f14c1b4f829185d51964f82_Elven_Furnace_0: 0
       Elven_Furnace_0: 3856237692796650130
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

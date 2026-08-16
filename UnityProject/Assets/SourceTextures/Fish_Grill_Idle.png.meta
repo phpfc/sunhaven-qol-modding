@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Fish_Grill_Idle
+      name: 8df9a5e58bf54ad4e98f50a71143812c_Fish_Grill_Idle
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 30867ca94db912700800000000000000
-      internalID: 513863169929078787
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      8df9a5e58bf54ad4e98f50a71143812c_Fish_Grill_Idle: 0
       Fish_Grill_Idle: 513863169929078787
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

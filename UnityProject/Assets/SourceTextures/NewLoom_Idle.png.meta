@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NewLoom_Idle
+      name: 9d38c65a68760e54dbd9449b12505ac6_NewLoom_Idle
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5be399e7da0baea00800000000000000
-      internalID: 786635344129375925
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      9d38c65a68760e54dbd9449b12505ac6_NewLoom_Idle: 0
       NewLoom_Idle: 786635344129375925
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: new_crafting_table_Idle
+      name: 21810ccabeb4f3b4db73fc5ab97956f4_new_crafting_table_Idle
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 01fec39412a485580800000000000000
-      internalID: -8838232761891492080
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      21810ccabeb4f3b4db73fc5ab97956f4_new_crafting_table_Idle: 0
       new_crafting_table_Idle: -8838232761891492080
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

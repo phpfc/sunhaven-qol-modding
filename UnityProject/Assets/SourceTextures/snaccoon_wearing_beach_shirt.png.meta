@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: snaccoon_wearing_beach_shirt_0
+      name: f452f0fd3b5019b48a6e8ced45546545_snaccoon_wearing_beach_shirt_0
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1a6a12fa9f31b6c60800000000000000
-      internalID: 7812359941710259873
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      f452f0fd3b5019b48a6e8ced45546545_snaccoon_wearing_beach_shirt_0: 0
       snaccoon_wearing_beach_shirt_0: 7812359941710259873
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

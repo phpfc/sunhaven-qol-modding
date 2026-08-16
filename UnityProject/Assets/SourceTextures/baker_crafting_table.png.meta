@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: baker_crafting_table
+      name: ea91061b46748e94496c8cae3607a251_baker_crafting_table
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 34078530b464c1180800000000000000
-      internalID: -9143355855476330429
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -129,6 +129,7 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       baker_crafting_table: -9143355855476330429
+      ea91061b46748e94496c8cae3607a251_baker_crafting_table: 0
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

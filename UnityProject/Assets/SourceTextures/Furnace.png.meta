@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Furnace_0
+      name: dec301c4554b2e54b8d1805e240a7a6c_Furnace_0
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e8c70f68c551a0150800000000000000
-      internalID: 5839503353984351374
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -129,6 +129,7 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       Furnace_0: 5839503353984351374
+      dec301c4554b2e54b8d1805e240a7a6c_Furnace_0: 0
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

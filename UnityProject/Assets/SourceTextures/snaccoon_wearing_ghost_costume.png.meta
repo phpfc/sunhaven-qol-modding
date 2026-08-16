@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: snaccoon_wearing_ghost_costume_0
+      name: f2b5b49fc4c70e04f89cf7a0290591a6_snaccoon_wearing_ghost_costume_0
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: afd9456244590c470800000000000000
-      internalID: 8412888223861480954
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      f2b5b49fc4c70e04f89cf7a0290591a6_snaccoon_wearing_ghost_costume_0: 0
       snaccoon_wearing_ghost_costume_0: 8412888223861480954
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

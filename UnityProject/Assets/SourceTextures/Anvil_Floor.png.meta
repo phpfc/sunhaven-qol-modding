@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Anvil_Floor
+      name: 16b04cfb4c9f24b4ba1a72f9b549a337_Anvil_Floor
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ea719348dd8102af0800000000000000
-      internalID: -423311025287653458
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      16b04cfb4c9f24b4ba1a72f9b549a337_Anvil_Floor: 0
       Anvil_Floor: -423311025287653458
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

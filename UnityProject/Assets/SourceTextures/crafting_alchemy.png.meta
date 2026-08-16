@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: crafting_alchemy
+      name: a82fd4153cd67b7498e3d5029f9cd381_crafting_alchemy
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7882f930a3c274270800000000000000
-      internalID: 8234599071350728839
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      a82fd4153cd67b7498e3d5029f9cd381_crafting_alchemy: 0
       crafting_alchemy: 8234599071350728839
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

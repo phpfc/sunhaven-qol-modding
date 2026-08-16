@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: miner_snaccoon_plush
+      name: 8ab3778b568825140bf39781efb5fe3a_miner_snaccoon_plush
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aced90868e53e6a50800000000000000
-      internalID: 6516204983145848522
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      8ab3778b568825140bf39781efb5fe3a_miner_snaccoon_plush: 0
       miner_snaccoon_plush: 6516204983145848522
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

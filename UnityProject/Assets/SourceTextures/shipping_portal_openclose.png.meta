@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: shipping_portal_openclose_0
+      name: 94448fa2a34ff374483e80bd0500075c_shipping_portal_openclose_0
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 54713163c025396d0800000000000000
-      internalID: -2984951915616200891
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      94448fa2a34ff374483e80bd0500075c_shipping_portal_openclose_0: 0
       shipping_portal_openclose_0: -2984951915616200891
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

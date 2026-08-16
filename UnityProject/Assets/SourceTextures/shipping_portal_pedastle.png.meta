@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: shipping_portal_pedastle
+      name: dde84fc60e696f246bbfe54f90336bd0_shipping_portal_pedastle
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e1b55b9db442c3600800000000000000
-      internalID: 449273971023895326
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      dde84fc60e696f246bbfe54f90336bd0_shipping_portal_pedastle: 0
       shipping_portal_pedastle: 449273971023895326
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

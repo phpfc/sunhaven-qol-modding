@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Oven_Crafting_Table_0
+      name: 1ef833a834d2eb9428205dd670dab2d6_Oven_Crafting_Table_0
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c7521c7f06ab91660800000000000000
-      internalID: 7357116391922673020
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      1ef833a834d2eb9428205dd670dab2d6_Oven_Crafting_Table_0: 0
       Oven_Crafting_Table_0: 7357116391922673020
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

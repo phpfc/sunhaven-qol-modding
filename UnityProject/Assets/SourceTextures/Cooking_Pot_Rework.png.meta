@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Cooking_Pot_Rework_0
+      name: 560a6e08de2cbd94ab418a660232156c_Cooking_Pot_Rework_0
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2a206a3dafd8f0760800000000000000
-      internalID: 7426310418989449890
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      560a6e08de2cbd94ab418a660232156c_Cooking_Pot_Rework_0: 0
       Cooking_Pot_Rework_0: 7426310418989449890
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: stage2-sheet-glow_7
+      name: a63a1bd9adb0459459c3b56525f90157_stage2_sheet_glow_7
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 69a8c6f24078c5d30800000000000000
-      internalID: 4421557386216245910
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      a63a1bd9adb0459459c3b56525f90157_stage2_sheet_glow_7: 0
       stage2-sheet-glow_7: 4421557386216245910
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

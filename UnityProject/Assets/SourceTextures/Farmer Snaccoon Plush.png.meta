@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Farmer Snaccoon Plush
+      name: 60159d956942bc944be74304d78945a5_Farmer_Snaccoon_Plush
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7255707c52ee9f820800000000000000
-      internalID: 2952652876738417959
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      60159d956942bc944be74304d78945a5_Farmer_Snaccoon_Plush: 0
       Farmer Snaccoon Plush: 2952652876738417959
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

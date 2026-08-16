@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Basic_Furniture_Table_Idle
+      name: 9edd65f651ae23d4fa1f2f0f100fd892_Basic_Furniture_Table_Idle
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 79fdad11a8beb9700800000000000000
-      internalID: 548290757893218199
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      9edd65f651ae23d4fa1f2f0f100fd892_Basic_Furniture_Table_Idle: 0
       Basic_Furniture_Table_Idle: 548290757893218199
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

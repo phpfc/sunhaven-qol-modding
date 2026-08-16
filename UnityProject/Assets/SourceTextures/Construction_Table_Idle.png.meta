@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Construction_Table_Idle
+      name: 49d5dec146f46d347abbde78d6850df3_Construction_Table_Idle
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2cd552d0c356f0a80800000000000000
-      internalID: -8498462663231840830
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      49d5dec146f46d347abbde78d6850df3_Construction_Table_Idle: 0
       Construction_Table_Idle: -8498462663231840830
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

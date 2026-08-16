@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: snaccoon_wearing_farmer_clothes_0
+      name: 6d7d14f905c05e54db046ea4e55316c8_snaccoon_wearing_farmer_clothes_0
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 749de79bebffca500800000000000000
-      internalID: 408982860804839751
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      6d7d14f905c05e54db046ea4e55316c8_snaccoon_wearing_farmer_clothes_0: 0
       snaccoon_wearing_farmer_clothes_0: 408982860804839751
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

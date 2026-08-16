@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Anvil_light_10
+      name: b3cc1594a31b17147a54745bf3545304_Anvil_light_10
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5c2157e0818549210800000000000000
-      internalID: 1338791849580892869
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -129,6 +129,7 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       Anvil_light_10: 1338791849580892869
+      b3cc1594a31b17147a54745bf3545304_Anvil_light_10: 0
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

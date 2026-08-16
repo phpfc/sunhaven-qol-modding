@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Compost_Crafting_Table_17
+      name: c270d8489c7c86c4c97cf72737eb7590_Compost_Crafting_Table_17
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f89647880b95cab70800000000000000
-      internalID: 8911596377397815695
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -129,6 +129,7 @@ TextureImporter:
     secondaryTextures: []
     nameFileIdTable:
       Compost_Crafting_Table_17: 8911596377397815695
+      c270d8489c7c86c4c97cf72737eb7590_Compost_Crafting_Table_17: 0
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

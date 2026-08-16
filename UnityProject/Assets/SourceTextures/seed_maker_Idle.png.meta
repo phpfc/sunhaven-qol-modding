@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: seed_maker_Idle
+      name: df47b915d24bd4e43b45d4b7b3b9a0a4_seed_maker_Idle
       rect:
         serializedVersion: 2
         x: 0
@@ -111,8 +111,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e35882b686b5a3500800000000000000
-      internalID: 376714022871401790
+      spriteID: 00000000000000000800000000000000
+      internalID: 0
       vertices: []
       indices: 
       edges: []
@@ -128,6 +128,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      df47b915d24bd4e43b45d4b7b3b9a0a4_seed_maker_Idle: 0
       seed_maker_Idle: 376714022871401790
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
