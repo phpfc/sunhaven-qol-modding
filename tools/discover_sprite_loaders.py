@@ -7,6 +7,8 @@ em tools/catalog_investigation_report.md).
 Uso: python3 tools/discover_sprite_loaders.py
 Escreve tools/discovered_sprites.json.
 """
+from __future__ import annotations
+
 import json
 import os
 import UnityPy
@@ -37,6 +39,32 @@ def is_sprite_reference(guid: str) -> bool:
         return any("UnityEngine.Sprite" in loc.resource_type for loc in locations)
     except Exception:
         return False
+
+
+def resolve_sprite_bundle(guid: str) -> str | None:
+    """Acha o bundle que REALMENTE contem a Sprite (guid), via catalogo Addressables.
+
+    O bundle onde um MeshGenSpriteLoader (o componente que referencia a sprite) mora
+    -- normalmente items_assets_*.bundle -- quase nunca e o mesmo bundle que contem a
+    Sprite referenciada em si (normalmente um otherassets_assets_*.bundle separado,
+    carregado como dependencia). Usar o bundle do loader direto (como o scan fazia antes)
+    faz find_sprite_and_texture() nao achar a sprite quase sempre. Resolve pelo catalogo,
+    que e a fonte de verdade pro mapeamento guid -> bundle (ver catalog_parser.py)."""
+    try:
+        cat = get_catalog()
+        locations = cat.resolve(guid)
+    except Exception:
+        return None
+    bundle_names = set()
+    for loc in locations:
+        if "UnityEngine.Sprite" in loc.resource_type:
+            bundle_names.update(loc.bundle_names)
+    if not bundle_names:
+        return None
+    # Em raros casos o mesmo guid aparece duplicado em bundles diferentes (ex.: variantes
+    # sazonais que empacotam o mesmo asset em mais de um grupo) -- o conteudo e identico,
+    # entao qualquer um serve; escolhe deterministicamente pra reprodutibilidade.
+    return sorted(bundle_names)[0]
 
 
 def find_item_name(env):
@@ -109,9 +137,18 @@ def scan_bundle(path, filename):
         if not guid or not sub_object:
             continue
 
+        # O bundle que contem a Sprite referenciada quase nunca e o bundle atual
+        # (filename) -- esse e so onde o MeshGenSpriteLoader mora. Resolve o bundle
+        # de verdade pelo catalogo; sem isso, quase toda entrada aponta pro bundle
+        # errado e find_sprite_and_texture() (extract_sprite_manifest.py) nao acha
+        # a sprite.
+        sprite_bundle = resolve_sprite_bundle(guid)
+        if sprite_bundle is None:
+            continue
+
         results.append({
             "decoration": item_name or filename.replace(".bundle", ""),
-            "bundle": filename,
+            "bundle": sprite_bundle,
             "name": sub_object,
             "guid": guid,
         })
