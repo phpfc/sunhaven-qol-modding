@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.AddressableAssets;
 using Wish;
 
-namespace SunHavenAssetOptimization.Patches;
+namespace SunHavenSpriteConsolidation.Patches;
 
 // O coração da otimização de carregamento: AssetLoader<T,U>.LoadAsset() (base do
 // MeshGenSpriteLoader) checa um cache estático ANTES de chamar

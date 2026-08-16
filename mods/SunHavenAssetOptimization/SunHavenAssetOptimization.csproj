@@ -1,8 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-
-  <PropertyGroup>
-    <AssemblyName>SunHavenAssetOptimization</AssemblyName>
-    <RootNamespace>SunHavenAssetOptimization</RootNamespace>
-  </PropertyGroup>
-
-</Project>

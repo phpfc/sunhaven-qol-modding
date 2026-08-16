@@ -1,12 +1,13 @@
 # Sun Haven Mods
 
-Five independent [BepInEx](https://github.com/BepInEx/BepInEx) mods for [Sun Haven](https://store.steampowered.com/app/1432860/Sun_Haven/), each fixing a different area of the game, found by reading the game's own decompiled code. Everything here is a Harmony patch applied at runtime — no game files are modified on disk.
+Six independent [BepInEx](https://github.com/BepInEx/BepInEx) mods for [Sun Haven](https://store.steampowered.com/app/1432860/Sun_Haven/), each fixing a different area of the game, found by reading the game's own decompiled code. Everything here is a Harmony patch applied at runtime — no game files are modified on disk.
 
 Each mod is its own `.csproj` / plugin DLL under `mods/`, with its own `Plugin.cs` (own `BepInPlugin` GUID) and its own `BepInEx/plugins/<mod name>/` deploy folder. They don't depend on each other — installing or removing one has no effect on the others.
 
 | Mod | Goal |
 |---|---|
-| [`mods/SunHavenAssetOptimization`](#sun-haven-asset-optimization) | Decoration/item visual pop-in and slow loading |
+| [`mods/SunHavenSpriteConsolidation`](#sun-haven-sprite-consolidation) | Decoration visual pop-in via a consolidated sprite AssetBundle |
+| [`mods/SunHavenLoadingFixes`](#sun-haven-loading-fixes) | Loading-screen timeout/tracking mitigations, unrelated to sprite consolidation |
 | [`mods/SunHavenSaveTools`](#sun-haven-save-tools) | Save slots, Continue button, exact-position resume |
 | [`mods/SunHavenHouseFixes`](#sun-haven-house-fixes) | House demolition bugs (furniture dupe, lost contents) |
 | [`mods/SunHavenProgressFixes`](#sun-haven-progress-fixes) | Snaccoon path blockers, Wilt mine keys |
@@ -19,7 +20,7 @@ Each mod is its own `.csproj` / plugin DLL under `mods/`, with its own `Plugin.c
 
 ## Building
 
-All 5 mods share their reference paths and build config via `mods/Directory.Build.props` (game/BepInEx assembly references, hardcoded `SunHavenDir` — edit it there if your install is elsewhere) and `mods/Directory.Build.targets` (the deploy step below). Each mod's own `.csproj` only sets its `AssemblyName`.
+All 6 mods share their reference paths and build config via `mods/Directory.Build.props` (game/BepInEx assembly references, hardcoded `SunHavenDir` — edit it there if your install is elsewhere) and `mods/Directory.Build.targets` (the deploy step below). Each mod's own `.csproj` only sets its `AssemblyName`.
 
 Build one mod:
 ```bash
@@ -32,15 +33,17 @@ Build all of them:
 for d in mods/*/; do (cd "$d" && dotnet build); done
 ```
 
-Each build copies its own DLL (and, for Asset Optimization, its `AssetBundle`) into its own `BepInEx/plugins/<AssemblyName>/` folder automatically — installing a mod is building it once, removing one is deleting its `BepInEx/plugins/<AssemblyName>/` folder.
+Each build copies its own DLL (and, for Sprite Consolidation, its `AssetBundle`) into its own `BepInEx/plugins/<AssemblyName>/` folder automatically — installing a mod is building it once, removing one is deleting its `BepInEx/plugins/<AssemblyName>/` folder.
 
 ## What's fixed, and why
 
 Every item below was found by decompiling `SunHaven.Core.dll` / `Assembly-CSharp.dll` with `ilspycmd` and reading the actual game logic — not guessed. File/method references point at the decompiled source, not this mod.
 
-## Sun Haven Asset Optimization
+## Sun Haven Loading Fixes
 
-`mods/SunHavenAssetOptimization` — `com.pedrofranca.sunhaven.assetoptimization`
+`mods/SunHavenLoadingFixes` — `com.pedrofranca.sunhaven.loadingfixes`
+
+Two loading-time mitigations that don't touch sprite data at all — they work by tracking/timeout, unlike Sprite Consolidation below, which fixes the same broad symptom (visual pop-in) by replacing how sprites are loaded. Split out because they're independent enough to keep, disable, or replace without touching the (much larger and riskier) consolidation pipeline.
 
 ### Item icons pop in gradually the first time you visit a crafting building
 **Problem:** Crafting queue/notification icons stay blank for a few seconds before rendering, most noticeable on the first load of a save.
@@ -48,9 +51,18 @@ Every item below was found by decompiling `SunHaven.Core.dll` / `Assembly-CSharp
 **Fix** (`Patches/ItemIconLoadTrackingFix.cs`): subscribes to `Database.OnDataStartedLoading`/`OnDataFinishedLoading` and forwards them into `VisualAssetLoadTracker.BeginLoad()`/`EndLoad()`.
 **Status: still under investigation.** Diagnostic logging confirms the hook fires correctly and the tracker count does reach zero, but the pop-in was still reported after this fix. Current suspicion is that the recipe-list icons in the crafting UI panel load on first UI *interaction* (not on scene load), which happens after the loading screen has already closed and isn't gated by it at all — meaning this fix may only help the queue/notification icons, not the full recipe list. Not resolved yet.
 
+### Decoration-heavy scenes can exceed the loading screen's wait timeout
+**Problem:** Sun Haven's own anti-pop-in mechanism (`ScenePortalManager.WaitForDecorationVisuals`, which the loading screen waits on before releasing control) has a timeout — scenes with a lot of pending decoration visual loads at once could exceed it and let the player in before things settle. The Tier1 workshop scene, for example, logs ~1042 pending visual asset loads for its 32 decorations at once.
+**Root cause:** the timeout was too tight for decoration-dense scenes like crafting workshops.
+**Fix** (`Patches/DecorationVisualSettleTimeoutFix.cs`): raises the timeout from 20s to 60s. This only widens the window the game already waits within — it doesn't reduce how many assets need to load, which is what Sprite Consolidation (below) addresses instead.
+
+## Sun Haven Sprite Consolidation
+
+`mods/SunHavenSpriteConsolidation` — `com.pedrofranca.sunhaven.spriteconsolidation`
+
 ### Decoration visuals pop in after the loading screen closes
-**Problem:** Sprites for placed decorations (furnaces, crafting tables, anvils, etc.) visibly pop in a few seconds after a scene's loading screen has already closed, worst in decoration-dense scenes. The Tier1 workshop scene, for example, logs ~1042 pending visual asset loads for its 32 decorations at once.
-**Root cause:** Sun Haven ships each decoration's visuals as many separate, tiny Addressables bundles — the anvil alone pulls in 15 bundles for 3 static sprite layers plus 1 animator and its animation clips. Scenes with a lot of decorations end up queuing hundreds to over a thousand pending async loads simultaneously. The game's own anti-pop-in mechanism (`ScenePortalManager.WaitForDecorationVisuals`, which the loading screen waits on) can only wait this pile-up out — an earlier fix (`Patches/DecorationVisualSettleTimeoutFix.cs`) already raised its timeout from 20s to 60s — it doesn't address the pile-up itself.
+**Problem:** Sprites for placed decorations (furnaces, crafting tables, anvils, etc.) visibly pop in a few seconds after a scene's loading screen has already closed, worst in decoration-dense scenes.
+**Root cause:** Sun Haven ships each decoration's visuals as many separate, tiny Addressables bundles — the anvil alone pulls in 15 bundles for 3 static sprite layers plus 1 animator and its animation clips. Scenes with a lot of decorations end up queuing hundreds to over a thousand pending async loads simultaneously.
 **Fix** (`Patches/ConsolidatedSpriteReplacementPatch.cs`, `Patches/ConsolidatedAssetBundleLoader.cs`, `Patches/ConsolidatedSpriteMap.Generated.cs`): `Wish.AssetLoader<T,U>.LoadAsset()` (the base class `MeshGenSpriteLoader` uses) already checks a static in-memory cache before ever calling `assetReference.LoadAssetAsync<T>()`. A Harmony prefix on that method hooks exactly there: if the requested GUID+SubObjectName is one we've consolidated, it injects a `Sprite` from our own classic (non-Addressables) `AssetBundle` — built ourselves via `BuildPipeline.BuildAssetBundles` in Unity batch mode — and returns early, so the game never touches the original Addressables bundle for that asset. Any GUID+SubObjectName not in our mapping falls through to the original method unchanged, so unmapped assets are completely unaffected.
 
 **Current coverage:** the mapping is no longer hand-curated. `tools/discover_sprite_loaders.py` scans all 13,584 of the game's own `items_assets_*`/`otherassets_*` bundle files directly (no game process needed) and finds every `MeshGenSpriteLoader`/`PlaceableSpriteLoader` reference in the shipped game data (both subclass `AssetLoader<Sprite, AssetReferenceSprite>` and are served identically by the Harmony patch below) — 4,372 raw references, deduplicating to 1,579 unique sprites. Each unique sprite is checked against the pipeline's fixed validation (pixels-per-unit = 24, pivot = (0,0), Full Rect mesh); 999 pass and are consolidated into the bundle, 580 are skipped (logged with a reason in `tools/discovered_sprites_skipped.json` — mostly a non-matching pivot). `tools/verify_bundle.py` confirms all 999 field-for-field *and* pixel-for-pixel against the original game bundles: `999 sprites verificadas, 0 falha(s)`. Confirmed working in-game: substitutions fire cleanly (log shows 29 firing in one test session), zero fallback errors, tested across multiple areas of the game, not just one hand-picked scene.
@@ -61,13 +73,13 @@ Because the scanner reads the game's own shipped bundles rather than depending o
 
 **How to consolidate more decorations (fully automatic — no in-game GUID capture needed):**
 1. Run `python3 tools/discover_sprite_loaders.py` — rescans every game bundle for `MeshGenSpriteLoader`/`PlaceableSpriteLoader` references and regenerates `tools/discovered_sprites.json`. This is the one step to re-run after any game content update; it replaces the old "play the game and capture GUIDs" workflow entirely. It depends on `tools/catalog_parser.py` to resolve each GUID to the physical bundle that actually contains the Sprite (usually different from the bundle the loader component lives in) and to type-check GUIDs found via external script references.
-2. Run `python3 tools/extract_sprite_manifest.py` — reads ground-truth rect/pivot/pixels-per-unit/mesh-type straight from the game's own bundles via UnityPy, applies the fixed validation, writes the source PNGs plus `UnityProject/manifest.json` (and `tools/discovered_sprites_used.json` / `tools/discovered_sprites_skipped.json`), and regenerates `mods/SunHavenAssetOptimization/Patches/ConsolidatedSpriteMap.Generated.cs`.
+2. Run `python3 tools/extract_sprite_manifest.py` — reads ground-truth rect/pivot/pixels-per-unit/mesh-type straight from the game's own bundles via UnityPy, applies the fixed validation, writes the source PNGs plus `UnityProject/manifest.json` (and `tools/discovered_sprites_used.json` / `tools/discovered_sprites_skipped.json`), and regenerates `mods/SunHavenSpriteConsolidation/Patches/ConsolidatedSpriteMap.Generated.cs`.
 3. Build the consolidated bundle with the Unity batchmode command in `docs/superpowers/plans/2026-08-15-asset-consolidation-scaling.md` (runs `UnityProject/Assets/Editor/BuildConsolidatedBundle.cs`, which imports/slices every sprite from the manifest and packs them into one `AssetBundle`).
 4. Run `python3 tools/verify_bundle.py` — confirms the built bundle's sprites match the original game's rect/pivot/PPU/meshType field-for-field before testing in-game.
 5. Deploy the built bundle and rebuild the mod:
    ```bash
-   cp UnityProject/AssetBundleOutput/decorations_consolidated mods/SunHavenAssetOptimization/AssetBundles/decorations_consolidated
-   cd mods/SunHavenAssetOptimization && dotnet build
+   cp UnityProject/AssetBundleOutput/decorations_consolidated mods/SunHavenSpriteConsolidation/AssetBundles/decorations_consolidated
+   cd mods/SunHavenSpriteConsolidation && dotnet build
    ```
    The `dotnet build` command invokes the `CopyToPlugins` MSBuild target, which copies the bundle into the game's deployed plugin folder automatically, making the new decoration consolidation live in-game.
 
@@ -136,7 +148,7 @@ Not a fix — diagnostic-only. `Patches/MenuHierarchyDump.cs` dumps the live UI 
 
 ## Known limitations
 
-- Item icon pop-in fix (Asset Optimization) is unconfirmed (see above).
+- Item icon pop-in fix (Loading Fixes) is unconfirmed (see above).
 - House relocation snapshot (House Fixes) only covers the single-player default house slot.
-- Decoration visual pop-in fix (Asset Optimization) covers 999 of the 1,579 sprites discovered by scanning the game's own bundles (580 skipped, mostly non-matching pivot), and only static sprites, not animators — no perceptible per-scene loading-time improvement has been measured yet (see above).
+- Decoration visual pop-in fix (Sprite Consolidation) covers 999 of the 1,579 sprites discovered by scanning the game's own bundles (580 skipped, mostly non-matching pivot), and only static sprites, not animators — no perceptible per-scene loading-time improvement has been measured yet (see above).
 - Everything here was tested manually on macOS against one save file; no automated tests.

@@ -1,7 +1,7 @@
 using PSS;
 using Wish;
 
-namespace SunHavenAssetOptimization.Patches;
+namespace SunHavenLoadingFixes.Patches;
 
 // A tela de loading já espera as decorações "assentarem" visualmente antes de sumir
 // (ScenePortalManager.WaitForDecorationVisuals, via VisualAssetLoadTracker), mas o

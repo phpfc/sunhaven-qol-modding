@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>SunHavenLoadingFixes</AssemblyName>
+    <RootNamespace>SunHavenLoadingFixes</RootNamespace>
+  </PropertyGroup>
+
+</Project>

@@ -3,7 +3,7 @@ using HarmonyLib;
 using UnityEngine;
 using Wish;
 
-namespace SunHavenAssetOptimization.Patches;
+namespace SunHavenSpriteConsolidation.Patches;
 
 // Diagnóstico temporário: MeshGenSpriteLoader.assetReference guarda o GUID do sprite
 // original (do projeto Unity de origem) que o AssetLoader carrega via Addressables. Esse
