@@ -1,0 +1,3992 @@
+[
+  {
+    "decoration": "Withergate Lamp",
+    "bundle": "otherassets_assets_withergate_lamp.bundle",
+    "name": "withergate_lamp_8",
+    "guid": "4eb9f2df42e5ece44b21b2f5415b9be0",
+    "reason": "pivot inesperado ({'x': 0.2916666567325592, 'y': 0.0})"
+  },
+  {
+    "decoration": "Withergate Lamp",
+    "bundle": "otherassets_assets_withergate_lamp.bundle",
+    "name": "withergate_lamp_0",
+    "guid": "4eb9f2df42e5ece44b21b2f5415b9be0",
+    "reason": "pivot inesperado ({'x': 0.2916666567325592, 'y': 0.0})"
+  },
+  {
+    "decoration": "Barn",
+    "bundle": "otherassets_assets_barn.bundle",
+    "name": "Barn_0",
+    "guid": "adfdde94538d6234388d3c09d833f5f4",
+    "reason": "pivot inesperado ({'x': 0.11034482717514038, 'y': 0.011173184029757977})"
+  },
+  {
+    "decoration": "Stable",
+    "bundle": "stable.png.bundle",
+    "name": "Stable",
+    "guid": "f6a26cc5aa44774409a8d7df36ed0780",
+    "reason": "erro ao ler do bundle: Sprite 'Stable' nao encontrada em stable.png.bundle"
+  },
+  {
+    "decoration": "Wooden Fence Gate",
+    "bundle": "otherassets_assets_fence_gate.bundle",
+    "name": "fence_gate_0",
+    "guid": "3d4f909b0a3593141986aa42a5b4d935",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': -0.0})"
+  },
+  {
+    "decoration": "Wooden Fence Gate",
+    "bundle": "otherassets_assets_fence_gate.bundle",
+    "name": "fence_gate_2",
+    "guid": "3d4f909b0a3593141986aa42a5b4d935",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Wooden Bench",
+    "bundle": "otherassets_assets_benchesheet.bundle",
+    "name": "benchesheet_0",
+    "guid": "929dcd2ef09b94246aa3c8fc3411d85e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock1b",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_7",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock2b",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_8",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock3b",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_9",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock4b",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_10",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock5b",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_11",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock6b",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_12",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock7b",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_13",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock1c",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_14",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock2c",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_15",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock3c",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_16",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock4c",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_17",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock5c",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_18",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock6c",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_19",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock7c",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_20",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock1d",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_21",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock2d",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_22",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock3d",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_23",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock4d",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_24",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock5d",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_25",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock6d",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_26",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock7d",
+    "bundle": "otherassets_assets_all_mines_rocks.bundle",
+    "name": "All_Mines_Rocks_27",
+    "guid": "77ee8f079ea6fd2449df1ba0a014c8d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Player Farm Nelvari Stone Node",
+    "bundle": "otherassets_assets_player_farm_rocks_1.bundle",
+    "name": "Player_farm_rocks_1_1",
+    "guid": "c93f266ed5ed6ab4e99428b1d76fa151",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Feeding Station",
+    "bundle": "otherassets_assets_feeding_station_hay.bundle",
+    "name": "feeding_station_hay",
+    "guid": "2003e952eb77ce848b2b8a3b1bd2cf4b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spiral Tree Seeds",
+    "bundle": "otherassets_assets_spiral_tree_stages.bundle",
+    "name": "spiral_tree_stages_5",
+    "guid": "1d241c9e7b43c924383f739d0334b130",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spiral Tree Seeds",
+    "bundle": "otherassets_assets_spiral_tree_stages.bundle",
+    "name": "spiral_tree_stages_4",
+    "guid": "1d241c9e7b43c924383f739d0334b130",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Withergate Tree Seeds",
+    "bundle": "otherassets_assets_withergate_tree.bundle",
+    "name": "withergate_tree_5",
+    "guid": "56c216f703d5aa2418765056d81a00fc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ghost Tree Seeds",
+    "bundle": "otherassets_assets_ghost_tree.bundle",
+    "name": "ghost_tree_4",
+    "guid": "a3294e4b99cbd884fb51128211077bba",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ghost Tree Seeds",
+    "bundle": "otherassets_assets_ghost_tree.bundle",
+    "name": "ghost_tree_5",
+    "guid": "a3294e4b99cbd884fb51128211077bba",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Tourmaline Node",
+    "bundle": "otherassets_assets_boss_mining_crystal_nodes.bundle",
+    "name": "boss_mining_Crystal_Nodes_0",
+    "guid": "126b9aa33480e944fa88da33899f9bfd",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Citrine Node",
+    "bundle": "otherassets_assets_boss_mining_crystal_nodes.bundle",
+    "name": "boss_mining_Crystal_Nodes_1",
+    "guid": "126b9aa33480e944fa88da33899f9bfd",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Emerald Node",
+    "bundle": "otherassets_assets_boss_mining_crystal_nodes.bundle",
+    "name": "boss_mining_Crystal_Nodes_3",
+    "guid": "126b9aa33480e944fa88da33899f9bfd",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Beryl Node",
+    "bundle": "otherassets_assets_boss_mining_crystal_nodes.bundle",
+    "name": "boss_mining_Crystal_Nodes_4",
+    "guid": "126b9aa33480e944fa88da33899f9bfd",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Tanzanite Node",
+    "bundle": "otherassets_assets_boss_mining_crystal_nodes.bundle",
+    "name": "boss_mining_Crystal_Nodes_6",
+    "guid": "126b9aa33480e944fa88da33899f9bfd",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "BeeMineRock1x1",
+    "bundle": "otherassets_assets_rocks_mines_nelvari_1x1.bundle",
+    "name": "nelvari_bee_rock_1x1",
+    "guid": "bea7df7bec109314c8dbf851b0854ef2",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "BeeMineRock2x2",
+    "bundle": "otherassets_assets_rocks_mines_nelvari_2x2.bundle",
+    "name": "nelvari_bee_rock_2x2",
+    "guid": "8d9ee3df99ac7b343b1404991ab29747",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "FlowerMineRock1x1",
+    "bundle": "otherassets_assets_rocks_mines_nelvari_1x1.bundle",
+    "name": "nelvari_flower_rock_1x1",
+    "guid": "bea7df7bec109314c8dbf851b0854ef2",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "FlowerMineRock2x2",
+    "bundle": "otherassets_assets_rocks_mines_nelvari_2x2.bundle",
+    "name": "nelvari_flower_rock_2x2",
+    "guid": "8d9ee3df99ac7b343b1404991ab29747",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "TempleMineRock1x1",
+    "bundle": "otherassets_assets_rocks_mines_nelvari_1x1.bundle",
+    "name": "nelvari_temple_rock_1x1",
+    "guid": "bea7df7bec109314c8dbf851b0854ef2",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "TempleMineRock2x2",
+    "bundle": "otherassets_assets_rocks_mines_nelvari_2x2.bundle",
+    "name": "nelvari_temple_rock_2x2",
+    "guid": "8d9ee3df99ac7b343b1404991ab29747",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "MushroomMineRock1x1",
+    "bundle": "otherassets_assets_rocks_mines_nelvari_1x1.bundle",
+    "name": "nelvari_mushroom_rock_1x1",
+    "guid": "bea7df7bec109314c8dbf851b0854ef2",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "MushroomMineRock2x2",
+    "bundle": "otherassets_assets_rocks_mines_nelvari_2x2.bundle",
+    "name": "nelvari_mushroom_rock_2x2",
+    "guid": "8d9ee3df99ac7b343b1404991ab29747",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Sparkling Dragon Scale Rock",
+    "bundle": "otherassets_assets_rock_dragon_scales.bundle",
+    "name": "nelvari_sparkling_rock",
+    "guid": "7e24606972f27a34faeed6c57da5aec8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Sharp Dragon Scale Rock",
+    "bundle": "otherassets_assets_rock_dragon_scales.bundle",
+    "name": "nelvari_sharp_rock",
+    "guid": "7e24606972f27a34faeed6c57da5aec8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Tough Dragon Scale Rock",
+    "bundle": "otherassets_assets_rock_dragon_scales.bundle",
+    "name": "nelvari_tough_rock",
+    "guid": "7e24606972f27a34faeed6c57da5aec8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Shard Rock Small",
+    "bundle": "otherassets_assets_rock_shards.bundle",
+    "name": "rock_shards_sm",
+    "guid": "b96ba0f6270d7184cb274632918a9f3a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Shard Rock Medium",
+    "bundle": "otherassets_assets_rock_shards.bundle",
+    "name": "rock_shards_med",
+    "guid": "b96ba0f6270d7184cb274632918a9f3a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Shard Rock Large",
+    "bundle": "otherassets_assets_rock_shards.bundle",
+    "name": "rock_shards_lrg",
+    "guid": "b96ba0f6270d7184cb274632918a9f3a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "WitchMineRock1x1",
+    "bundle": "otherassets_assets_rock_mines_withergate_1x1.bundle",
+    "name": "rock_mines_withergate_1x1_0",
+    "guid": "5ea28759c0198044daf7892af2df91ec",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "WitchMineRock2x2",
+    "bundle": "otherassets_assets_rock_mines_withergate_2x2.bundle",
+    "name": "rock_mines_withergate_2x2_0",
+    "guid": "4b5775a4ef0fc2a45975bd5ee86c4c96",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "PumpkinMineRock1x1",
+    "bundle": "otherassets_assets_rock_mines_withergate_1x1.bundle",
+    "name": "rock_mines_withergate_1x1_1",
+    "guid": "5ea28759c0198044daf7892af2df91ec",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "PumpkinMineRock2x2",
+    "bundle": "otherassets_assets_rock_mines_withergate_2x2.bundle",
+    "name": "rock_mines_withergate_2x2_1",
+    "guid": "4b5775a4ef0fc2a45975bd5ee86c4c96",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "CandyMainMineRock1x1",
+    "bundle": "otherassets_assets_rock_mines_withergate_1x1.bundle",
+    "name": "rock_mines_withergate_1x1_2",
+    "guid": "5ea28759c0198044daf7892af2df91ec",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "CandyMainMineRock2x2",
+    "bundle": "otherassets_assets_rock_mines_withergate_2x2.bundle",
+    "name": "rock_mines_withergate_2x2_2",
+    "guid": "4b5775a4ef0fc2a45975bd5ee86c4c96",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "CandyYellowMineRock",
+    "bundle": "otherassets_assets_rock_candy.bundle",
+    "name": "rock_candy_0",
+    "guid": "01032776c099d7b458e0cfbb9eb72f8a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "CandyBlueMineRock",
+    "bundle": "otherassets_assets_rock_candy.bundle",
+    "name": "rock_candy_3",
+    "guid": "01032776c099d7b458e0cfbb9eb72f8a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "CandyWhite0MineRock",
+    "bundle": "otherassets_assets_rock_candy.bundle",
+    "name": "rock_candy_1",
+    "guid": "01032776c099d7b458e0cfbb9eb72f8a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "CandyWhite1MineRock",
+    "bundle": "otherassets_assets_rock_candy.bundle",
+    "name": "rock_candy_2",
+    "guid": "01032776c099d7b458e0cfbb9eb72f8a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "CandyCornMineRockLrg",
+    "bundle": "otherassets_assets_rock_candy_corn.bundle",
+    "name": "rock_candy_corn_2",
+    "guid": "4048296e3989891458bd632fedc68f35",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "CandyCornMineRockMed",
+    "bundle": "otherassets_assets_rock_candy_corn.bundle",
+    "name": "rock_candy_corn_1",
+    "guid": "4048296e3989891458bd632fedc68f35",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "CandyCornMineRockSm",
+    "bundle": "otherassets_assets_rock_candy_corn.bundle",
+    "name": "rock_candy_corn_0",
+    "guid": "4048296e3989891458bd632fedc68f35",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Geode Bundle",
+    "bundle": "otherassets_assets_icon_gold_strawberries.bundle",
+    "name": "icon_gold_strawberries",
+    "guid": "c21e9acc8bbfa3e4cb70baac89272d3f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Geode Bundle",
+    "bundle": "otherassets_assets_icon_golden_wool.bundle",
+    "name": "icon_golden_wool",
+    "guid": "abc3217aee61d7441a093ef07591b51e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Geode Bundle",
+    "bundle": "otherassets_assets_icon_golden_silk.bundle",
+    "name": "icon_golden_silk",
+    "guid": "5506be35b876c6e459c7224b1d84d742",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Geode Bundle",
+    "bundle": "otherassets_assets_icon_gold_blueberries.bundle",
+    "name": "icon_gold_blueberries",
+    "guid": "51bbe666e2dacc141bf7e31bcc00f308",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Geode Bundle",
+    "bundle": "otherassets_assets_blizzard_berry_inventory_icon.bundle",
+    "name": "blizzard_berry_inventory_icon",
+    "guid": "186c1bb481d16d54baac84a1f6a47ca8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Geode Bundle",
+    "bundle": "otherassets_assets_icon_gold_oranges.bundle",
+    "name": "icon_gold_oranges",
+    "guid": "79e06ba0539daed468d7f9ad5671084d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Geode Bundle",
+    "bundle": "otherassets_assets_icon_golden_pomegranate.bundle",
+    "name": "icon_golden_pomegranate",
+    "guid": "eb0a1fa3adaefa74a92ed55c38e175e5",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Geode Bundle",
+    "bundle": "otherassets_assets_icon_golden_log.bundle",
+    "name": "icon_golden_log",
+    "guid": "3cbe2d6d13230ed439cd398cc26a93f1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Geode Bundle",
+    "bundle": "otherassets_assets_icon_goldenegg.bundle",
+    "name": "icon_goldenegg",
+    "guid": "a9b85aad70e9b4c49970fd345d31c957",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Bones Bundle",
+    "bundle": "otherassets_assets_icon_mana_drop.bundle",
+    "name": "icon_Mana_Drop",
+    "guid": "3c08eac7533b2bd40a1b19f23ba9ccc0",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Elven Barn",
+    "bundle": "otherassets_assets_nelvari_barn_tier_2.bundle",
+    "name": "Nelvari_Barn_Tier_2_0",
+    "guid": "d5fcb90f9bd50a846a9c5c4a03ba2a29",
+    "reason": "pivot inesperado ({'x': 0.15340909361839294, 'y': 0.0})"
+  },
+  {
+    "decoration": "Elven Barn",
+    "bundle": "otherassets_assets_nelvari_barn_tier_3.bundle",
+    "name": "Nelvari_Barn_Tier_3_0",
+    "guid": "a563a8c7907debf44bb0def8a41b002f",
+    "reason": "pivot inesperado ({'x': 0.15340909361839294, 'y': 0.0})"
+  },
+  {
+    "decoration": "Elven Barn",
+    "bundle": "otherassets_assets_barn_nelvari.bundle",
+    "name": "barn_nelvari",
+    "guid": "f0d698cde80c4954ea54f3f1bfaa406b",
+    "reason": "pivot inesperado ({'x': 0.1865285038948059, 'y': 0.0})"
+  },
+  {
+    "decoration": "Heavystone Node",
+    "bundle": "otherassets_assets_heavystone2x2.bundle",
+    "name": "Heavystone2x2",
+    "guid": "663d95b82d9dcb547a6a87dcd0b7af2e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Dizzite Node",
+    "bundle": "otherassets_assets_boss_mining_dizzite_node.bundle",
+    "name": "boss_mining_dizzite_node",
+    "guid": "430f40bfc0b8ecc4987809e113432310",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Elven Heavystone Node",
+    "bundle": "otherassets_assets_elvenheavystone2x2.bundle",
+    "name": "ElvenHeavystone2x2",
+    "guid": "bbee67ac47a37fb48b3e478922cbda05",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Elven Stone Node",
+    "bundle": "otherassets_assets_elvenstone1x1.bundle",
+    "name": "ElvenStone1x1",
+    "guid": "f6c9c0d4c02815e4bb0f79de69685e30",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Dead Heavystone Node",
+    "bundle": "otherassets_assets_deadheavystone2x2.bundle",
+    "name": "DeadHeavystone2x2",
+    "guid": "36d69b400fe694e46b2e005cec97ca85",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Dead Stone Node",
+    "bundle": "otherassets_assets_deadstone1x1.bundle",
+    "name": "DeadStone1x1",
+    "guid": "254aade863b40e44ea6b4e36fb9a6a29",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Deadwood Gate",
+    "bundle": "otherassets_assets_deadwood_fence_gate.bundle",
+    "name": "Deadwood_Fence_Gate_2",
+    "guid": "63a7c698207b6464fa0cbda022b67604",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Deadwood Gate",
+    "bundle": "otherassets_assets_deadwood_fence_gate.bundle",
+    "name": "Deadwood_Fence_Gate_0",
+    "guid": "63a7c698207b6464fa0cbda022b67604",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Woven Wood Gate",
+    "bundle": "otherassets_assets_woven_wood_fence_gate.bundle",
+    "name": "woven_wood_fence_gate_2",
+    "guid": "1b166351426a9124f8a919edb332ce67",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Woven Wood Gate",
+    "bundle": "otherassets_assets_woven_wood_fence_gate.bundle",
+    "name": "woven_wood_fence_gate_0",
+    "guid": "1b166351426a9124f8a919edb332ce67",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "BrinestoneDeepsRock1x1_Green",
+    "bundle": "otherassets_assets_brinestone_deeps_rocks_1x1_green.bundle",
+    "name": "brinestone_deeps_rocks_1x1_green",
+    "guid": "f1fc7eede5cfe5b4fa855460cc744fb3",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "BrinestoneDeepsRock2x2_Green",
+    "bundle": "otherassets_assets_brinestone_deeps_rocks_2x2_green.bundle",
+    "name": "brinestone_deeps_rocks_2x2_green",
+    "guid": "656cba46334db2f41801ef7b580d742f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "BrinestoneDeepsRock1x1_Grey",
+    "bundle": "otherassets_assets_brinestone_deeps_rocks_1x1_grey.bundle",
+    "name": "brinestone_deeps_rocks_1x1_grey",
+    "guid": "87a3cb1eba32a054aa651e8f33688fe8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "BrinestoneDeepsRock2x2_Grey",
+    "bundle": "otherassets_assets_brinestone_deeps_rocks_2x2_grey.bundle",
+    "name": "brinestone_deeps_rocks_2x2_grey",
+    "guid": "b99af99b66acd6a47bc1d970f5f51294",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "BrinestoneDeepsRock2x2_Yellow",
+    "bundle": "otherassets_assets_brinestone_deeps_rocks_2x2_yellow.bundle",
+    "name": "brinestone_deeps_rocks_2x2_yellow",
+    "guid": "2655c2768a3facf4d9ad133cfb7fa862",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "BrinestoneDeepsRock1x1_Yellow",
+    "bundle": "otherassets_assets_brinestone_deeps_rocks_1x1_yellow.bundle",
+    "name": "brinestone_deeps_rocks_1x1_yellow",
+    "guid": "35a12a3b8b0ee6b48897bd5d6ff862f9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bamboo Gate",
+    "bundle": "otherassets_assets_bamboo_gate.bundle",
+    "name": "bamboo_gate_2",
+    "guid": "7f96f844c9277ae4691fb8aa71e55295",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bamboo Gate",
+    "bundle": "otherassets_assets_bamboo_gate.bundle",
+    "name": "bamboo_gate_0",
+    "guid": "7f96f844c9277ae4691fb8aa71e55295",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Iron Ridged Gate",
+    "bundle": "otherassets_assets_iron_ridged_gate.bundle",
+    "name": "iron_ridged_gate_2",
+    "guid": "778bc888a37b45443bb2fcbcef09b87d",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Iron Ridged Gate",
+    "bundle": "otherassets_assets_iron_ridged_gate.bundle",
+    "name": "iron_ridged_gate_0",
+    "guid": "778bc888a37b45443bb2fcbcef09b87d",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Red Woven Gate",
+    "bundle": "otherassets_assets_red_woven_gate.bundle",
+    "name": "red_woven_gate_2",
+    "guid": "3112d55bba75f214f80bab941ce0832e",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Red Woven Gate",
+    "bundle": "otherassets_assets_red_woven_gate.bundle",
+    "name": "red_woven_gate_0",
+    "guid": "3112d55bba75f214f80bab941ce0832e",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Brick Gate",
+    "bundle": "otherassets_assets_brick_gate.bundle",
+    "name": "brick_gate_2",
+    "guid": "757d582ee4d66394c84909dca469990d",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Brick Gate",
+    "bundle": "otherassets_assets_brick_gate.bundle",
+    "name": "brick_gate_0",
+    "guid": "757d582ee4d66394c84909dca469990d",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Farmers Gate",
+    "bundle": "otherassets_assets_farmers_gate.bundle",
+    "name": "farmers_gate_0",
+    "guid": "72ed4426d5a3e8b43bbb8ac7149b233c",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Farmers Gate",
+    "bundle": "otherassets_assets_farmers_gate.bundle",
+    "name": "farmers_gate_2",
+    "guid": "72ed4426d5a3e8b43bbb8ac7149b233c",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Swashbuckler Gate",
+    "bundle": "otherassets_assets_swashbuckler_gate.bundle",
+    "name": "swashbuckler_gate_0",
+    "guid": "aa915bed910e7ad4cbc3509f92da900a",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Swashbuckler Gate",
+    "bundle": "otherassets_assets_swashbuckler_gate.bundle",
+    "name": "swashbuckler_gate_2",
+    "guid": "aa915bed910e7ad4cbc3509f92da900a",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ancient Amethyst Gate",
+    "bundle": "otherassets_assets_ancient_amethyst_gate.bundle",
+    "name": "ancient_amethyst_gate_2",
+    "guid": "feee4eda23c315a4c9096e90c2947fb9",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ancient Amethyst Gate",
+    "bundle": "otherassets_assets_ancient_amethyst_gate.bundle",
+    "name": "ancient_amethyst_gate_0",
+    "guid": "feee4eda23c315a4c9096e90c2947fb9",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Iron Rod Gate",
+    "bundle": "otherassets_assets_iron_rod_gate.bundle",
+    "name": "iron_rod_gate_0",
+    "guid": "d8b0d7293d5821d43bc8095f93e182ab",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Iron Rod Gate",
+    "bundle": "otherassets_assets_iron_rod_gate.bundle",
+    "name": "iron_rod_gate_2",
+    "guid": "d8b0d7293d5821d43bc8095f93e182ab",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Reinforced Gate",
+    "bundle": "otherassets_assets_reinforced_gate.bundle",
+    "name": "reinforced_gate_2",
+    "guid": "227fce7142e485240b9fef4715778e8b",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Reinforced Gate",
+    "bundle": "otherassets_assets_reinforced_gate.bundle",
+    "name": "reinforced_gate_0",
+    "guid": "227fce7142e485240b9fef4715778e8b",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Copper Paneled Gate",
+    "bundle": "otherassets_assets_copper_paneled_gate.bundle",
+    "name": "copper_paneled_gate_2",
+    "guid": "5bd617f01443c124981c87b0fbb0a76a",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Copper Paneled Gate",
+    "bundle": "otherassets_assets_copper_paneled_gate.bundle",
+    "name": "copper_paneled_gate_0",
+    "guid": "5bd617f01443c124981c87b0fbb0a76a",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Gilded Steel Gate",
+    "bundle": "otherassets_assets_gilded_steel_gate.bundle",
+    "name": "gilded_steel_gate_0",
+    "guid": "5ff55a4e1a0477b40864870cd45603eb",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Gilded Steel Gate",
+    "bundle": "otherassets_assets_gilded_steel_gate.bundle",
+    "name": "gilded_steel_gate_2",
+    "guid": "5ff55a4e1a0477b40864870cd45603eb",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Frosted Iron Gate",
+    "bundle": "otherassets_assets_frosted_iron_gate.bundle",
+    "name": "frosted_iron_gate_2",
+    "guid": "2e97df1331ec4264bbc45df68b3738d9",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Frosted Iron Gate",
+    "bundle": "otherassets_assets_frosted_iron_gate.bundle",
+    "name": "frosted_iron_gate_0",
+    "guid": "2e97df1331ec4264bbc45df68b3738d9",
+    "reason": "pivot inesperado ({'x': 0.20512819290161133, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cow",
+    "bundle": "otherassets_assets_cowsheet.bundle",
+    "name": "cowsheet_20",
+    "guid": "85baca723f400e541b6b4458b6ce6b6e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Chicken",
+    "bundle": "otherassets_assets_chickenfull.bundle",
+    "name": "chickenfull_6",
+    "guid": "9be81059a91be52439300d3971cc303f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Sheep",
+    "bundle": "otherassets_assets_sheep_idle.bundle",
+    "name": "sheep_idle_0",
+    "guid": "d29cba3bc431dd045b089c8c34e89f69",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Baby Stump",
+    "bundle": "otherassets_assets_stump1.bundle",
+    "name": "stump_0",
+    "guid": "90b0a5bd13afa954fb689202071a2b69",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Silk Moth",
+    "bundle": "otherassets_assets_silk_moth_new.bundle",
+    "name": "silk_moth_new_0",
+    "guid": "185892edeb9bf7f42b3ec09c207e8964",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Baby Griffon",
+    "bundle": "otherassets_assets_griffon.bundle",
+    "name": "griffon_0",
+    "guid": "d563bea953cef24488e02a211d3b1753",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Squirrel",
+    "bundle": "otherassets_assets_squirrel_idle1.bundle",
+    "name": "squirrel_idle1_0",
+    "guid": "3aa4ffe11528b1a41afad88f1b8e58cf",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "White Baby Dragon",
+    "bundle": "otherassets_assets_baby_dragon.bundle",
+    "name": "baby_dragon_0",
+    "guid": "62591a412beb2f94ab981e40059d1374",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock Sprite",
+    "bundle": "otherassets_assets_earth_sprite1.bundle",
+    "name": "earth_sprite_5",
+    "guid": "ae1b4d6aeef6ce845abd4f661e52b698",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock Sprite",
+    "bundle": "otherassets_assets_earth_sprite1.bundle",
+    "name": "earth_sprite_0",
+    "guid": "ae1b4d6aeef6ce845abd4f661e52b698",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Water Sprite",
+    "bundle": "otherassets_assets_sprite_water.bundle",
+    "name": "sprite_water_0",
+    "guid": "bbaa6809067d7f04bbb955b08c164aea",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fire Sprite",
+    "bundle": "otherassets_assets_sprite_fire.bundle",
+    "name": "sprite_fire_4",
+    "guid": "8c193146738b0a14996c1d04c9656624",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fire Sprite",
+    "bundle": "otherassets_assets_sprite_fire.bundle",
+    "name": "sprite_fire_0",
+    "guid": "8c193146738b0a14996c1d04c9656624",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Wind Sprite",
+    "bundle": "otherassets_assets_sprite_wind.bundle",
+    "name": "sprite_wind_9",
+    "guid": "09f9baaf04cdef047865104b4d4963a7",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Wind Sprite",
+    "bundle": "otherassets_assets_sprite_wind.bundle",
+    "name": "sprite_wind_0",
+    "guid": "09f9baaf04cdef047865104b4d4963a7",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Wild Cat",
+    "bundle": "otherassets_assets_wildcat_idle.bundle",
+    "name": "wildcat_idle_0",
+    "guid": "4aa76e0c42ccc634db65430941b29d42",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Werewolf",
+    "bundle": "otherassets_assets_werewolf1.bundle",
+    "name": "Werewolf_0",
+    "guid": "7de8db27cb1433c4c9321049cdec5835",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pig",
+    "bundle": "otherassets_assets_pig_walk.bundle",
+    "name": "pig_walk_0",
+    "guid": "a0e962468b6451f49bfea9badcef1dc8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ramberry Bush",
+    "bundle": "otherassets_assets_ramberry_bush.bundle",
+    "name": "ramberry_bush_0",
+    "guid": "0500c97125a39254495b8c9b1db98c08",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mooshroom Cow",
+    "bundle": "otherassets_assets_moorel_cow.bundle",
+    "name": "moorel_cow_0",
+    "guid": "354287b2090f1fe4098434cee28bceff",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Baby Phoenix",
+    "bundle": "otherassets_assets_baby_phoenix1.bundle",
+    "name": "baby_phoenix_0",
+    "guid": "68f83ff4546b6a740a851bb9f8af9188",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fae Fox",
+    "bundle": "otherassets_assets_fae_fox1.bundle",
+    "name": "fae_fox_0",
+    "guid": "f59ba1ca0feffc844a2f08d1ad0d1d0a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fishfrog",
+    "bundle": "otherassets_assets_fishfrog.bundle",
+    "name": "fishfrog_0",
+    "guid": "a12da47fd6e5aca428cab7ba6b80c68a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Metallic Dragon",
+    "bundle": "otherassets_assets_metallic_dragon.bundle",
+    "name": "metallic_dragon_0",
+    "guid": "46be0d5335fa3284f88d316c13236841",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Sandworm",
+    "bundle": "otherassets_assets_sandworm1.bundle",
+    "name": "sandworm_0",
+    "guid": "b047948d1c505594b8d5415e0a224d82",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cement Slime",
+    "bundle": "otherassets_assets_cement_slime.bundle",
+    "name": "cement_slime_0",
+    "guid": "086a3482769129b4a993ffb0b9416d7f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Tar Slime",
+    "bundle": "otherassets_assets_tar_slime1.bundle",
+    "name": "tar_slime_0",
+    "guid": "edcc24446c04ac749a3139ddad13ef4f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Crystal Bat",
+    "bundle": "otherassets_assets_crystal_bat.bundle",
+    "name": "crystal_bat_0",
+    "guid": "79b13dde342e95e4c9cd54bf4ed77515",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Silk Wyrm",
+    "bundle": "otherassets_assets_silk_wyrm1.bundle",
+    "name": "silk_wyrm_0",
+    "guid": "d9497ef63b20305499a828be36ea902a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mimic",
+    "bundle": "otherassets_assets_mimic.bundle",
+    "name": "mimic_0",
+    "guid": "0f5f1cbbd1c430a46a621e68957555f8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ooey",
+    "bundle": "otherassets_assets_ooey1.bundle",
+    "name": "Ooey_0",
+    "guid": "f9f09ff88b1d38240acae7d6e4256027",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Buppy",
+    "bundle": "otherassets_assets_dog.bundle",
+    "name": "dog_0",
+    "guid": "6e4b538544cdd7943a5e4a6ae372550d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Kitty",
+    "bundle": "otherassets_assets_catpet.bundle",
+    "name": "catpet_0",
+    "guid": "c40261d8a55c01c41a07cf54e44b8087",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bunny",
+    "bundle": "otherassets_assets_bunny1.bundle",
+    "name": "bunny_0",
+    "guid": "45034e1ec57d5564ab2487768208cc52",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Prince Frog",
+    "bundle": "otherassets_assets_pet_frog.bundle",
+    "name": "pet_frog_0",
+    "guid": "a5c8ed02151e1614ab50048b6df1f5c9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Shiver",
+    "bundle": "otherassets_assets_penguin.bundle",
+    "name": "penguin_0",
+    "guid": "40def6f93fd1fde4e96487e8e8f177cc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bubbles",
+    "bundle": "otherassets_assets_petshark.bundle",
+    "name": "petshark_0",
+    "guid": "4a87b7d79d90c8041b60cac9122b7877",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Smolder",
+    "bundle": "otherassets_assets_fire.bundle",
+    "name": "fire_0",
+    "guid": "cc12f5872f328f647b27ea87bd4e4c10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Nimbus",
+    "bundle": "otherassets_assets_cloud_happy.bundle",
+    "name": "cloud_happy_0",
+    "guid": "82674bdcf0d959e46b3f68a2171a31e8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Grimbus",
+    "bundle": "otherassets_assets_cloud_grumpy.bundle",
+    "name": "cloud_grumpy_0",
+    "guid": "fdb287addb986e14283ac796a88a9ace",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Baby Tiger",
+    "bundle": "otherassets_assets_baby_tiger.bundle",
+    "name": "baby_tiger_0",
+    "guid": "d1e28f40c6e29814b916998a9ccfa0b6",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Unicorn",
+    "bundle": "otherassets_assets_pet_unicorn.bundle",
+    "name": "pet_unicorn_0",
+    "guid": "5e4a2549c2edc1645beac14d9b60d77b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blueberry Sprinkles",
+    "bundle": "otherassets_assets_pet_icecream.bundle",
+    "name": "pet_icecream_0",
+    "guid": "86ad1e4bd4e7e9c4a94cb74578a360f6",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mister Slither",
+    "bundle": "otherassets_assets_pet_snake.bundle",
+    "name": "pet_snake_0",
+    "guid": "22887913d8dfe7647891e0427463c8ab",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Chocolate Sprinkles",
+    "bundle": "otherassets_assets_pet_icecream_brown.bundle",
+    "name": "pet_icecream_brown_0",
+    "guid": "2881f6e01bac59742b5df4a890c82d3a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Green Smolder",
+    "bundle": "otherassets_assets_smolder_green.bundle",
+    "name": "smolder_green_0",
+    "guid": "8a12fefc7867f0f45b486a08adf58174",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Player Farm Stone Node",
+    "bundle": "otherassets_assets_player_farm_rocks_1.bundle",
+    "name": "Player_farm_rocks_1_0",
+    "guid": "c93f266ed5ed6ab4e99428b1d76fa151",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Great City Car Whistle",
+    "bundle": "otherassets_assets_great_city_mount_bot.bundle",
+    "name": "Great_City_Mount_bot_24",
+    "guid": "9a65b4318a684f84e83537a8a82ff4f2",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Great City Car Whistle",
+    "bundle": "otherassets_assets_great_city_mount_bot.bundle",
+    "name": "Great_City_Mount_bot_16",
+    "guid": "9a65b4318a684f84e83537a8a82ff4f2",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Great City Car Whistle",
+    "bundle": "otherassets_assets_great_city_mount_bot.bundle",
+    "name": "Great_City_Mount_bot_0",
+    "guid": "9a65b4318a684f84e83537a8a82ff4f2",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Great City Car Whistle",
+    "bundle": "otherassets_assets_great_city_mount_top.bundle",
+    "name": "Great_City_Mount_top_0",
+    "guid": "c7af1e71ade2aa64291879510b31254f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Great City Car Whistle",
+    "bundle": "otherassets_assets_great_city_mount_bot.bundle",
+    "name": "Great_City_Mount_bot_8",
+    "guid": "9a65b4318a684f84e83537a8a82ff4f2",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Steampunk Skateboard Whistle",
+    "bundle": "otherassets_assets_steampunk_skateboard_bot.bundle",
+    "name": "Steampunk_Skateboard_bot_8",
+    "guid": "d05d5d4e4a5b92b409e087290f90af79",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Steampunk Skateboard Whistle",
+    "bundle": "otherassets_assets_steampunk_skateboard_bot.bundle",
+    "name": "Steampunk_Skateboard_bot_16",
+    "guid": "d05d5d4e4a5b92b409e087290f90af79",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Steampunk Skateboard Whistle",
+    "bundle": "otherassets_assets_steampunk_skateboard_top.bundle",
+    "name": "Steampunk_Skateboard_top_0",
+    "guid": "cce2c76cc596dee46a24f5c847857c45",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Steampunk Skateboard Whistle",
+    "bundle": "otherassets_assets_steampunk_skateboard_bot.bundle",
+    "name": "Steampunk_Skateboard_bot_0",
+    "guid": "d05d5d4e4a5b92b409e087290f90af79",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Steampunk Skateboard Whistle",
+    "bundle": "otherassets_assets_steampunk_skateboard_bot.bundle",
+    "name": "Steampunk_Skateboard_bot_24",
+    "guid": "d05d5d4e4a5b92b409e087290f90af79",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mecha Flying Fish Whistle",
+    "bundle": "otherassets_assets_mecha_flying_fish_bot.bundle",
+    "name": "Mecha_Flying_Fish_bot_16",
+    "guid": "2a5bc0cbd79d70b49a36be6221a425fb",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mecha Flying Fish Whistle",
+    "bundle": "otherassets_assets_mecha_flying_fish_bot.bundle",
+    "name": "Mecha_Flying_Fish_bot_0",
+    "guid": "2a5bc0cbd79d70b49a36be6221a425fb",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mecha Flying Fish Whistle",
+    "bundle": "otherassets_assets_mecha_flying_fish_bot.bundle",
+    "name": "Mecha_Flying_Fish_bot_24",
+    "guid": "2a5bc0cbd79d70b49a36be6221a425fb",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mecha Flying Fish Whistle",
+    "bundle": "otherassets_assets_mecha_flying_fish_top.bundle",
+    "name": "Mecha_Flying_Fish_top_0",
+    "guid": "bfa6c468f78d6614cbb17b82f509f1c3",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Book Whistle",
+    "bundle": "otherassets_assets_enchanted_book_back.bundle",
+    "name": "enchanted_book_back_16",
+    "guid": "015a666bad36d4c48aa51b7911cda5ee",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Book Whistle",
+    "bundle": "otherassets_assets_enchanted_book_back.bundle",
+    "name": "enchanted_book_back_0",
+    "guid": "015a666bad36d4c48aa51b7911cda5ee",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Book Whistle",
+    "bundle": "otherassets_assets_enchanted_book_back.bundle",
+    "name": "enchanted_book_back_32",
+    "guid": "015a666bad36d4c48aa51b7911cda5ee",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Book Whistle",
+    "bundle": "otherassets_assets_enchanted_book_front.bundle",
+    "name": "enchanted_book_front_0",
+    "guid": "7f73e1311a76ccc47bb201de9be2cfa5",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Book Whistle",
+    "bundle": "otherassets_assets_enchanted_book_back.bundle",
+    "name": "enchanted_book_back_48",
+    "guid": "015a666bad36d4c48aa51b7911cda5ee",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Frog Whistle",
+    "bundle": "otherassets_assets_enchanted_frog_idle_east_bottom.bundle",
+    "name": "enchanted_frog_idle_east_bottom_0",
+    "guid": "20d34bd6f3b83cb4fa400760868b8d6f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Frog Whistle",
+    "bundle": "otherassets_assets_enchanted_frog_idle_west_bottom.bundle",
+    "name": "enchanted_frog_idle_west_bottom_0",
+    "guid": "d1d937f017a912e4388946ac8ed6f00f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Frog Whistle",
+    "bundle": "otherassets_assets_enchanted_frog_idle_north_bottom.bundle",
+    "name": "enchanted_frog_idle_north_bottom_0",
+    "guid": "c10d81841096f774d9891b5254436220",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Frog Whistle",
+    "bundle": "otherassets_assets_enchanted_frog_idle_south_top.bundle",
+    "name": "enchanted_frog_idle_south_top_0",
+    "guid": "dff264679d3789e4986e669520b69038",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Frog Whistle",
+    "bundle": "otherassets_assets_enchanted_frog_idle_south_bottom.bundle",
+    "name": "enchanted_frog_idle_south_bottom_0",
+    "guid": "152f45484dabf50458024294cb036a9e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Tortoise Whistle",
+    "bundle": "otherassets_assets_enchanted_tortoise_back.bundle",
+    "name": "enchanted_tortoise_back_17",
+    "guid": "0019f45d2f6968d40af2ad84f94f9237",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Tortoise Whistle",
+    "bundle": "otherassets_assets_enchanted_tortoise_back.bundle",
+    "name": "enchanted_tortoise_back_0",
+    "guid": "0019f45d2f6968d40af2ad84f94f9237",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Tortoise Whistle",
+    "bundle": "otherassets_assets_enchanted_tortoise_back.bundle",
+    "name": "enchanted_tortoise_back_34",
+    "guid": "0019f45d2f6968d40af2ad84f94f9237",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Tortoise Whistle",
+    "bundle": "otherassets_assets_enchanted_tortoise_front.bundle",
+    "name": "enchanted_tortoise_front_0",
+    "guid": "e6e2657ce3130cb4cac9b4ee1780ba6c",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Enchanted Tortoise Whistle",
+    "bundle": "otherassets_assets_enchanted_tortoise_back.bundle",
+    "name": "enchanted_tortoise_back_51",
+    "guid": "0019f45d2f6968d40af2ad84f94f9237",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Horse Whistle",
+    "bundle": "otherassets_assets_horse_mount_bot.bundle",
+    "name": "Horse_mount_bot_16",
+    "guid": "0a387c409e317514ebb95b7220f52666",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Horse Whistle",
+    "bundle": "otherassets_assets_horse_mount_bot.bundle",
+    "name": "Horse_mount_bot_0",
+    "guid": "0a387c409e317514ebb95b7220f52666",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Horse Whistle",
+    "bundle": "otherassets_assets_horse_mount_bot.bundle",
+    "name": "Horse_mount_bot_24",
+    "guid": "0a387c409e317514ebb95b7220f52666",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Horse Whistle",
+    "bundle": "otherassets_assets_horse_mount_top.bundle",
+    "name": "Horse_mount_top_0",
+    "guid": "09e9560d8cae74b4a9e558047ab34f7a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Horse Whistle",
+    "bundle": "otherassets_assets_horse_mount_bot.bundle",
+    "name": "Horse_mount_bot_8",
+    "guid": "0a387c409e317514ebb95b7220f52666",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pegasus Whistle",
+    "bundle": "otherassets_assets_pegasus_mount_bot.bundle",
+    "name": "Pegasus_mount_bot_24",
+    "guid": "9a0cdcd6d67c5fb4abf49e9893c0104f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pegasus Whistle",
+    "bundle": "otherassets_assets_pegasus_mount_top.bundle",
+    "name": "Pegasus_mount_top_0",
+    "guid": "0d6a6d60d88a78d43b22bed139327f12",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pegasus Whistle",
+    "bundle": "otherassets_assets_pegasus_mount_bot.bundle",
+    "name": "Pegasus_mount_bot_8",
+    "guid": "9a0cdcd6d67c5fb4abf49e9893c0104f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pegasus Whistle",
+    "bundle": "otherassets_assets_pegasus_mount_bot.bundle",
+    "name": "Pegasus_mount_bot_0",
+    "guid": "9a0cdcd6d67c5fb4abf49e9893c0104f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pegasus Whistle",
+    "bundle": "otherassets_assets_pegasus_mount_bot.bundle",
+    "name": "Pegasus_mount_bot_16",
+    "guid": "9a0cdcd6d67c5fb4abf49e9893c0104f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flying Sailboat Mount Whistle",
+    "bundle": "otherassets_assets_flyingsailboat_mount_bot.bundle",
+    "name": "Flying Sailboat_mount_bot_8",
+    "guid": "f0f075f3dd6a4224fbfa386b2d30cb67",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flying Sailboat Mount Whistle",
+    "bundle": "otherassets_assets_flyingsailboat_mount_bot.bundle",
+    "name": "Flying Sailboat_mount_bot_24",
+    "guid": "f0f075f3dd6a4224fbfa386b2d30cb67",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flying Sailboat Mount Whistle",
+    "bundle": "otherassets_assets_flyingsailboat_mount_bot.bundle",
+    "name": "Flying Sailboat_mount_bot_16",
+    "guid": "f0f075f3dd6a4224fbfa386b2d30cb67",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flying Sailboat Mount Whistle",
+    "bundle": "otherassets_assets_flyingsailboat_mount_top.bundle",
+    "name": "Flying Sailboat_mount_top_0",
+    "guid": "11896a428f8650e4fa1974ac6acebca3",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flying Sailboat Mount Whistle",
+    "bundle": "otherassets_assets_flyingsailboat_mount_bot.bundle",
+    "name": "Flying Sailboat_mount_bot_0",
+    "guid": "f0f075f3dd6a4224fbfa386b2d30cb67",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Alebrije Mount Whistle",
+    "bundle": "otherassets_assets_alebrijemount_bottom.bundle",
+    "name": "Alebrije Mount_Bottom_40",
+    "guid": "65bbb44f05bae4d4e9cecfee0d45d7bc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Alebrije Mount Whistle",
+    "bundle": "otherassets_assets_alebrijemount_top.bundle",
+    "name": "Alebrije Mount_Top_0",
+    "guid": "203cc88b75b67504aa8f83d7424b8edb",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Alebrije Mount Whistle",
+    "bundle": "otherassets_assets_alebrijemount_bottom.bundle",
+    "name": "Alebrije Mount_Bottom_20",
+    "guid": "65bbb44f05bae4d4e9cecfee0d45d7bc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Alebrije Mount Whistle",
+    "bundle": "otherassets_assets_alebrijemount_bottom.bundle",
+    "name": "Alebrije Mount_Bottom_60",
+    "guid": "65bbb44f05bae4d4e9cecfee0d45d7bc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Alebrije Mount Whistle",
+    "bundle": "otherassets_assets_alebrijemount_bottom.bundle",
+    "name": "Alebrije Mount_Bottom_0",
+    "guid": "65bbb44f05bae4d4e9cecfee0d45d7bc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Alebrije Mount Whistle",
+    "bundle": "otherassets_assets_alebrijemount_glow.bundle",
+    "name": "Alebrije Mount_glow_0",
+    "guid": "8207f5c141749c24093bc7c955cd5460",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blooming Butterfly Wagon Mount Whistle",
+    "bundle": "otherassets_assets_bloomingbutterflywagonmount_back.bundle",
+    "name": "Blooming Butterfly Wagon Mount_back_8",
+    "guid": "8c7f34f6a71357a46add0509a281cb10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blooming Butterfly Wagon Mount Whistle",
+    "bundle": "otherassets_assets_bloomingbutterflywagonmount_back.bundle",
+    "name": "Blooming Butterfly Wagon Mount_back_16",
+    "guid": "8c7f34f6a71357a46add0509a281cb10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blooming Butterfly Wagon Mount Whistle",
+    "bundle": "otherassets_assets_bloomingbutterflywagonmount_back.bundle",
+    "name": "Blooming Butterfly Wagon Mount_back_24",
+    "guid": "8c7f34f6a71357a46add0509a281cb10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blooming Butterfly Wagon Mount Whistle",
+    "bundle": "otherassets_assets_bloomingbutterflywagonmount_front.bundle",
+    "name": "Blooming Butterfly Wagon Mount_front_0",
+    "guid": "d281b8b0b93d01742b8be0c6ccd389af",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blooming Butterfly Wagon Mount Whistle",
+    "bundle": "otherassets_assets_bloomingbutterflywagonmount_back.bundle",
+    "name": "Blooming Butterfly Wagon Mount_back_0",
+    "guid": "8c7f34f6a71357a46add0509a281cb10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ethereal Pegasus Mount Whistle",
+    "bundle": "otherassets_assets_etherealpegasusmount_back.bundle",
+    "name": "Ethereal Pegasus Mount_back_20",
+    "guid": "9c259f6620743fa49abab7f8b6d4df16",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ethereal Pegasus Mount Whistle",
+    "bundle": "otherassets_assets_etherealpegasusmount_back.bundle",
+    "name": "Ethereal Pegasus Mount_back_0",
+    "guid": "9c259f6620743fa49abab7f8b6d4df16",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ethereal Pegasus Mount Whistle",
+    "bundle": "otherassets_assets_etherealpegasusmount_front.bundle",
+    "name": "Ethereal Pegasus Mount_front_0",
+    "guid": "c61691ac687528b44bded9cd02b5022a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ethereal Pegasus Mount Whistle",
+    "bundle": "otherassets_assets_etherealpegasusmount_back.bundle",
+    "name": "Ethereal Pegasus Mount_back_60",
+    "guid": "9c259f6620743fa49abab7f8b6d4df16",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ethereal Pegasus Mount Whistle",
+    "bundle": "otherassets_assets_etherealpegasusmount_back.bundle",
+    "name": "Ethereal Pegasus Mount_back_40",
+    "guid": "9c259f6620743fa49abab7f8b6d4df16",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ethereal Pegasus Mount Whistle",
+    "bundle": "otherassets_assets_etherealpegasusmount_glow.bundle",
+    "name": "Ethereal Pegasus Mount_glow_0",
+    "guid": "61333a27b480aff4880c790573acc43f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cyberknight Speeder Mount Whistle",
+    "bundle": "otherassets_assets_cyberknightspeedermount_back.bundle",
+    "name": "Cyberknight Speeder Mount_back_18",
+    "guid": "48f035364b57ce742b845d8b9d7c0834",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cyberknight Speeder Mount Whistle",
+    "bundle": "otherassets_assets_cyberknightspeedermount_back.bundle",
+    "name": "Cyberknight Speeder Mount_back_54",
+    "guid": "48f035364b57ce742b845d8b9d7c0834",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cyberknight Speeder Mount Whistle",
+    "bundle": "otherassets_assets_cyberknightspeedermount_back.bundle",
+    "name": "Cyberknight Speeder Mount_back_0",
+    "guid": "48f035364b57ce742b845d8b9d7c0834",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cyberknight Speeder Mount Whistle",
+    "bundle": "otherassets_assets_cyberknightspeedermount_front.bundle",
+    "name": "Cyberknight Speeder Mount_front_0",
+    "guid": "2ffd4787df160834fbdc635e874db276",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cyberknight Speeder Mount Whistle",
+    "bundle": "otherassets_assets_cyberknightspeedermount_back.bundle",
+    "name": "Cyberknight Speeder Mount_back_36",
+    "guid": "48f035364b57ce742b845d8b9d7c0834",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fairytale Carriage Mount Whistle",
+    "bundle": "otherassets_assets_sh_fairytale_carriage_south_idle_layer_2.bundle",
+    "name": "SH_Fairytale_Carriage_South_Idle_layer_2_0",
+    "guid": "e9af4f17d5cd78a4fa8259b445eeb68a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fairytale Carriage Mount Whistle",
+    "bundle": "otherassets_assets_sh_fairytale_carriage_south_idle_layer_1.bundle",
+    "name": "SH_Fairytale_Carriage_South_Idle_layer_1_0",
+    "guid": "e9fe379a8b21f6647b880f5c344ef171",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fairytale Carriage Mount Whistle",
+    "bundle": "otherassets_assets_sh_fairytale_carriage_north_idle.bundle",
+    "name": "SH_Fairytale_Carriage_north_idle_0",
+    "guid": "b6b7f401886c0a544915f9356c767f17",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fairytale Carriage Mount Whistle",
+    "bundle": "otherassets_assets_sh_fairytale_carriage_west_idle_layer_2.bundle",
+    "name": "SH_Fairytale_Carriage_west_idle_layer_2_0",
+    "guid": "78f648e64b434654c8be65b4c9965b65",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fairytale Carriage Mount Whistle",
+    "bundle": "otherassets_assets_sh_fairytale_carriage_east_idle_layer_2.bundle",
+    "name": "SH_Fairytale_Carriage_East_Idle_layer_2_0",
+    "guid": "de306c14250d69d47ba43af96051c0df",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Phoenixmancer Mount Whistle",
+    "bundle": "otherassets_assets_phoenixmancer_mount_red_bot.bundle",
+    "name": "phoenixmancer_mount_red_bot_12",
+    "guid": "fae7b386143179345bf51df1f7ea1289",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Phoenixmancer Mount Whistle",
+    "bundle": "otherassets_assets_phoenixmancer_mount_red_top.bundle",
+    "name": "phoenixmancer_mount_red_bot_0",
+    "guid": "d2cb59c31a806414496913cde9346b03",
+    "reason": "erro ao ler do bundle: Sprite 'phoenixmancer_mount_red_bot_0' nao encontrada em otherassets_assets_phoenixmancer_mount_red_top.bundle"
+  },
+  {
+    "decoration": "Phoenixmancer Mount Whistle",
+    "bundle": "otherassets_assets_phoenixmancer_mount_red_bot.bundle",
+    "name": "phoenixmancer_mount_red_bot_36",
+    "guid": "fae7b386143179345bf51df1f7ea1289",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Phoenixmancer Mount Whistle",
+    "bundle": "otherassets_assets_phoenixmancer_mount_red_bot.bundle",
+    "name": "phoenixmancer_mount_red_bot_24",
+    "guid": "fae7b386143179345bf51df1f7ea1289",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Phoenixmancer Mount Whistle",
+    "bundle": "otherassets_assets_phoenixmancer_mount_red_bot.bundle",
+    "name": "phoenixmancer_mount_red_bot_0",
+    "guid": "fae7b386143179345bf51df1f7ea1289",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mushroom Froggy Mount Whistle",
+    "bundle": "otherassets_assets_mushroom_froggy_mount_back.bundle",
+    "name": "Mushroom_Froggy_mount_back_0",
+    "guid": "2a0a1bf6f81151c43adaf6641a72d763",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mushroom Froggy Mount Whistle",
+    "bundle": "otherassets_assets_mushroom_froggy_mount_top.bundle",
+    "name": "Mushroom_Froggy_mount_top_0",
+    "guid": "4a00170690b5b584fb0210729a55a1a1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mushroom Froggy Mount Whistle",
+    "bundle": "otherassets_assets_mushroom_froggy_mount_top.bundle",
+    "name": "Mushroom_Froggy_mount_top_48",
+    "guid": "4a00170690b5b584fb0210729a55a1a1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mushroom Froggy Mount Whistle",
+    "bundle": "otherassets_assets_mushroom_froggy_mount_top.bundle",
+    "name": "Mushroom_Froggy_mount_top_32",
+    "guid": "4a00170690b5b584fb0210729a55a1a1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Mushroom Froggy Mount Whistle",
+    "bundle": "otherassets_assets_mushroom_froggy_mount_top.bundle",
+    "name": "Mushroom_Froggy_mount_top_16",
+    "guid": "4a00170690b5b584fb0210729a55a1a1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Lion Mount Whistle",
+    "bundle": "otherassets_assets_lion_mount.bundle",
+    "name": "lion_mount_20",
+    "guid": "afd627d0377d534489d577a20fb61400",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Lion Mount Whistle",
+    "bundle": "otherassets_assets_lion_mount.bundle",
+    "name": "lion_mount_25",
+    "guid": "afd627d0377d534489d577a20fb61400",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Lion Mount Whistle",
+    "bundle": "otherassets_assets_lion_mount.bundle",
+    "name": "lion_mount_0",
+    "guid": "afd627d0377d534489d577a20fb61400",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Lion Mount Whistle",
+    "bundle": "otherassets_assets_lion_mount.bundle",
+    "name": "lion_mount_35",
+    "guid": "afd627d0377d534489d577a20fb61400",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Lion Mount Whistle",
+    "bundle": "otherassets_assets_lion_mount.bundle",
+    "name": "lion_mount_30",
+    "guid": "afd627d0377d534489d577a20fb61400",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Skateboard Whistle",
+    "bundle": "otherassets_assets_skateboardmount.bundle",
+    "name": "skateboardmount_0",
+    "guid": "b50aee7359d47aa478c16f743d632c5f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Witch Broom Whistle",
+    "bundle": "otherassets_assets_broommount.bundle",
+    "name": "broommount_0",
+    "guid": "7abdb1ecb20a6a84da5a56c609311693",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cerberus Mount Whistle",
+    "bundle": "otherassets_assets_dynusmount.bundle",
+    "name": "dynusmount_0",
+    "guid": "dbec85cac2263f34c87b0959f3a18b37",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cerberus Mount Whistle",
+    "bundle": "otherassets_assets_dynusmount.bundle",
+    "name": "dynusmount_25",
+    "guid": "dbec85cac2263f34c87b0959f3a18b37",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cerberus Mount Whistle",
+    "bundle": "otherassets_assets_dynusmount.bundle",
+    "name": "dynusmount_20",
+    "guid": "dbec85cac2263f34c87b0959f3a18b37",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cerberus Mount Whistle",
+    "bundle": "otherassets_assets_dynusmount.bundle",
+    "name": "dynusmount_30",
+    "guid": "dbec85cac2263f34c87b0959f3a18b37",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cerberus Mount Whistle",
+    "bundle": "otherassets_assets_dynusmount.bundle",
+    "name": "dynusmount_35",
+    "guid": "dbec85cac2263f34c87b0959f3a18b37",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat.bundle",
+    "name": "mount_bat_28",
+    "guid": "bd0e6c8622e545e4196937fa9234d1dc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat.bundle",
+    "name": "mount_bat_24",
+    "guid": "bd0e6c8622e545e4196937fa9234d1dc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat.bundle",
+    "name": "mount_bat_20",
+    "guid": "bd0e6c8622e545e4196937fa9234d1dc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat.bundle",
+    "name": "mount_bat_16",
+    "guid": "bd0e6c8622e545e4196937fa9234d1dc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat.bundle",
+    "name": "mount_bat_0",
+    "guid": "bd0e6c8622e545e4196937fa9234d1dc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train1.bundle",
+    "name": "mount_train1_0",
+    "guid": "b02dbe0e5ad171641855f741cff89695",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train1.bundle",
+    "name": "mount_train1_30",
+    "guid": "b02dbe0e5ad171641855f741cff89695",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train1.bundle",
+    "name": "mount_train1_25",
+    "guid": "b02dbe0e5ad171641855f741cff89695",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train1.bundle",
+    "name": "mount_train1_35",
+    "guid": "b02dbe0e5ad171641855f741cff89695",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train1.bundle",
+    "name": "mount_train1_20",
+    "guid": "b02dbe0e5ad171641855f741cff89695",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_rainbow.bundle",
+    "name": "mount_lion_rainbow_25",
+    "guid": "5e880d90ac5b6384ab2210b20eb7669f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_rainbow.bundle",
+    "name": "mount_lion_rainbow_35",
+    "guid": "5e880d90ac5b6384ab2210b20eb7669f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_rainbow.bundle",
+    "name": "mount_lion_rainbow_30",
+    "guid": "5e880d90ac5b6384ab2210b20eb7669f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_rainbow.bundle",
+    "name": "mount_lion_rainbow_0",
+    "guid": "5e880d90ac5b6384ab2210b20eb7669f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_rainbow.bundle",
+    "name": "mount_lion_rainbow_20",
+    "guid": "5e880d90ac5b6384ab2210b20eb7669f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_black.bundle",
+    "name": "mount_lion_black_0",
+    "guid": "f355489900c95274ca97771aa9dd87ce",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_black.bundle",
+    "name": "mount_lion_black_35",
+    "guid": "f355489900c95274ca97771aa9dd87ce",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_black.bundle",
+    "name": "mount_lion_black_30",
+    "guid": "f355489900c95274ca97771aa9dd87ce",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_black.bundle",
+    "name": "mount_lion_black_25",
+    "guid": "f355489900c95274ca97771aa9dd87ce",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_black.bundle",
+    "name": "mount_lion_black_20",
+    "guid": "f355489900c95274ca97771aa9dd87ce",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_blue.bundle",
+    "name": "mount_lion_blue_30",
+    "guid": "2c315bba436390f45bc35aa3977b9e10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_blue.bundle",
+    "name": "mount_lion_blue_0",
+    "guid": "2c315bba436390f45bc35aa3977b9e10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_blue.bundle",
+    "name": "mount_lion_blue_35",
+    "guid": "2c315bba436390f45bc35aa3977b9e10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_blue.bundle",
+    "name": "mount_lion_blue_20",
+    "guid": "2c315bba436390f45bc35aa3977b9e10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_blue.bundle",
+    "name": "mount_lion_blue_25",
+    "guid": "2c315bba436390f45bc35aa3977b9e10",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_pink.bundle",
+    "name": "mount_lion_pink_25",
+    "guid": "0e1b7b40a7bc6504ea9b98e48ac88497",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_pink.bundle",
+    "name": "mount_lion_pink_0",
+    "guid": "0e1b7b40a7bc6504ea9b98e48ac88497",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_pink.bundle",
+    "name": "mount_lion_pink_35",
+    "guid": "0e1b7b40a7bc6504ea9b98e48ac88497",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_pink.bundle",
+    "name": "mount_lion_pink_20",
+    "guid": "0e1b7b40a7bc6504ea9b98e48ac88497",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Lion Mount Whistle",
+    "bundle": "otherassets_assets_mount_lion_pink.bundle",
+    "name": "mount_lion_pink_30",
+    "guid": "0e1b7b40a7bc6504ea9b98e48ac88497",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Brown Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_brown.bundle",
+    "name": "mount_bat_brown_16",
+    "guid": "51b86104c4f6fdf4f95946a2af585c9e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Brown Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_brown.bundle",
+    "name": "mount_bat_brown_20",
+    "guid": "51b86104c4f6fdf4f95946a2af585c9e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Brown Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_brown.bundle",
+    "name": "mount_bat_brown_24",
+    "guid": "51b86104c4f6fdf4f95946a2af585c9e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Brown Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_brown.bundle",
+    "name": "mount_bat_brown_28",
+    "guid": "51b86104c4f6fdf4f95946a2af585c9e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Brown Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_brown.bundle",
+    "name": "mount_bat_brown_0",
+    "guid": "51b86104c4f6fdf4f95946a2af585c9e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Candy Corn Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_candycorn.bundle",
+    "name": "bat_mount_candycorn_28",
+    "guid": "526b64f8428713c4b8a2bbf87e7cdda0",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Candy Corn Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_candycorn.bundle",
+    "name": "bat_mount_candycorn_24",
+    "guid": "526b64f8428713c4b8a2bbf87e7cdda0",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Candy Corn Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_candycorn.bundle",
+    "name": "bat_mount_candycorn_20",
+    "guid": "526b64f8428713c4b8a2bbf87e7cdda0",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Candy Corn Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_candycorn.bundle",
+    "name": "bat_mount_candycorn_0",
+    "guid": "526b64f8428713c4b8a2bbf87e7cdda0",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Candy Corn Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_candycorn.bundle",
+    "name": "bat_mount_candycorn_16",
+    "guid": "526b64f8428713c4b8a2bbf87e7cdda0",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Pink Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_pink_albino.bundle",
+    "name": "mount_bat_pink_albino_20",
+    "guid": "3daf449b4e8c328479c3f467099cca15",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Pink Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_pink_albino.bundle",
+    "name": "mount_bat_pink_albino_16",
+    "guid": "3daf449b4e8c328479c3f467099cca15",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Pink Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_pink_albino.bundle",
+    "name": "mount_bat_pink_albino_28",
+    "guid": "3daf449b4e8c328479c3f467099cca15",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Pink Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_pink_albino.bundle",
+    "name": "mount_bat_pink_albino_24",
+    "guid": "3daf449b4e8c328479c3f467099cca15",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Pink Bat Mount Whistle",
+    "bundle": "otherassets_assets_mount_bat_pink_albino.bundle",
+    "name": "mount_bat_pink_albino_0",
+    "guid": "3daf449b4e8c328479c3f467099cca15",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Black Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_black.bundle",
+    "name": "mount_fox_black_0",
+    "guid": "13a1ab255ccebc142ac93209b1c0526f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_black.bundle",
+    "name": "mount_fox_black_35",
+    "guid": "13a1ab255ccebc142ac93209b1c0526f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_black.bundle",
+    "name": "mount_fox_black_25",
+    "guid": "13a1ab255ccebc142ac93209b1c0526f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_black.bundle",
+    "name": "mount_fox_black_20",
+    "guid": "13a1ab255ccebc142ac93209b1c0526f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_black.bundle",
+    "name": "mount_fox_black_30",
+    "guid": "13a1ab255ccebc142ac93209b1c0526f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Fox Mount Whistle",
+    "bundle": "otherassets_assets_fox_mount_blue.bundle",
+    "name": "fox_mount_blue_25",
+    "guid": "50a2278095881d040b684bca8d0dd364",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Fox Mount Whistle",
+    "bundle": "otherassets_assets_fox_mount_blue.bundle",
+    "name": "fox_mount_blue_30",
+    "guid": "50a2278095881d040b684bca8d0dd364",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Fox Mount Whistle",
+    "bundle": "otherassets_assets_fox_mount_blue.bundle",
+    "name": "fox_mount_blue_35",
+    "guid": "50a2278095881d040b684bca8d0dd364",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Fox Mount Whistle",
+    "bundle": "otherassets_assets_fox_mount_blue.bundle",
+    "name": "fox_mount_blue_20",
+    "guid": "50a2278095881d040b684bca8d0dd364",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Fox Mount Whistle",
+    "bundle": "otherassets_assets_fox_mount_blue.bundle",
+    "name": "fox_mount_blue_0",
+    "guid": "50a2278095881d040b684bca8d0dd364",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Green Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_green.bundle",
+    "name": "mount_fox_green_0",
+    "guid": "53451a9ce3871e94d98a0332a5fc0ca5",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Green Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_green.bundle",
+    "name": "mount_fox_green_25",
+    "guid": "53451a9ce3871e94d98a0332a5fc0ca5",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Green Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_green.bundle",
+    "name": "mount_fox_green_35",
+    "guid": "53451a9ce3871e94d98a0332a5fc0ca5",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Green Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_green.bundle",
+    "name": "mount_fox_green_20",
+    "guid": "53451a9ce3871e94d98a0332a5fc0ca5",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Green Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_green.bundle",
+    "name": "mount_fox_green_30",
+    "guid": "53451a9ce3871e94d98a0332a5fc0ca5",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_pink.bundle",
+    "name": "mount_fox_pink_35",
+    "guid": "f14952cb55773fd40ba60960fb5c4dcf",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_pink.bundle",
+    "name": "mount_fox_pink_0",
+    "guid": "f14952cb55773fd40ba60960fb5c4dcf",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_pink.bundle",
+    "name": "mount_fox_pink_20",
+    "guid": "f14952cb55773fd40ba60960fb5c4dcf",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_pink.bundle",
+    "name": "mount_fox_pink_30",
+    "guid": "f14952cb55773fd40ba60960fb5c4dcf",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_pink.bundle",
+    "name": "mount_fox_pink_25",
+    "guid": "f14952cb55773fd40ba60960fb5c4dcf",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Checkered Skateboard Whistle",
+    "bundle": "otherassets_assets_mount_skateboard_checkered.bundle",
+    "name": "mount_skateboard_checkered_0",
+    "guid": "d593c701a3124ed4c83ef7396c36fb50",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flaming Skateboard Whistle",
+    "bundle": "otherassets_assets_mount_skateboard_fire.bundle",
+    "name": "mount_skateboard_fire_0",
+    "guid": "8edc002b880b0f9448e181326c66cc33",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_blue.bundle",
+    "name": "mount_train_blue_30",
+    "guid": "7bb44d0c74164c7468173c2fc14727c1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_blue.bundle",
+    "name": "mount_train_blue_0",
+    "guid": "7bb44d0c74164c7468173c2fc14727c1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_blue.bundle",
+    "name": "mount_train_blue_35",
+    "guid": "7bb44d0c74164c7468173c2fc14727c1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_blue.bundle",
+    "name": "mount_train_blue_25",
+    "guid": "7bb44d0c74164c7468173c2fc14727c1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_blue.bundle",
+    "name": "mount_train_blue_20",
+    "guid": "7bb44d0c74164c7468173c2fc14727c1",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Orange Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_orange.bundle",
+    "name": "mount_train_orange_0",
+    "guid": "cdcc9908011208e45b94e15e50394ebe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Orange Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_orange.bundle",
+    "name": "mount_train_orange_25",
+    "guid": "cdcc9908011208e45b94e15e50394ebe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Orange Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_orange.bundle",
+    "name": "mount_train_orange_20",
+    "guid": "cdcc9908011208e45b94e15e50394ebe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Orange Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_orange.bundle",
+    "name": "mount_train_orange_30",
+    "guid": "cdcc9908011208e45b94e15e50394ebe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Orange Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_orange.bundle",
+    "name": "mount_train_orange_35",
+    "guid": "cdcc9908011208e45b94e15e50394ebe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Purple Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_purple.bundle",
+    "name": "mount_train_purple_25",
+    "guid": "ef122619aad314a41bf9e141964e963b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Purple Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_purple.bundle",
+    "name": "mount_train_purple_0",
+    "guid": "ef122619aad314a41bf9e141964e963b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Purple Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_purple.bundle",
+    "name": "mount_train_purple_30",
+    "guid": "ef122619aad314a41bf9e141964e963b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Purple Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_purple.bundle",
+    "name": "mount_train_purple_20",
+    "guid": "ef122619aad314a41bf9e141964e963b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Purple Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_purple.bundle",
+    "name": "mount_train_purple_35",
+    "guid": "ef122619aad314a41bf9e141964e963b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_rainbow.bundle",
+    "name": "mount_train_rainbow_30",
+    "guid": "c71d34dbdc7a4224d8a02dbdbc803661",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_rainbow.bundle",
+    "name": "mount_train_rainbow_35",
+    "guid": "c71d34dbdc7a4224d8a02dbdbc803661",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_rainbow.bundle",
+    "name": "mount_train_rainbow_20",
+    "guid": "c71d34dbdc7a4224d8a02dbdbc803661",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_rainbow.bundle",
+    "name": "mount_train_rainbow_25",
+    "guid": "c71d34dbdc7a4224d8a02dbdbc803661",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rainbow Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_rainbow.bundle",
+    "name": "mount_train_rainbow_0",
+    "guid": "c71d34dbdc7a4224d8a02dbdbc803661",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Red Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_red.bundle",
+    "name": "mount_train_red_25",
+    "guid": "182f18e0172beab4cb7f0faaa0777aa8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Red Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_red.bundle",
+    "name": "mount_train_red_35",
+    "guid": "182f18e0172beab4cb7f0faaa0777aa8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Red Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_red.bundle",
+    "name": "mount_train_red_20",
+    "guid": "182f18e0172beab4cb7f0faaa0777aa8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Red Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_red.bundle",
+    "name": "mount_train_red_30",
+    "guid": "182f18e0172beab4cb7f0faaa0777aa8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Red Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_red.bundle",
+    "name": "mount_train_red_0",
+    "guid": "182f18e0172beab4cb7f0faaa0777aa8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Green Witch Broom Whistle",
+    "bundle": "otherassets_assets_mount_witch_broom_green.bundle",
+    "name": "mount_witch_broom_green_0",
+    "guid": "23a5b304027c18d48a30b80731b694dd",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Witch Broom Whistle",
+    "bundle": "otherassets_assets_mount_witch_broom_pink.bundle",
+    "name": "mount_witch_broom_pink_0",
+    "guid": "499856249692cab46ae46e043e53154b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Purple Witch Broom Whistle",
+    "bundle": "otherassets_assets_mount_witch_broom_purple.bundle",
+    "name": "mount_witch_broom_purple_0",
+    "guid": "b9b3656258a37694297e7f6e67e1a658",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Red Witch Broom Whistle",
+    "bundle": "otherassets_assets_mount_witch_broom_red.bundle",
+    "name": "mount_witch_broom_red_0",
+    "guid": "fd8c4f026978c5449bd8d9711fb2a749",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bumblebee Whistle",
+    "bundle": "otherassets_assets_spring_mount_top.bundle",
+    "name": "Spring_Mount_top_16",
+    "guid": "aa74a7d98f64fe2498415ef2fae5c536",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bumblebee Whistle",
+    "bundle": "otherassets_assets_spring_mount_top.bundle",
+    "name": "Spring_Mount_top_8",
+    "guid": "aa74a7d98f64fe2498415ef2fae5c536",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bumblebee Whistle",
+    "bundle": "otherassets_assets_spring_mount_bot.bundle",
+    "name": "Spring_Mount_bot_0",
+    "guid": "9940e0b786be5474eaf365240a6c0629",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bumblebee Whistle",
+    "bundle": "otherassets_assets_spring_mount_top.bundle",
+    "name": "Spring_Mount_top_0",
+    "guid": "aa74a7d98f64fe2498415ef2fae5c536",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Owlbear Whistle",
+    "bundle": "otherassets_assets_fallmount.bundle",
+    "name": "FallMount_0",
+    "guid": "1d31ca4e5a2138c4288350aaeda9ac88",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Owlbear Whistle",
+    "bundle": "otherassets_assets_fallmount.bundle",
+    "name": "FallMount_48",
+    "guid": "1d31ca4e5a2138c4288350aaeda9ac88",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Owlbear Whistle",
+    "bundle": "otherassets_assets_fallmount.bundle",
+    "name": "FallMount_72",
+    "guid": "1d31ca4e5a2138c4288350aaeda9ac88",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Owlbear Whistle",
+    "bundle": "otherassets_assets_fallmount.bundle",
+    "name": "FallMount_64",
+    "guid": "1d31ca4e5a2138c4288350aaeda9ac88",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Owlbear Whistle",
+    "bundle": "otherassets_assets_fallmount.bundle",
+    "name": "FallMount_56",
+    "guid": "1d31ca4e5a2138c4288350aaeda9ac88",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Surfboard Whistle",
+    "bundle": "otherassets_assets_summer_mount.bundle",
+    "name": "summer_mount_0",
+    "guid": "b50406cf528c1ff42b0d3752d936eb90",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Magic Sleigh Whistle",
+    "bundle": "otherassets_assets_winter_mount.bundle",
+    "name": "winter_mount_4",
+    "guid": "a304b1394df231240996038d6647b289",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Magic Sleigh Whistle",
+    "bundle": "otherassets_assets_winter_mount.bundle",
+    "name": "winter_mount_0",
+    "guid": "a304b1394df231240996038d6647b289",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Magic Sleigh Whistle",
+    "bundle": "otherassets_assets_winter_mount.bundle",
+    "name": "winter_mount_5",
+    "guid": "a304b1394df231240996038d6647b289",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Magic Sleigh Whistle",
+    "bundle": "otherassets_assets_winter_mount.bundle",
+    "name": "winter_mount_1",
+    "guid": "a304b1394df231240996038d6647b289",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Magic Sleigh Whistle",
+    "bundle": "otherassets_assets_winter_mount.bundle",
+    "name": "winter_mount_6",
+    "guid": "a304b1394df231240996038d6647b289",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cardboard Box Mount Whistle",
+    "bundle": "otherassets_assets_cardboard_box_mount.bundle",
+    "name": "cardboard_box_mount_0",
+    "guid": "980591cf994053a408351c1bcf0c14c4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cardboard Box Mount Whistle",
+    "bundle": "otherassets_assets_cardboard_box_mount_bot.bundle",
+    "name": "cardboard_box_mount_bot_8",
+    "guid": "83507f704a4267d49ac11688daf1c57a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fish Mount Whistle",
+    "bundle": "otherassets_assets_goldfish_mount_withbubbles.bundle",
+    "name": "GoldFish_mount_withBubbles_144",
+    "guid": "47769d44f84628244ad7010bc57e155d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fish Mount Whistle",
+    "bundle": "otherassets_assets_goldfish_mount_withbubbles.bundle",
+    "name": "GoldFish_mount_withBubbles_256",
+    "guid": "47769d44f84628244ad7010bc57e155d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fish Mount Whistle",
+    "bundle": "otherassets_assets_goldfish_mount_withbubbles.bundle",
+    "name": "GoldFish_mount_withBubbles_0",
+    "guid": "47769d44f84628244ad7010bc57e155d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Fish Mount Whistle",
+    "bundle": "otherassets_assets_goldfish_mount_withbubbles.bundle",
+    "name": "GoldFish_mount_withBubbles_160",
+    "guid": "47769d44f84628244ad7010bc57e155d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_rainbow.bundle",
+    "name": "Bunnycorn_Rainbow_14",
+    "guid": "d0a6e5821d3f88c4b9c929a9bb1c6c55",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_rainbow.bundle",
+    "name": "Bunnycorn_Rainbow_28",
+    "guid": "d0a6e5821d3f88c4b9c929a9bb1c6c55",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_rainbow_ns.bundle",
+    "name": "Bunnycorn_Rainbow_NS_14",
+    "guid": "eaa54e09ee8e0404ba4017c302525fa4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_mount_back.bundle",
+    "name": "Bunnycorn_mount_back_8",
+    "guid": "c5aacc7c0e6188548bfc557ed299ca30",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_rainbow_ns.bundle",
+    "name": "Bunnycorn_Rainbow_NS_28",
+    "guid": "eaa54e09ee8e0404ba4017c302525fa4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_rainbow.bundle",
+    "name": "Bunnycorn_Rainbow_0",
+    "guid": "d0a6e5821d3f88c4b9c929a9bb1c6c55",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_rainbow_ns.bundle",
+    "name": "Bunnycorn_Rainbow_NS_0",
+    "guid": "eaa54e09ee8e0404ba4017c302525fa4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.5})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_mount_back.bundle",
+    "name": "Bunnycorn_mount_back_24",
+    "guid": "c5aacc7c0e6188548bfc557ed299ca30",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_mount_back.bundle",
+    "name": "Bunnycorn_mount_back_16",
+    "guid": "c5aacc7c0e6188548bfc557ed299ca30",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_mount_back.bundle",
+    "name": "Bunnycorn_mount_back_0",
+    "guid": "c5aacc7c0e6188548bfc557ed299ca30",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bunnycorn Whistle",
+    "bundle": "otherassets_assets_bunnycorn_mount_top.bundle",
+    "name": "Bunnycorn_mount_top_0",
+    "guid": "f5644cbc618cc9f408439b17b675df15",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Strawberry Frosting Whistle",
+    "bundle": "otherassets_assets_strawberrycat_mount_front.bundle",
+    "name": "StrawberryCat_mount_front_0",
+    "guid": "7a897daeb1401774b8968bda0290e8d8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Strawberry Frosting Whistle",
+    "bundle": "otherassets_assets_strawberrycat_mount_back.bundle",
+    "name": "StrawberryCat_mount_back_16",
+    "guid": "a11a8e2196bcc1246ad6503df3122902",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Strawberry Frosting Whistle",
+    "bundle": "otherassets_assets_strawberrycat_mount_back.bundle",
+    "name": "StrawberryCat_mount_back_24",
+    "guid": "a11a8e2196bcc1246ad6503df3122902",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Strawberry Frosting Whistle",
+    "bundle": "otherassets_assets_strawberrycat_mount_back.bundle",
+    "name": "StrawberryCat_mount_back_0",
+    "guid": "a11a8e2196bcc1246ad6503df3122902",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Strawberry Frosting Whistle",
+    "bundle": "otherassets_assets_strawberrycat_mount_back.bundle",
+    "name": "StrawberryCat_mount_back_8",
+    "guid": "a11a8e2196bcc1246ad6503df3122902",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Iron Drake Whistle",
+    "bundle": "otherassets_assets_iron_drake_mount_front.bundle",
+    "name": "Iron_Drake_Mount_front_0",
+    "guid": "8e9078eadb343da4db98e7d707ba72ec",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Iron Drake Whistle",
+    "bundle": "otherassets_assets_iron_drake_mount_back.bundle",
+    "name": "Iron_Drake_Mount_back_0",
+    "guid": "0dc6419e7e624d54eaf5707408404ce4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Iron Drake Whistle",
+    "bundle": "otherassets_assets_iron_drake_mount_back.bundle",
+    "name": "Iron_Drake_Mount_back_16",
+    "guid": "0dc6419e7e624d54eaf5707408404ce4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Iron Drake Whistle",
+    "bundle": "otherassets_assets_iron_drake_mount_back.bundle",
+    "name": "Iron_Drake_Mount_back_24",
+    "guid": "0dc6419e7e624d54eaf5707408404ce4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Iron Drake Whistle",
+    "bundle": "otherassets_assets_iron_drake_mount_back.bundle",
+    "name": "Iron_Drake_Mount_back_8",
+    "guid": "0dc6419e7e624d54eaf5707408404ce4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Underworld Goat Whistle",
+    "bundle": "otherassets_assets_baphomet_mount_back.bundle",
+    "name": "Baphomet_mount_back_16",
+    "guid": "57d63bc91aa24894d955c2f7a32d517a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Underworld Goat Whistle",
+    "bundle": "otherassets_assets_baphomet_mount_back.bundle",
+    "name": "Baphomet_mount_back_8",
+    "guid": "57d63bc91aa24894d955c2f7a32d517a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Underworld Goat Whistle",
+    "bundle": "otherassets_assets_baphomet_mount_back.bundle",
+    "name": "Baphomet_mount_back_0",
+    "guid": "57d63bc91aa24894d955c2f7a32d517a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Underworld Goat Whistle",
+    "bundle": "otherassets_assets_baphomet_mount_back.bundle",
+    "name": "Baphomet_mount_back_24",
+    "guid": "57d63bc91aa24894d955c2f7a32d517a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Underworld Goat Whistle",
+    "bundle": "otherassets_assets_baphomet_mount_front.bundle",
+    "name": "Baphomet_mount_front_0",
+    "guid": "19f72a800a06be3418ce9cca9076d2a7",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black and White Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_blackandwhite.bundle",
+    "name": "mount_fox_blackandwhite_35",
+    "guid": "ccc1d27113c57244084272797d08c9b4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black and White Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_blackandwhite.bundle",
+    "name": "mount_fox_blackandwhite_20",
+    "guid": "ccc1d27113c57244084272797d08c9b4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black and White Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_blackandwhite.bundle",
+    "name": "mount_fox_blackandwhite_25",
+    "guid": "ccc1d27113c57244084272797d08c9b4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black and White Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_blackandwhite.bundle",
+    "name": "mount_fox_blackandwhite_30",
+    "guid": "ccc1d27113c57244084272797d08c9b4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black and White Fox Mount Whistle",
+    "bundle": "otherassets_assets_mount_fox_blackandwhite.bundle",
+    "name": "mount_fox_blackandwhite_0",
+    "guid": "ccc1d27113c57244084272797d08c9b4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Black Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_black.bundle",
+    "name": "bat_mount_black_28",
+    "guid": "6329e5efa79a4fe43bbcec9e4a56a691",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Black Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_black.bundle",
+    "name": "bat_mount_black_16",
+    "guid": "6329e5efa79a4fe43bbcec9e4a56a691",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Black Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_black.bundle",
+    "name": "bat_mount_black_24",
+    "guid": "6329e5efa79a4fe43bbcec9e4a56a691",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Black Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_black.bundle",
+    "name": "bat_mount_black_0",
+    "guid": "6329e5efa79a4fe43bbcec9e4a56a691",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Black Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_black.bundle",
+    "name": "bat_mount_black_20",
+    "guid": "6329e5efa79a4fe43bbcec9e4a56a691",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Lavender Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_lavender.bundle",
+    "name": "bat_mount_lavender_20",
+    "guid": "ff621f023f529294584dcc34ec51b7fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Lavender Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_lavender.bundle",
+    "name": "bat_mount_lavender_0",
+    "guid": "ff621f023f529294584dcc34ec51b7fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Lavender Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_lavender.bundle",
+    "name": "bat_mount_lavender_24",
+    "guid": "ff621f023f529294584dcc34ec51b7fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Lavender Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_lavender.bundle",
+    "name": "bat_mount_lavender_28",
+    "guid": "ff621f023f529294584dcc34ec51b7fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Lavender Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_lavender.bundle",
+    "name": "bat_mount_lavender_16",
+    "guid": "ff621f023f529294584dcc34ec51b7fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Yellow Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_yellow.bundle",
+    "name": "bat_mount_yellow_0",
+    "guid": "f902c19efda30d643b50d243fb9014fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Yellow Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_yellow.bundle",
+    "name": "bat_mount_yellow_20",
+    "guid": "f902c19efda30d643b50d243fb9014fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Yellow Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_yellow.bundle",
+    "name": "bat_mount_yellow_24",
+    "guid": "f902c19efda30d643b50d243fb9014fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Yellow Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_yellow.bundle",
+    "name": "bat_mount_yellow_16",
+    "guid": "f902c19efda30d643b50d243fb9014fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Yellow Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_yellow.bundle",
+    "name": "bat_mount_yellow_28",
+    "guid": "f902c19efda30d643b50d243fb9014fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Teal Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_teal.bundle",
+    "name": "bat_mount_teal_24",
+    "guid": "a878b8ebf4357184cb18af4bdb8c9ba7",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Teal Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_teal.bundle",
+    "name": "bat_mount_teal_20",
+    "guid": "a878b8ebf4357184cb18af4bdb8c9ba7",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Teal Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_teal.bundle",
+    "name": "bat_mount_teal_28",
+    "guid": "a878b8ebf4357184cb18af4bdb8c9ba7",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Teal Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_teal.bundle",
+    "name": "bat_mount_teal_16",
+    "guid": "a878b8ebf4357184cb18af4bdb8c9ba7",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Teal Bat Mount Whistle",
+    "bundle": "otherassets_assets_bat_mount_teal.bundle",
+    "name": "bat_mount_teal_0",
+    "guid": "a878b8ebf4357184cb18af4bdb8c9ba7",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.25})"
+  },
+  {
+    "decoration": "Blue Glow Skateboard Whistle",
+    "bundle": "otherassets_assets_mount_skateboard_glowing_blue_glow.bundle",
+    "name": "mount_skateboard_glowing_blue_GLOW_0",
+    "guid": "8dcb06d5c5d77d4439f47fa9f8e2ce64",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Glow Skateboard Whistle",
+    "bundle": "otherassets_assets_mount_skateboard_glowing_blue_base.bundle",
+    "name": "mount_skateboard_glowing_blue_base_0",
+    "guid": "a5556781a4654924aa16667751ee87de",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Green Glow Skateboard Whistle",
+    "bundle": "otherassets_assets_mount_skateboard_glowing_green_glow.bundle",
+    "name": "mount_skateboard_glowing_green_GLOW_0",
+    "guid": "237634609ed2f9a42b7449d8ed38b5ee",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Green Glow Skateboard Whistle",
+    "bundle": "otherassets_assets_mount_skateboard_glowing_base.bundle",
+    "name": "mount_skateboard_glowing_base_0",
+    "guid": "6c086cffdd4072f49b75599127bf9161",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Glow Skateboard Whistle",
+    "bundle": "otherassets_assets_mount_skateboard_glowing_pink_glow.bundle",
+    "name": "mount_skateboard_glowing_pink_GLOW_0",
+    "guid": "a67887c4737f9fa4ab48eede4ba17400",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Glow Skateboard Whistle",
+    "bundle": "otherassets_assets_mount_skateboard_glowing_pink_base.bundle",
+    "name": "mount_skateboard_glowing_pink_BASE_0",
+    "guid": "31ada57ff3467f148bb2b082327d3075",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Grey Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_grey.bundle",
+    "name": "mount_train_grey_30",
+    "guid": "1c680468675ad3e4d8607155e05a1aec",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Grey Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_grey.bundle",
+    "name": "mount_train_grey_0",
+    "guid": "1c680468675ad3e4d8607155e05a1aec",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Grey Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_grey.bundle",
+    "name": "mount_train_grey_35",
+    "guid": "1c680468675ad3e4d8607155e05a1aec",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Grey Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_grey.bundle",
+    "name": "mount_train_grey_25",
+    "guid": "1c680468675ad3e4d8607155e05a1aec",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Grey Choo Choo Train Mount Whistle",
+    "bundle": "otherassets_assets_mount_train_grey.bundle",
+    "name": "mount_train_grey_20",
+    "guid": "1c680468675ad3e4d8607155e05a1aec",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Parrot Mount Whistle",
+    "bundle": "otherassets_assets_parrot_mount_bot.bundle",
+    "name": "parrot_mount_bot_27",
+    "guid": "022f7dced266dae4f8807a78969827fc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Parrot Mount Whistle",
+    "bundle": "otherassets_assets_parrot_mount_bot.bundle",
+    "name": "parrot_mount_bot_46",
+    "guid": "022f7dced266dae4f8807a78969827fc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Parrot Mount Whistle",
+    "bundle": "otherassets_assets_parrot_mount_top.bundle",
+    "name": "parrot_mount_top_0",
+    "guid": "a2894137bdbba404e9009bd0f70deecc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Parrot Mount Whistle",
+    "bundle": "otherassets_assets_parrot_mount_bot.bundle",
+    "name": "parrot_mount_bot_0",
+    "guid": "022f7dced266dae4f8807a78969827fc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Parrot Mount Whistle",
+    "bundle": "otherassets_assets_parrot_mount_bot.bundle",
+    "name": "parrot_mount_bot_73",
+    "guid": "022f7dced266dae4f8807a78969827fc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Crab Mount Whistle",
+    "bundle": "otherassets_assets_crab_mount_bot.bundle",
+    "name": "crab_mount_bot_0",
+    "guid": "a3a58e8620115454182db73f76d49acb",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Crab Mount Whistle",
+    "bundle": "otherassets_assets_crab_mount_top.bundle",
+    "name": "crab_mount_top_0",
+    "guid": "54af1d1a163bc6e409a5633eb2b32452",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Crab Mount Whistle",
+    "bundle": "otherassets_assets_crab_mount_bot.bundle",
+    "name": "crab_mount_bot_57",
+    "guid": "a3a58e8620115454182db73f76d49acb",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Crab Mount Whistle",
+    "bundle": "otherassets_assets_crab_mount_bot.bundle",
+    "name": "crab_mount_bot_38",
+    "guid": "a3a58e8620115454182db73f76d49acb",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Crab Mount Whistle",
+    "bundle": "otherassets_assets_crab_mount_bot.bundle",
+    "name": "crab_mount_bot_19",
+    "guid": "a3a58e8620115454182db73f76d49acb",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Manatee Mount Whistle",
+    "bundle": "otherassets_assets_manatee_mount_bot.bundle",
+    "name": "manatee_mount_bot_0",
+    "guid": "e98e38e913c5aa545841cabf1b03221d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Manatee Mount Whistle",
+    "bundle": "otherassets_assets_manatee_mount_top.bundle",
+    "name": "manatee_mount_top_0",
+    "guid": "cb887933102d5154f91831d6542071ff",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spooky Ghost Mount Whistle",
+    "bundle": "otherassets_assets_spookyghostmount_back.bundle",
+    "name": "Spooky Ghost Mount_back_16",
+    "guid": "52220c1ff774b82488c0cc5c0828fb67",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spooky Ghost Mount Whistle",
+    "bundle": "otherassets_assets_spookyghostmount_front.bundle",
+    "name": "Spooky Ghost Mount_front_0",
+    "guid": "38bb7123faad95d4aa44872a7fe75c1e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spooky Ghost Mount Whistle",
+    "bundle": "otherassets_assets_spookyghostmount_back.bundle",
+    "name": "Spooky Ghost Mount_back_0",
+    "guid": "52220c1ff774b82488c0cc5c0828fb67",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spooky Ghost Mount Whistle",
+    "bundle": "otherassets_assets_spookyghostmount_back.bundle",
+    "name": "Spooky Ghost Mount_back_32",
+    "guid": "52220c1ff774b82488c0cc5c0828fb67",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spooky Ghost Mount Whistle",
+    "bundle": "otherassets_assets_spookyghostmount_back.bundle",
+    "name": "Spooky Ghost Mount_back_48",
+    "guid": "52220c1ff774b82488c0cc5c0828fb67",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock 'n' Roll Horse Mount Whistle",
+    "bundle": "otherassets_assets_rock'n'rollhorsemount_front.bundle",
+    "name": "Rock 'n' Roll Horse Mount_front_0",
+    "guid": "9767b08a45a09d5468cc41b49a97937a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock 'n' Roll Horse Mount Whistle",
+    "bundle": "otherassets_assets_rock'n'rollhorsemount_back.bundle",
+    "name": "Rock 'n' Roll Horse Mount_back_40",
+    "guid": "ccbf8d8da39311846b31ce215ac41b44",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock 'n' Roll Horse Mount Whistle",
+    "bundle": "otherassets_assets_rock'n'rollhorsemount_back.bundle",
+    "name": "Rock 'n' Roll Horse Mount_back_60",
+    "guid": "ccbf8d8da39311846b31ce215ac41b44",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock 'n' Roll Horse Mount Whistle",
+    "bundle": "otherassets_assets_rock'n'rollhorsemount_back.bundle",
+    "name": "Rock 'n' Roll Horse Mount_back_0",
+    "guid": "ccbf8d8da39311846b31ce215ac41b44",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rock 'n' Roll Horse Mount Whistle",
+    "bundle": "otherassets_assets_rock'n'rollhorsemount_back.bundle",
+    "name": "Rock 'n' Roll Horse Mount_back_20",
+    "guid": "ccbf8d8da39311846b31ce215ac41b44",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Dreamy Ram Mount Whistle",
+    "bundle": "otherassets_assets_dreamy_ram_front.bundle",
+    "name": "dreamy_ram_front_0",
+    "guid": "80e15eb61735a2f4c9cdadc5f45ab3ca",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Dreamy Ram Mount Whistle",
+    "bundle": "otherassets_assets_dreamy_ram_front.bundle",
+    "name": "dreamy_ram_front_66",
+    "guid": "80e15eb61735a2f4c9cdadc5f45ab3ca",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Dreamy Ram Mount Whistle",
+    "bundle": "otherassets_assets_dreamy_ram_front.bundle",
+    "name": "dreamy_ram_front_44",
+    "guid": "80e15eb61735a2f4c9cdadc5f45ab3ca",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Dreamy Ram Mount Whistle",
+    "bundle": "otherassets_assets_dreamy_ram_back.bundle",
+    "name": "dreamy_ram_back_0",
+    "guid": "26d2a870c589e714b9cad7b591d6e1e8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Dreamy Ram Mount Whistle",
+    "bundle": "otherassets_assets_dreamy_ram_front.bundle",
+    "name": "dreamy_ram_front_22",
+    "guid": "80e15eb61735a2f4c9cdadc5f45ab3ca",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spirit Koi Mount Whistle",
+    "bundle": "otherassets_assets_spiritkoimount_bot.bundle",
+    "name": "Spirit Koi Mount_bot_63",
+    "guid": "aed5e0468605afc4b85dbba0e862ad88",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spirit Koi Mount Whistle",
+    "bundle": "otherassets_assets_spiritkoimount_bot.bundle",
+    "name": "Spirit Koi Mount_bot_21",
+    "guid": "aed5e0468605afc4b85dbba0e862ad88",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spirit Koi Mount Whistle",
+    "bundle": "otherassets_assets_spiritkoimount_top.bundle",
+    "name": "Spirit Koi Mount_top_0",
+    "guid": "46f3236e1a83dbf45ada9c9a5b509b0c",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spirit Koi Mount Whistle",
+    "bundle": "otherassets_assets_spiritkoimount_bot.bundle",
+    "name": "Spirit Koi Mount_bot_42",
+    "guid": "aed5e0468605afc4b85dbba0e862ad88",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Spirit Koi Mount Whistle",
+    "bundle": "otherassets_assets_spiritkoimount_bot.bundle",
+    "name": "Spirit Koi Mount_bot_0",
+    "guid": "aed5e0468605afc4b85dbba0e862ad88",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Hoverboard Mount Whistle",
+    "bundle": "otherassets_assets_hoverboardmount.bundle",
+    "name": "Hoverboard Mount_0",
+    "guid": "23691f429b2ac27439dd644e1068515c",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Banana Monkey Mount Whistle",
+    "bundle": "otherassets_assets_bananamonkeymount_bot.bundle",
+    "name": "Banana Monkey Mount_bot_21",
+    "guid": "a6af7a11304155240993ecbeb2766227",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Banana Monkey Mount Whistle",
+    "bundle": "otherassets_assets_bananamonkeymount_bot.bundle",
+    "name": "Banana Monkey Mount_bot_42",
+    "guid": "a6af7a11304155240993ecbeb2766227",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Banana Monkey Mount Whistle",
+    "bundle": "otherassets_assets_bananamonkeymount_top.bundle",
+    "name": "Banana Monkey Mount_top_0",
+    "guid": "007ab9033e8c5f54f875302501b328fe",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Banana Monkey Mount Whistle",
+    "bundle": "otherassets_assets_bananamonkeymount_bot.bundle",
+    "name": "Banana Monkey Mount_bot_0",
+    "guid": "a6af7a11304155240993ecbeb2766227",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Starlight Motorcycle Whistle",
+    "bundle": "otherassets_assets_starlight_motorcycle_back.bundle",
+    "name": "starlight_motorcycle_back_4",
+    "guid": "298d02240df4c6f44b9971885ee53fd4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.10000000149011612})"
+  },
+  {
+    "decoration": "Starlight Motorcycle Whistle",
+    "bundle": "otherassets_assets_starlight_motorcycle_back.bundle",
+    "name": "starlight_motorcycle_back_0",
+    "guid": "298d02240df4c6f44b9971885ee53fd4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Starlight Motorcycle Whistle",
+    "bundle": "otherassets_assets_starlight_motorcycle_front.bundle",
+    "name": "starlight_motorcycle_front_0",
+    "guid": "2f21a66ffc6d95b44b288539845fcd2d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Starlight Motorcycle Whistle",
+    "bundle": "otherassets_assets_starlight_motorcycle_back.bundle",
+    "name": "starlight_motorcycle_back_8",
+    "guid": "298d02240df4c6f44b9971885ee53fd4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Starlight Motorcycle Whistle",
+    "bundle": "otherassets_assets_starlight_motorcycle_back.bundle",
+    "name": "starlight_motorcycle_back_12",
+    "guid": "298d02240df4c6f44b9971885ee53fd4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.10000000149011612})"
+  },
+  {
+    "decoration": "Rocking Horse Mount Whistle",
+    "bundle": "otherassets_assets_rockinghorse_mount_back.bundle",
+    "name": "rockinghorse_mount_back_0",
+    "guid": "875f9a4ad830dda47b8cf1093369eef8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rocking Horse Mount Whistle",
+    "bundle": "otherassets_assets_rockinghorse_mount_back.bundle",
+    "name": "rockinghorse_mount_back_32",
+    "guid": "875f9a4ad830dda47b8cf1093369eef8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rocking Horse Mount Whistle",
+    "bundle": "otherassets_assets_rockinghorse_mount_back.bundle",
+    "name": "rockinghorse_mount_back_48",
+    "guid": "875f9a4ad830dda47b8cf1093369eef8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rocking Horse Mount Whistle",
+    "bundle": "otherassets_assets_rockinghorse_mount_front.bundle",
+    "name": "rockinghorse_mount_front_0",
+    "guid": "2e9e0f45abb9a51469186e9eef9dfc43",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Rocking Horse Mount Whistle",
+    "bundle": "otherassets_assets_rockinghorse_mount_back.bundle",
+    "name": "rockinghorse_mount_back_16",
+    "guid": "875f9a4ad830dda47b8cf1093369eef8",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Snow Leopard Whistle",
+    "bundle": "otherassets_assets_snow_leopard_back.bundle",
+    "name": "snow_leopard_back_8",
+    "guid": "adc15a261d569ea469713c9ecdc12234",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Snow Leopard Whistle",
+    "bundle": "otherassets_assets_snow_leopard_back.bundle",
+    "name": "snow_leopard_back_0",
+    "guid": "adc15a261d569ea469713c9ecdc12234",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Snow Leopard Whistle",
+    "bundle": "otherassets_assets_snow_leopard_front.bundle",
+    "name": "snow_leopard_front_0",
+    "guid": "eac2336730ba1dd4e81e6303fa46ed6d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Snow Leopard Whistle",
+    "bundle": "otherassets_assets_snow_leopard_back.bundle",
+    "name": "snow_leopard_back_16",
+    "guid": "adc15a261d569ea469713c9ecdc12234",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Snow Leopard Whistle",
+    "bundle": "otherassets_assets_snow_leopard_back.bundle",
+    "name": "snow_leopard_back_24",
+    "guid": "adc15a261d569ea469713c9ecdc12234",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Polar Bear Whistle",
+    "bundle": "otherassets_assets_polarbearmount_back.bundle",
+    "name": "Polar Bear Mount_Back_0",
+    "guid": "c69d7afeaba4fd24c8c9d2111379afad",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Polar Bear Whistle",
+    "bundle": "otherassets_assets_polarbearmount_back.bundle",
+    "name": "Polar Bear Mount_Back_60",
+    "guid": "c69d7afeaba4fd24c8c9d2111379afad",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Polar Bear Whistle",
+    "bundle": "otherassets_assets_polarbearmount_front.bundle",
+    "name": "Polar Bear Mount_Front_0",
+    "guid": "baa1d2684388a70459433df8311ead48",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Polar Bear Whistle",
+    "bundle": "otherassets_assets_polarbearmount_back.bundle",
+    "name": "Polar Bear Mount_Back_40",
+    "guid": "c69d7afeaba4fd24c8c9d2111379afad",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Polar Bear Whistle",
+    "bundle": "otherassets_assets_polarbearmount_back.bundle",
+    "name": "Polar Bear Mount_Back_20",
+    "guid": "c69d7afeaba4fd24c8c9d2111379afad",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ice Cream Scooter Whistle",
+    "bundle": "otherassets_assets_icecreamscootermount_front.bundle",
+    "name": "ice cream scooter mount_front_42",
+    "guid": "d3e4a1a268c96754d9a04f7ef2587953",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ice Cream Scooter Whistle",
+    "bundle": "otherassets_assets_icecreamscootermount_front.bundle",
+    "name": "ice cream scooter mount_front_28",
+    "guid": "d3e4a1a268c96754d9a04f7ef2587953",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Ice Cream Scooter Whistle",
+    "bundle": "otherassets_assets_icecreamscootermount_front.bundle",
+    "name": "ice cream scooter mount_front_0",
+    "guid": "d3e4a1a268c96754d9a04f7ef2587953",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.18000000715255737})"
+  },
+  {
+    "decoration": "Ice Cream Scooter Whistle",
+    "bundle": "otherassets_assets_icecreamscootermount_front.bundle",
+    "name": "ice cream scooter mount_front_14",
+    "guid": "d3e4a1a268c96754d9a04f7ef2587953",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.18000000715255737})"
+  },
+  {
+    "decoration": "Pop Sensation Car Whistle",
+    "bundle": "otherassets_assets_popsensationcar_east.bundle",
+    "name": "pop sensation car_east_0",
+    "guid": "b665108a7803080478d930935af608c6",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pop Sensation Car Whistle",
+    "bundle": "otherassets_assets_popsensationcar_east.bundle",
+    "name": "pop sensation car_east_14",
+    "guid": "b665108a7803080478d930935af608c6",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Jellyfish Mount Whistle",
+    "bundle": "otherassets_assets_jellyfish_mount_back.bundle",
+    "name": "jellyfish_mount_back_36",
+    "guid": "b716060d154db6c4ca93d20285126759",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Jellyfish Mount Whistle",
+    "bundle": "otherassets_assets_jellyfish_mount_back.bundle",
+    "name": "jellyfish_mount_back_18",
+    "guid": "b716060d154db6c4ca93d20285126759",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Jellyfish Mount Whistle",
+    "bundle": "otherassets_assets_jellyfish_mount_front.bundle",
+    "name": "jellyfish_mount_front_0",
+    "guid": "603233b72c60780439eef7354a3f5485",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Jellyfish Mount Whistle",
+    "bundle": "otherassets_assets_jellyfish_mount_back.bundle",
+    "name": "jellyfish_mount_back_0",
+    "guid": "b716060d154db6c4ca93d20285126759",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Jellyfish Mount Whistle",
+    "bundle": "otherassets_assets_jellyfish_mount_back.bundle",
+    "name": "jellyfish_mount_back_54",
+    "guid": "b716060d154db6c4ca93d20285126759",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Celestial Ram Mount Whistle",
+    "bundle": "otherassets_assets_celestial_ram_mount_back.bundle",
+    "name": "celestial_ram_mount_back_20",
+    "guid": "ebe6283dbfd028f418d56894e1dab091",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Celestial Ram Mount Whistle",
+    "bundle": "otherassets_assets_celestial_ram_mount_back.bundle",
+    "name": "celestial_ram_mount_back_60",
+    "guid": "ebe6283dbfd028f418d56894e1dab091",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Celestial Ram Mount Whistle",
+    "bundle": "otherassets_assets_celestial_ram_mount_back.bundle",
+    "name": "celestial_ram_mount_back_0",
+    "guid": "ebe6283dbfd028f418d56894e1dab091",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Celestial Ram Mount Whistle",
+    "bundle": "otherassets_assets_celestial_ram_mount_back.bundle",
+    "name": "celestial_ram_mount_back_40",
+    "guid": "ebe6283dbfd028f418d56894e1dab091",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Celestial Ram Mount Whistle",
+    "bundle": "otherassets_assets_celestial_ram_mount_front.bundle",
+    "name": "celestial_ram_mount_front_0",
+    "guid": "dbf10960076ccfc458c29ec6115d0675",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Monster Moth Mount Whistle",
+    "bundle": "otherassets_assets_monster_moth_mount_back.bundle",
+    "name": "monster_moth_mount_back_20",
+    "guid": "58fbd0bf1fff441478481c3266f8a379",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Monster Moth Mount Whistle",
+    "bundle": "otherassets_assets_monster_moth_mount_back.bundle",
+    "name": "monster_moth_mount_back_0",
+    "guid": "58fbd0bf1fff441478481c3266f8a379",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Monster Moth Mount Whistle",
+    "bundle": "otherassets_assets_monster_moth_mount_back.bundle",
+    "name": "monster_moth_mount_back_40",
+    "guid": "58fbd0bf1fff441478481c3266f8a379",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Monster Moth Mount Whistle",
+    "bundle": "otherassets_assets_monster_moth_mount_front.bundle",
+    "name": "monster_moth_mount_front_0",
+    "guid": "8cfa884f6a3e57c49954b8c186e08317",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Monster Moth Mount Whistle",
+    "bundle": "otherassets_assets_plush_kitty_mount.bundle",
+    "name": "plush_kitty_mount_34",
+    "guid": "6746ec4d100f8cc4ebe31304a7d763bc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Plush Kitty Mount Whistle",
+    "bundle": "otherassets_assets_plush_kitty_mount.bundle",
+    "name": "plush_kitty_mount_85",
+    "guid": "6746ec4d100f8cc4ebe31304a7d763bc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Plush Kitty Mount Whistle",
+    "bundle": "otherassets_assets_plush_kitty_mount.bundle",
+    "name": "plush_kitty_mount_0",
+    "guid": "6746ec4d100f8cc4ebe31304a7d763bc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Plush Kitty Mount Whistle",
+    "bundle": "otherassets_assets_plush_kitty_mount.bundle",
+    "name": "plush_kitty_mount_119",
+    "guid": "6746ec4d100f8cc4ebe31304a7d763bc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Plush Kitty Mount Whistle",
+    "bundle": "otherassets_assets_plush_kitty_mount.bundle",
+    "name": "plush_kitty_mount_68",
+    "guid": "6746ec4d100f8cc4ebe31304a7d763bc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Emerald Elegance Otter Mount Whistle",
+    "bundle": "otherassets_assets_emeraldeleganceottermount_front.bundle",
+    "name": "EmeraldEleganceOtter Mount_Front_0",
+    "guid": "459cdb375fab6bc49a2571ab007a798a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Emerald Elegance Otter Mount Whistle",
+    "bundle": "otherassets_assets_emeraldeleganceottermount_back.bundle",
+    "name": "EmeraldEleganceOtterMount_Back_60",
+    "guid": "265600b3dad5fcf448fc30d7e28ad001",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Emerald Elegance Otter Mount Whistle",
+    "bundle": "otherassets_assets_emeraldeleganceottermount_back.bundle",
+    "name": "EmeraldEleganceOtterMount_Back_40",
+    "guid": "265600b3dad5fcf448fc30d7e28ad001",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Emerald Elegance Otter Mount Whistle",
+    "bundle": "otherassets_assets_emeraldeleganceottermount_back.bundle",
+    "name": "EmeraldEleganceOtterMount_Back_0",
+    "guid": "265600b3dad5fcf448fc30d7e28ad001",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Emerald Elegance Otter Mount Whistle",
+    "bundle": "otherassets_assets_emeraldeleganceottermount_back.bundle",
+    "name": "EmeraldEleganceOtterMount_Back_20",
+    "guid": "265600b3dad5fcf448fc30d7e28ad001",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Emerald Elegance Otter Mount Whistle",
+    "bundle": "otherassets_assets_emeraldeleganceottermount_fronttail.bundle",
+    "name": "EmeraldEleganceOtter Mount_FrontTail_0",
+    "guid": "93c12c8d684b4524592d69d143f27eb4",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flaming Horse Mount Whistle",
+    "bundle": "otherassets_assets_flaminghorsemount_bot.bundle",
+    "name": "FlamingHorseMount_bot_0",
+    "guid": "e5e19bb66e973644998e24f6017fbc1f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flaming Horse Mount Whistle",
+    "bundle": "otherassets_assets_flaminghorsemount_bot.bundle",
+    "name": "FlamingHorseMount_bot_36",
+    "guid": "e5e19bb66e973644998e24f6017fbc1f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flaming Horse Mount Whistle",
+    "bundle": "otherassets_assets_flaminghorsemount_bot.bundle",
+    "name": "FlamingHorseMount_bot_24",
+    "guid": "e5e19bb66e973644998e24f6017fbc1f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flaming Horse Mount Whistle",
+    "bundle": "otherassets_assets_flaminghorsemount_top.bundle",
+    "name": "FlamingHorseMount_top_0",
+    "guid": "ee2a2a0676a14a54ba3d1fdc8e6acf97",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Flaming Horse Mount Whistle",
+    "bundle": "otherassets_assets_flaminghorsemount_bot.bundle",
+    "name": "FlamingHorseMount_bot_12",
+    "guid": "e5e19bb66e973644998e24f6017fbc1f",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bubble Bath Rubber Ducky Mount Whistle",
+    "bundle": "otherassets_assets_bubblebathrubberduckymount_back.bundle",
+    "name": "BubbleBathRubberDuckyMount_Back_44",
+    "guid": "d103377d4e22a0f45871505dd074fc0a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bubble Bath Rubber Ducky Mount Whistle",
+    "bundle": "otherassets_assets_bubblebathrubberduckymount_back.bundle",
+    "name": "BubbleBathRubberDuckyMount_Back_66",
+    "guid": "d103377d4e22a0f45871505dd074fc0a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bubble Bath Rubber Ducky Mount Whistle",
+    "bundle": "otherassets_assets_bubblebathrubberduckymount_back.bundle",
+    "name": "BubbleBathRubberDuckyMount_Back_22",
+    "guid": "d103377d4e22a0f45871505dd074fc0a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bubble Bath Rubber Ducky Mount Whistle",
+    "bundle": "otherassets_assets_bubblebathrubberduckymount_front.bundle",
+    "name": "BubbleBathRubberDuckyMount_Front_0",
+    "guid": "99ab1539ba3d1d44f944b8c4c5edbf53",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Bubble Bath Rubber Ducky Mount Whistle",
+    "bundle": "otherassets_assets_bubblebathrubberduckymount_back.bundle",
+    "name": "BubbleBathRubberDuckyMount_Back_0",
+    "guid": "d103377d4e22a0f45871505dd074fc0a",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Tanuki Mount Whistle",
+    "bundle": "otherassets_assets_tanukimount_back.bundle",
+    "name": "TanukiMount_Back_60",
+    "guid": "346c405b8edef0942bbedca45f249492",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Tanuki Mount Whistle",
+    "bundle": "otherassets_assets_tanukimount_back.bundle",
+    "name": "TanukiMount_Back_40",
+    "guid": "346c405b8edef0942bbedca45f249492",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Tanuki Mount Whistle",
+    "bundle": "otherassets_assets_tanukimount_back.bundle",
+    "name": "TanukiMount_Back_20",
+    "guid": "346c405b8edef0942bbedca45f249492",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Tanuki Mount Whistle",
+    "bundle": "otherassets_assets_tanukimount_front.bundle",
+    "name": "TanukiMount_Front_0",
+    "guid": "8da0183e115478d4cb896a816e797bcc",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Tanuki Mount Whistle",
+    "bundle": "otherassets_assets_tanukimount_back.bundle",
+    "name": "TanukiMount_Back_0",
+    "guid": "346c405b8edef0942bbedca45f249492",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_pink_snow_yeti_mount_back.bundle",
+    "name": "pink_snow_yeti_mount_back_40",
+    "guid": "9f46845ac04aaad4b91625289de2af6b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_pink_snow_yeti_mount_front.bundle",
+    "name": "pink_snow_yeti_mount_front_0",
+    "guid": "e57e4a70d6facc840bfce458dfdc4033",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_pink_snow_yeti_mount_back.bundle",
+    "name": "pink_snow_yeti_mount_back_20",
+    "guid": "9f46845ac04aaad4b91625289de2af6b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_pink_snow_yeti_mount_back.bundle",
+    "name": "pink_snow_yeti_mount_back_0",
+    "guid": "9f46845ac04aaad4b91625289de2af6b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Pink Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_pink_snow_yeti_mount_back.bundle",
+    "name": "pink_snow_yeti_mount_back_60",
+    "guid": "9f46845ac04aaad4b91625289de2af6b",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_blue_snow_yeti_mount_back.bundle",
+    "name": "blue_snow_yeti_mount_back_20",
+    "guid": "71d1c6efc38c5294fb0da7a89563be5d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_blue_snow_yeti_mount_back.bundle",
+    "name": "blue_snow_yeti_mount_back_0",
+    "guid": "71d1c6efc38c5294fb0da7a89563be5d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_blue_snow_yeti_mount_back.bundle",
+    "name": "blue_snow_yeti_mount_back_60",
+    "guid": "71d1c6efc38c5294fb0da7a89563be5d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_blue_snow_yeti_mount_front.bundle",
+    "name": "blue_snow_yeti_mount_front_0",
+    "guid": "96a17e9a45c9e6e45942f31f76592778",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Blue Snow Yeti Mount Whistle",
+    "bundle": "otherassets_assets_blue_snow_yeti_mount_back.bundle",
+    "name": "blue_snow_yeti_mount_back_40",
+    "guid": "71d1c6efc38c5294fb0da7a89563be5d",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cardboard T-Rex Mount Whistle",
+    "bundle": "otherassets_assets_cardboard_mount_back.bundle",
+    "name": "Cardboard_Mount_Back_20",
+    "guid": "e06af6b95a2ba1848a10e608cf6de154",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cardboard T-Rex Mount Whistle",
+    "bundle": "otherassets_assets_cardboard_mount_front.bundle",
+    "name": "Cardboard_Mount_Front_0",
+    "guid": "a03f96a89d5af4c48ab13c7f042745f7",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cardboard T-Rex Mount Whistle",
+    "bundle": "otherassets_assets_cardboard_mount_back.bundle",
+    "name": "Cardboard_Mount_Back_60",
+    "guid": "e06af6b95a2ba1848a10e608cf6de154",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cardboard T-Rex Mount Whistle",
+    "bundle": "otherassets_assets_cardboard_mount_back.bundle",
+    "name": "Cardboard_Mount_Back_40",
+    "guid": "e06af6b95a2ba1848a10e608cf6de154",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "Cardboard T-Rex Mount Whistle",
+    "bundle": "otherassets_assets_cardboard_mount_back.bundle",
+    "name": "Cardboard_Mount_Back_0",
+    "guid": "e06af6b95a2ba1848a10e608cf6de154",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "otherassets_assets_2playerfarm_seasonaldecorations_spring",
+    "bundle": "otherassets_assets_darkgrass_patches_spring.bundle",
+    "name": "DarkGrass_patches_0",
+    "guid": "29f4b7ce836be334a8f2e900ec137bab",
+    "reason": "erro ao ler do bundle: Texture2D da sprite 'DarkGrass_patches_0' nao encontrada em otherassets_assets_darkgrass_patches_spring.bundle"
+  },
+  {
+    "decoration": "otherassets_assets_2playerfarm_seasonaldecorations_spring",
+    "bundle": "otherassets_assets_darkgrass_patches_spring.bundle",
+    "name": "DarkGrass_patches_19",
+    "guid": "29f4b7ce836be334a8f2e900ec137bab",
+    "reason": "erro ao ler do bundle: Texture2D da sprite 'DarkGrass_patches_19' nao encontrada em otherassets_assets_darkgrass_patches_spring.bundle"
+  },
+  {
+    "decoration": "otherassets_assets_2playerfarm_seasonaldecorations_spring",
+    "bundle": "otherassets_assets_darkgrass_patches_spring.bundle",
+    "name": "DarkGrass_patches_20",
+    "guid": "29f4b7ce836be334a8f2e900ec137bab",
+    "reason": "erro ao ler do bundle: Texture2D da sprite 'DarkGrass_patches_20' nao encontrada em otherassets_assets_darkgrass_patches_spring.bundle"
+  },
+  {
+    "decoration": "otherassets_assets_2playerfarm_seasonaldecorations_spring",
+    "bundle": "otherassets_assets_darkgrass_patches_spring.bundle",
+    "name": "DarkGrass_patches_32",
+    "guid": "29f4b7ce836be334a8f2e900ec137bab",
+    "reason": "erro ao ler do bundle: Texture2D da sprite 'DarkGrass_patches_32' nao encontrada em otherassets_assets_darkgrass_patches_spring.bundle"
+  },
+  {
+    "decoration": "otherassets_assets_2playerfarm_seasonaldecorations_spring",
+    "bundle": "otherassets_assets_darkgrass_patches_spring.bundle",
+    "name": "DarkGrass_patches_24",
+    "guid": "29f4b7ce836be334a8f2e900ec137bab",
+    "reason": "erro ao ler do bundle: Texture2D da sprite 'DarkGrass_patches_24' nao encontrada em otherassets_assets_darkgrass_patches_spring.bundle"
+  },
+  {
+    "decoration": "otherassets_assets_boss_fishing_group",
+    "bundle": "otherassets_assets_boss_inksplot.bundle",
+    "name": "boss_inksplot",
+    "guid": "55c3b4cada111a84690d2732698c3ad6",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "otherassets_assets_boss_fishing_group",
+    "bundle": "otherassets_assets_boss_fishing_tentacle_idle1.bundle",
+    "name": "boss_fishing_tentacle_idle_0",
+    "guid": "4f2b9572a1a59f7439e461b83b8339d9",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "otherassets_assets_boss_fishing_group",
+    "bundle": "otherassets_assets_boss_fishing_idle.bundle",
+    "name": "boss_fishing_idle_0",
+    "guid": "e5ff4747c1700bc48b57c94c459af7bf",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "otherassets_assets_boss_fishing_group",
+    "bundle": "otherassets_assets_throw_tentacle_underwater.bundle",
+    "name": "Throw_tentacle_underWater_0",
+    "guid": "645c17d76a681794cab36277cda86921",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "otherassets_assets_boss_fishing_group",
+    "bundle": "otherassets_assets_boss_fishing_movingsouth_underwater.bundle",
+    "name": "Octopus_movingSouth_underWater_0",
+    "guid": "535581597cd8fe040bb4fe5358c0dd2e",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "otherassets_assets_boss_weed_farm_group",
+    "bundle": "otherassets_assets_boss_weed_idle1.bundle",
+    "name": "boss_weed_idle1_0",
+    "guid": "2d554f38962800542b129aa1744afb78",
+    "reason": "pivot inesperado ({'x': 0.5, 'y': 0.0})"
+  },
+  {
+    "decoration": "otherassets_assets_forkedroad_seasonaldecorations_spring",
+    "bundle": "otherassets_assets_darkgrass_patches_spring.bundle",
+    "name": "DarkGrass_patches_33",
+    "guid": "29f4b7ce836be334a8f2e900ec137bab",
+    "reason": "erro ao ler do bundle: Texture2D da sprite 'DarkGrass_patches_33' nao encontrada em otherassets_assets_darkgrass_patches_spring.bundle"
+  },
+  {
+    "decoration": "otherassets_assets_wilderness2a_seasonaldecorations_spring",
+    "bundle": "otherassets_assets_darkgrass_patches_spring.bundle",
+    "name": "DarkGrass_patches_7",
+    "guid": "29f4b7ce836be334a8f2e900ec137bab",
+    "reason": "erro ao ler do bundle: Texture2D da sprite 'DarkGrass_patches_7' nao encontrada em otherassets_assets_darkgrass_patches_spring.bundle"
+  }
+]

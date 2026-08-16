@@ -18,7 +18,7 @@ import UnityPy
 
 GAMEDIR = "/Users/pedrofranca/Library/Application Support/Steam/steamapps/common/Sun Haven/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TARGETS_PATH = os.path.join(ROOT, "tools", "sprite_targets.json")
+TARGETS_PATH = os.path.join(ROOT, "tools", "discovered_sprites_used.json")
 BUNDLE_PATH = os.path.join(ROOT, "UnityProject", "AssetBundleOutput", "decorations_consolidated")
 
 
@@ -59,17 +59,16 @@ def main():
 
     failures = []
     checked = 0
-    for decoration in targets:
-        for sprite_ref in decoration["sprites"]:
-            name = sprite_ref["name"]
-            original = load_original(sprite_ref["bundle"], name)
-            ours = load_ours(name)
-            checked += 1
-            if ours is None:
-                failures.append(f"{name}: ausente do bundle construido ({BUNDLE_PATH})")
-                continue
-            if ours != original:
-                failures.append(f"{name}: original={original} nosso={ours}")
+    for sprite_ref in targets:
+        name = sprite_ref["name"]
+        original = load_original(sprite_ref["bundle"], name)
+        ours = load_ours(name)
+        checked += 1
+        if ours is None:
+            failures.append(f"{name}: ausente do bundle construido ({BUNDLE_PATH})")
+            continue
+        if ours != original:
+            failures.append(f"{name}: original={original} nosso={ours}")
 
     print(f"{checked} sprites verificadas, {len(failures)} falha(s)")
     for failure in failures:

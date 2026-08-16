@@ -15,7 +15,7 @@ import UnityPy
 
 GAMEDIR = "/Users/pedrofranca/Library/Application Support/Steam/steamapps/common/Sun Haven/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TARGETS_PATH = os.path.join(ROOT, "tools", "sprite_targets.json")
+TARGETS_PATH = os.path.join(ROOT, "tools", "discovered_sprites.json")
 SOURCE_TEXTURES_DIR = os.path.join(ROOT, "UnityProject", "Assets", "SourceTextures")
 MANIFEST_PATH = os.path.join(ROOT, "UnityProject", "manifest.json")
 GENERATED_CS_PATH = os.path.join(ROOT, "SunHavenQoLFixes", "Patches", "ConsolidatedSpriteMap.Generated.cs")
@@ -56,39 +56,57 @@ def find_sprite_and_texture(bundle_filename, sprite_name):
     }
 
 
+def synthetic_sprite_name(guid, sub_object):
+    """Unico por construcao: (guid, sub_object) ja e a chave de identidade do
+    pipeline inteiro. Nao usar o sub_object original sozinho como nome da
+    sprite no Unity -- em ~1800 sprites duas decoracoes diferentes podem ter
+    uma sprite com o mesmo nome curto (ex.: duas com frame "Idle_0"), e
+    AssetBundle.LoadAllAssets<Sprite>() indexa por nome: uma sobrescreveria a
+    outra silenciosamente."""
+    safe = "".join(c if c.isalnum() else "_" for c in sub_object) or "sprite"
+    return f"{guid}_{safe}"
+
+
 def main():
     with open(TARGETS_PATH) as f:
         targets = json.load(f)
 
-    os.makedirs(SOURCE_TEXTURES_DIR, exist_ok=True)
-
     infos_by_texture = {}
     guid_map_entries = []
+    skipped = []
+    used = []
+    seen_keys = set()
 
-    for decoration in targets:
-        for sprite_ref in decoration["sprites"]:
+    for sprite_ref in targets:
+        key = (sprite_ref["guid"], sprite_ref["name"])
+        if key in seen_keys:
+            continue  # mesma (guid, subobject) descoberta em mais de um bundle -- so processa uma vez
+        seen_keys.add(key)
+
+        try:
             info = find_sprite_and_texture(sprite_ref["bundle"], sprite_ref["name"])
+        except Exception as e:
+            skipped.append({**sprite_ref, "reason": f"erro ao ler do bundle: {e}"})
+            continue
 
-            assert info["ppu"] == 24.0, (
-                f"PPU inesperado ({info['ppu']}) pra {sprite_ref['name']} -- "
-                "pipeline assume 24 fixo (ver Global Constraints do plano), revisar antes de continuar"
-            )
-            assert info["pivot"]["x"] == 0.0 and info["pivot"]["y"] == 0.0, (
-                f"Pivot inesperado ({info['pivot']}) pra {sprite_ref['name']} -- pipeline assume (0,0) fixo"
-            )
-            assert not info["meshTypeTight"], (
-                f"Sprite original {sprite_ref['name']} usa Tight mesh -- pipeline assume Full Rect fixo, revisar"
-            )
+        if info["ppu"] != 24.0:
+            skipped.append({**sprite_ref, "reason": f"PPU inesperado ({info['ppu']})"})
+            continue
+        if info["pivot"]["x"] != 0.0 or info["pivot"]["y"] != 0.0:
+            skipped.append({**sprite_ref, "reason": f"pivot inesperado ({info['pivot']})"})
+            continue
+        if info["meshTypeTight"]:
+            skipped.append({**sprite_ref, "reason": "usa Tight mesh"})
+            continue
 
-            infos_by_texture.setdefault(info["textureName"], []).append(info)
-            guid_map_entries.append((sprite_ref["guid"], sprite_ref["name"], sprite_ref["name"]))
+        asset_name = synthetic_sprite_name(sprite_ref["guid"], sprite_ref["name"])
+        info["asset_name"] = asset_name
+        infos_by_texture.setdefault(info["textureName"], []).append(info)
+        guid_map_entries.append((sprite_ref["guid"], sprite_ref["name"], asset_name))
+        used.append(sprite_ref)
 
-    # Algumas texturas de origem sao tiras de animacao enormes (uma chegou a 5550px de
-    # largura) das quais so precisamos de UM frame pequeno -- importar a tira inteira
-    # estourava o limite de tamanho de textura do dispositivo grafico (4096px), fazendo o
-    # Unity cair num "dummy texture" silencioso em vez do conteudo real. Recortamos cada
-    # textura pro retangulo minimo (uniao dos sprites necessarios daquela textura) antes de
-    # salvar, e deslocamos os rects de cada sprite pra continuarem batendo com o recorte.
+    os.makedirs(SOURCE_TEXTURES_DIR, exist_ok=True)
+
     textures_by_name = {}
     for tex_name, infos in infos_by_texture.items():
         min_x = min(i["rect"]["x"] for i in infos)
@@ -98,7 +116,6 @@ def main():
 
         tex_w = infos[0]["textureWidth"]
         tex_h = infos[0]["textureHeight"]
-        # Unity mede y a partir de baixo; PIL mede a partir de cima.
         crop_box = (min_x, tex_h - max_y, max_x, tex_h - min_y)
         cropped = infos[0]["textureImage"].crop(crop_box)
 
@@ -108,32 +125,18 @@ def main():
         sprites = []
         for info in infos:
             rect = info["rect"]
-            new_x = rect["x"] - min_x
-            new_y = rect["y"] - min_y
-            is_single = (
-                new_x == 0 and new_y == 0
-                and rect["width"] == cropped.width
-                and rect["height"] == cropped.height
-            )
             sprites.append({
-                "name": info["name"],
-                "x": new_x,
-                "y": new_y,
+                "name": info["asset_name"],
+                "x": rect["x"] - min_x,
+                "y": rect["y"] - min_y,
                 "width": rect["width"],
                 "height": rect["height"],
-                "_single": is_single,
             })
-
-        # single so faz sentido quando a textura recortada contem exatamente 1 sprite --
-        # com 2+, o recorte da uniao quase nunca bate exato com nenhum sprite individual.
-        single = len(sprites) == 1 and sprites[0].pop("_single")
-        for s in sprites:
-            s.pop("_single", None)
 
         textures_by_name[tex_name] = {
             "textureName": tex_name,
             "path": f"Assets/SourceTextures/{tex_name}.png",
-            "single": single,
+            "single": False,  # sempre Multiple -- ver Global Constraints do plano anterior
             "sprites": sprites,
         }
 
@@ -145,7 +148,7 @@ def main():
 
     cs_lines = [
         "// GERADO AUTOMATICAMENTE por tools/extract_sprite_manifest.py -- nao edite a mao.",
-        "// Rode o script novamente depois de adicionar entradas em tools/sprite_targets.json.",
+        "// Rode tools/discover_sprite_loaders.py de novo depois de um update do jogo.",
         "using System.Collections.Generic;",
         "",
         "namespace SunHavenQoLFixes.Patches;",
@@ -164,6 +167,14 @@ def main():
     with open(GENERATED_CS_PATH, "w") as f:
         f.write("\n".join(cs_lines))
     print(f"{GENERATED_CS_PATH} escrito com {len(guid_map_entries)} entradas")
+
+    skipped_path = os.path.join(ROOT, "tools", "discovered_sprites_skipped.json")
+    with open(skipped_path, "w") as f:
+        json.dump(skipped, f, indent=2)
+    used_path = os.path.join(ROOT, "tools", "discovered_sprites_used.json")
+    with open(used_path, "w") as f:
+        json.dump(used, f, indent=2)
+    print(f"{len(used)} sprites processadas, {len(skipped)} puladas (ver {skipped_path})")
 
 
 if __name__ == "__main__":
