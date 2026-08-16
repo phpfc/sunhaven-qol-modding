@@ -52,6 +52,13 @@ non-`(0,0)` pivot; at ~1,800 entries there will be more of every kind of edge ca
   loader; **not** `AnimatorLoader`/animator consolidation, still explicitly out of scope —
   see Global Constraints) across `items_assets_*.bundle` and `otherassets_*.bundle` files,
   and extracts each one's owning decoration/item name, `AssetGUID`, and `SubObjectName`.
+  > **Correção (revisão final):** o escopo real ficou um pouco maior e agora é deliberado.
+  > A assinatura de 3 campos do componente é compartilhada por *três* classes
+  > (`MeshGenSpriteLoader`, `PlaceableSpriteLoader`, `AnimatorLoader`), então o scanner
+  > resolve a classe real do `MonoScript` e aceita as duas subclasses de
+  > `AssetLoader<Sprite, AssetReferenceSprite>` (`MeshGenSpriteLoader` e
+  > `PlaceableSpriteLoader`) — que é exatamente o que o patch Harmony intercepta.
+  > `AnimatorLoader` continua fora.
   Because the scanner opens each bundle directly to find the loader, it already knows which
   physical `.bundle` file each GUID came from — no separate GUID→bundle resolution step is
   needed for this pipeline. (`catalog_parser.py` remains independently useful as a
@@ -89,6 +96,13 @@ non-`(0,0)` pivot; at ~1,800 entries there will be more of every kind of edge ca
   3-field serialized signature (`assetReference`, `loadAssetOnStart`,
   `loadOnEnableAndDisable`) — the discovery scanner must resolve each component's actual
   MonoScript class name to tell them apart, not assume by signature alone.
+  > **Correção (revisão final):** a exigência de resolver a classe real continua valendo
+  > (e agora vale nos *dois* caminhos de `m_Script`, interno e externo — o externo aceitava
+  > por tipo do asset no catálogo, que é mais fraco). O conjunto aceito, porém, é
+  > `{MeshGenSpriteLoader, PlaceableSpriteLoader}`: a terceira classe com a mesma
+  > assinatura só apareceu na amostragem da revisão final, e as duas são subclasses do
+  > mesmo `AssetLoader<Sprite, AssetReferenceSprite>` que o patch Harmony intercepta.
+  > `AnimatorLoader` segue fora, como sempre.
 - No behavior change for any GUID+SubObject not produced by this pipeline — the existing
   Harmony prefix's fallthrough-to-original-Addressables-path behavior is untouched.
 - The whole pipeline (discovery → manifest → Unity build → verify → deploy) must be
